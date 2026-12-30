@@ -38,16 +38,7 @@ docker compose up -d --build
 
 For another port, put `PORT=9090` in front of the last command.
 
-**Unraid:** in the Unraid terminal, get the code and run the installer. It adds Time Atlas to the Docker tab.
-
-```bash
-cd /mnt/user/appdata
-git clone https://github.com/Aveology/TimeAtlas.git time-atlas   # or download the ZIP from GitHub and unpack it here
-cd time-atlas
-IMAGE=ghcr.io/aveology/timeatlas:latest bash install.sh
-```
-
-After that, use **Check for Updates** in the Docker tab. Leave out `IMAGE=…` to build on the server instead. In that case don't use “Force update”, because there is nothing to download.
+**Unraid:** in the Docker tab choose **Add Container**, set the repository to `ghcr.io/aveology/timeatlas:latest`, and add a port with container port `80` and host port `8789`. After that, use **Check for Updates**.
 
 > [!IMPORTANT]
 > The page has no login. Keep it on your home network, or put it behind a reverse proxy with a password.

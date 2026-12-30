@@ -1,3 +1,5 @@
+# Private helpers, such as the Unraid installer
+local/
 node_modules/
 app/android/android/
 app/*/out/
