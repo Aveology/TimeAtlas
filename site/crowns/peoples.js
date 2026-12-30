@@ -1,0 +1,21 @@
+/* Peoples and civilisations: id | name | other words people search for | families | in a few words | year to open on, and first and last year if not taken from the families */
+const CIVS=`
+egypt|Egyptians|egypt egyptian pharaoh pharaohs ancient egypt|early oldk midk hyk e17 e18 rame libyan kush saite nect ptol|Thirty dynasties of pharaohs over three thousand years, with invaders and breakdowns in between. Cleopatra lived closer in time to us than to the builders of the Great Pyramid.|-1450:-3100:-30
+sumer|Mesopotamians|sumerian babylon babylonian assyrian akkadian iraq|sumer akkad ur3 baby kass assy nbab|Sumer, Babylon and Assyria took turns between the same two rivers. Writing, city life and written law all have some of their earliest beginnings here.|-660
+greek|Greeks|greece greek hellenic alexander athens sparta macedon|mycen sparta athens syrac argead epirus antig ptol seleu attal bactr|Mostly small cities that distrusted kings. Then Alexander’s generals made themselves royal from Egypt to Afghanistan.|-325
+rome|Romans|rome roman romans caesar emperor|romek repub jclau flav antonine sever soldier const theod|Kings, then a republic for nearly five centuries, then emperors who never admitted to being kings.|117
+byz|Byzantines|byzantine byzantium constantinople eastern rome|theod leo justin heracl isaur macedo komnen palaio|The eastern half of Rome outlived the west by almost a thousand years. They never stopped calling themselves Romans.|555
+maya|Maya|maya mayan mayans myan myans mayas|tikal yaxch yax palen calak mayapan kiche|Never one empire. Dozens of cities, each with its own royal family, traded, married and fought for over a thousand years. Millions of Maya people live in the region today.|690
+mexica|Aztecs and their neighbours|aztec aztecs mexica|aztec taras|The Aztecs called themselves Mexica. Their empire was less than a century old when the Spanish arrived.|1515
+inca|Incas and Chimú|inca incas inka andes|chimu incas|The Andes had cities for four thousand years before the Incas, the last and largest power there before Spain.|1525
+china|Chinese dynasties|china chinese|shang zhou qin han kings3 jin wei south sui tang fivedy liao song jurchen tanguts yuan ming qing|Over three and a half thousand years of dynasties, some of them founded by neighbours from the north. Each new one wrote the history of the last.|100
+mongol|Mongols and the steppe|mongol mongolian mongolia genghis khan nomads|xiong rouran ashina uyghur mongol yuan ilkhan chagat golden nborj oirat giray kazakh bogd|Horse peoples built one empire after another here. Under Genghis Khan’s grandsons the family ruled from Korea to the Black Sea.|1257
+persia|Persians|persia persian iran iranian|elam media achae parth sasan safav afshar zand qajar pahlavi|Iran was conquered by Greeks, Arabs and Mongols, and each time its conquerors ended up learning Persian ways.|-500
+caliph|Caliphs|arab arabs caliph caliphate muslim islamic|rashid umayy abbas cordoba fatim|Leaders of the early Muslim world, from four chosen companions to rival families in Damascus, Baghdad, Córdoba and Cairo.|740
+india|Indian empires|india indian|nanda maurya kushan satav gupta pallava vardh chaluk palas rashtra chola pandya delhi vijay bahman mughal maratha sikh|India was rarely under one ruler. The south had its own great kingdoms while the north changed hands.|1700
+africa|West African empires|ghana mali songhai african africa|ghana keita songh sayfawa mossi benin ashanti dahom sokoto|Gold, salt and scholarship crossed the Sahara for a thousand years.|1330
+nubia|Kush, Aksum and Ethiopia|nubia nubian ethiopia ethiopian aksum axum|kush aksum zagwe solom|The upper Nile and the Ethiopian highlands were never far from the centre of things. One line of emperors lasted until 1974.|-700
+viking|Vikings|viking vikings norse danes|fairh jelling sigt rurik norman|Raiders, settlers and then kings, from Dublin to Kyiv.|1030
+japan|Japanese emperors and shoguns|japan japanese samurai shogun|yamato kamak ashik tokug sho|One family has always held the throne. For most of the last thousand years others held the power.|1700
+turk|Turkic empires|turk turks turkish turkey ottoman|ashina uyghur seljuk rum khwar delhi timur ottom|From Mongolia to Vienna in a thousand years, picking up new languages and lands on the way.|1600
+`;

@@ -1,0 +1,113 @@
+id,topic,kind,name,start,end,lat,lon,place,group,summary,source,status
+inventions:fire,inventions,invention,Control of fire,-400000,,-28,20,,Power and engines,"Warmth, cooking, light and every metal that came after.",,draft
+inventions:rope,inventions,invention,Rope,-50000,,44.3,4.6,Neanderthals,Materials,The oldest known scrap was made by Neanderthals.,,draft
+inventions:sew,inventions,invention,Needle and thread,-40000,,51,85,,Food and home,Fitted clothes let people live through an ice age.,,draft
+inventions:pottery,inventions,invention,Pottery,-18000,,28,116,,Materials,The first thing people made by changing one material into another.,,draft
+inventions:farm,inventions,invention,Farming,-9500,,37,39,,Food and home,"Stay put, plant and store.",,draft
+inventions:beer,inventions,invention,Beer and bread,-7000,,32,35,,Food and home,A useful accident with wet grain.,,draft
+inventions:weave,inventions,invention,Weaving,-6000,,38,35,,Food and home,"Threads crossing threads, and much later the pattern for computer punch cards.",,draft
+inventions:copper,inventions,invention,Smelting metal,-5000,,44,21,,Materials,A potter’s kiln was hot enough.,,draft
+inventions:wheel,inventions,invention,Wheel and axle,-3500,,31,45,,Getting around,The wheel is easy. The axle that fits it is the invention.,,draft
+inventions:sail,inventions,invention,Sail,-3400,,26,31,,Getting around,"The first engine, with free fuel.",,draft
+inventions:write,inventions,invention,Writing,-3300,,31.3,45.6,,Words and signals,Began as receipts.,,draft
+inventions:glass,inventions,invention,Glass,-2500,,34,44,,Materials,"Sand, ash and heat. Nearly everything we see through or into comes from this.",,draft
+inventions:lock,inventions,invention,Lock and key,-2000,,36,43,,Food and home,"Wooden at first, with pins that fell into place.",,draft
+inventions:iron,inventions,invention,Iron,-1200,,40,34,,Materials,"Common ore, difficult fire.",,draft
+inventions:lens,inventions,invention,Lens,-700,,36,43,,Seeing and measuring,"Polished crystal, perhaps for starting fires or for show.",,draft
+inventions:crank,inventions,invention,Gears,-300,,31,31,,Power and engines,Teeth that turn one motion into another.,,draft
+inventions:concrete,inventions,invention,Concrete,-200,,41.9,12.5,,Materials,Rome’s harbours have been getting harder for 2000 years.,,draft
+inventions:antik,inventions,invention,Antikythera mechanism,-100,,35.9,23.3,,Seeing and measuring,"A Greek computer of the heavens, with at least 30 bronze gears.",,draft
+inventions:watermill,inventions,invention,Water mill,-100,,40,29,,Power and engines,The first machine to do a person’s work while the person slept.,,draft
+inventions:paper,inventions,invention,Paper,105,,34.6,112.4,Cai Lun,Words and signals,"Light, cheap and foldable.",,draft
+inventions:steel,inventions,invention,Good steel,300,,12,78,,Materials,South Indian furnaces made the metal later famous in Damascus blades.,,draft
+inventions:print1,inventions,invention,Block printing,700,,34.3,108.9,,Words and signals,"One carving, thousands of copies.",,draft
+inventions:windmill,inventions,invention,Windmill,700,,33,62,,Power and engines,A sail that goes round.,,draft
+inventions:powder,inventions,invention,Gunpowder,850,,34.3,108.9,,Power and engines,Found by people looking for eternal life.,,draft
+inventions:compass,inventions,invention,Compass,1088,,34.8,114.3,Shen Kuo,Seeing and measuring,A needle that always knows.,,draft
+inventions:specs,inventions,invention,Spectacles,1286,,43.7,10.4,,Seeing and measuring,Doubled a craftsman’s working life.,,draft
+inventions:clock,inventions,invention,Mechanical clock,1283,,51.9,-0.5,,Seeing and measuring,A falling weight and something to stop it falling all at once.,,draft
+inventions:press,inventions,invention,Printing press,1450,,50,8.27,Johannes Gutenberg,Words and signals,"Movable type, oily ink and a wine press.",,draft
+inventions:micro,inventions,invention,Microscope,1590,,51.5,3.6,,Seeing and measuring,A whole world in a drop of water.,,draft
+inventions:tele,inventions,invention,Telescope,1608,,51.5,3.6,Hans Lipperhey,Seeing and measuring,"Two lenses in a tube, and the Earth stopped being the centre.",,draft
+inventions:calc,inventions,invention,Mechanical calculator,1642,,49.4,1.1,Blaise Pascal,Computing,Built by a teenager to help his father with tax.,,draft
+inventions:vacuum,inventions,invention,Vacuum pump,1650,,52.1,11.6,Otto von Guericke,Seeing and measuring,Sixteen horses could not pull two halves of a ball apart.,,draft
+inventions:steam,inventions,invention,Steam engine,1712,,52.5,-2.1,Thomas Newcomen,Power and engines,A pump for flooded mines that ended up moving the world.,,draft
+inventions:thermo,inventions,invention,Thermometer,1714,,52.4,4.9,Daniel Fahrenheit,Seeing and measuring,Hot and cold became numbers.,,draft
+inventions:rod,inventions,invention,Lightning rod,1752,,40,-75.2,Benjamin Franklin,Power and engines,Proof that the bolt was only electricity.,,draft
+inventions:watt,inventions,invention,Better steam engine,1769,,55.86,-4.25,James Watt,Power and engines,"A separate condenser, thought of on a Sunday walk.",,draft
+inventions:balloon,inventions,invention,Hot-air balloon,1783,,45.2,4.7,Montgolfier brothers,Getting around,"The first passengers were a sheep, a duck and a rooster.",,draft
+inventions:vaccine,inventions,invention,Vaccination,1796,,51.69,-2.46,Edward Jenner,Health,"A milkmaid, a cow and a small boy.",,draft
+inventions:battery,inventions,invention,Battery,1800,,45.2,9.1,Alessandro Volta,Power and engines,"A pile of metal discs, and suddenly a steady current.",,draft
+inventions:loom,inventions,invention,Punch-card loom,1804,,45.8,4.8,Joseph-Marie Jacquard,Computing,Cards with holes told a machine what to do.,,draft
+inventions:can,inventions,invention,Tinned food,1810,,48.7,2.2,Nicolas Appert,Food and home,The tin opener took another 48 years.,,draft
+inventions:train,inventions,invention,Steam railway,1825,,54.5,-1.5,George Stephenson,Getting around,"Coal first, and then everybody.",,draft
+inventions:photo,inventions,invention,Photography,1826,,46.8,4.9,Nicéphore Niépce,Seeing and measuring,The first photo needed hours of sunlight.,,draft
+inventions:magnet,inventions,invention,Electric motor and dynamo,1831,,51.51,-0.14,Michael Faraday,Power and engines,A bookbinder’s apprentice joined magnetism to motion.,,draft
+inventions:engine,inventions,invention,Analytical Engine,1837,,51.52,-0.15,Charles Babbage and Ada Lovelace,Computing,Never finished. Lovelace saw that it could work with more than numbers.,,draft
+inventions:telegraph,inventions,invention,Telegraph,1837,,51.53,-0.13,,Words and signals,The first message faster than a horse.,,draft
+inventions:bike,inventions,invention,Bicycle,1885,,52.4,-1.5,John Kemp Starley,Getting around,Did more for ordinary people’s freedom than many laws.,,draft
+inventions:rubber,inventions,invention,Tough rubber,1839,,42.5,-71.1,Charles Goodyear,Materials,"Dropped on a hot stove, the story goes.",,draft
+inventions:fridge,inventions,invention,Refrigerator,1856,,-38.1,144.4,James Harrison,Food and home,Built to cool beer in Australia.,,draft
+inventions:anaes,inventions,invention,Anaesthetic,1846,,42.36,-71.07,"Hanaoka Seishū, and later William Morton",Health,"Before this, a good surgeon was a fast one.",,draft
+inventions:germ,inventions,invention,Antiseptic surgery,1867,,55.86,-4.25,Joseph Lister,Health,Lister sprayed carbolic acid at everything.,,draft
+inventions:oil,inventions,invention,Oil refining,1853,,49.7,21.4,Ignacy Łukasiewicz,Materials,For lamps. The petrol was thrown away.,,draft
+inventions:dynamite,inventions,invention,Dynamite,1867,,53.4,10.4,Alfred Nobel,Power and engines,"A newspaper printed his obituary early, and he did not like it.",,draft
+inventions:phone,inventions,invention,Telephone,1876,,42.36,-71.06,Alexander Graham Bell,Words and signals,His patent beat a rival’s by hours.,,draft
+inventions:sound,inventions,invention,Recorded sound,1877,,40.6,-74.3,Thomas Edison,Words and signals,He recited a nursery rhyme and it answered.,,draft
+inventions:icengine,inventions,invention,Petrol engine,1876,,50.9,6.96,Nikolaus Otto,Power and engines,"Suck, squeeze, bang, blow.",,draft
+inventions:bulb,inventions,invention,Light bulb,1879,,40.6,-74.3,Joseph Swan and Thomas Edison,Power and engines,The hard part was the vacuum.,,draft
+inventions:grid,inventions,invention,Power station,1882,,40.7,-74,Thomas Edison,Power and engines,Light sold by the hour.,,draft
+inventions:car,inventions,invention,Motor car,1886,,49.5,8.5,Karl and Bertha Benz,Getting around,Hers was the first long drive.,,draft
+inventions:cinema,inventions,invention,Cinema,1895,,45.75,4.87,Lumière brothers,Seeing and measuring,"A train arrives, and the audience is astonished.",,draft
+inventions:radio,inventions,invention,Radio,1895,,44.4,11.3,Guglielmo Marconi,Words and signals,And several others at the same time.,,draft
+inventions:wave,inventions,invention,Radio waves found,1888,,49,8.4,Heinrich Hertz,Seeing and measuring,"Asked what use they were, he said none.",,draft
+inventions:xray,inventions,invention,X-ray,1895,,49.8,9.9,Wilhelm Röntgen,Health,The first picture was of his wife’s hand.,,draft
+inventions:valve,inventions,invention,Electronic valve,1904,,51.52,-0.13,John Ambrose Fleming,Computing,A light bulb that could switch.,,draft
+inventions:plane,inventions,invention,Aeroplane,1903,,36,-75.7,Wright brothers,Getting around,Built by two bicycle makers.,,draft
+inventions:plastic,inventions,invention,Plastic,1907,,40.9,-73.9,Leo Baekeland,Materials,"Will not burn, break or go away.",,draft
+inventions:fertil,inventions,invention,Fertiliser from air,1909,,49,8.4,Fritz Haber,Food and home,Feeds nearly half of the world. Haber also ran Germany’s poison gas.,,draft
+inventions:relativ,inventions,invention,Relativity,1915,,52.5,13.4,Albert Einstein,Seeing and measuring,"Pure theory, and your satnav would be kilometres out without it.",,draft
+inventions:tv,inventions,invention,Television,1926,,51.51,-0.13,John Logie Baird,Seeing and measuring,His first star was a ventriloquist’s dummy.,,draft
+inventions:rocket,inventions,invention,Liquid-fuel rocket,1926,,42.2,-71.8,Robert Goddard,Getting around,"Went as high as a house, in a cabbage field.",,draft
+inventions:penic,inventions,invention,Penicillin,1928,,51.52,-0.17,Alexander Fleming and the Oxford team,Health,He went on holiday and left the dishes.,,draft
+inventions:quantum,inventions,invention,Quantum physics,1925,,51.5,10,"Heisenberg, Schrödinger and others",Seeing and measuring,"Nobody quite understands it, and every chip depends on it.",,draft
+inventions:jet,inventions,invention,Jet engine,1937,,52.4,-1.2,Frank Whittle,Getting around,His employers said that it could not work.,,draft
+inventions:radar,inventions,invention,Radar,1935,,52.2,-1.1,Robert Watson-Watt,Seeing and measuring,"He was asked for a death ray, and offered this instead.",,draft
+inventions:turing,inventions,invention,The idea of a computer,1936,,52.2,0.12,Alan Turing,Computing,"One machine that can imitate any other, on paper.",,draft
+inventions:nuke,inventions,invention,Nuclear reactor,1942,,41.8,-87.6,Enrico Fermi’s team,Power and engines,Built under a sports stand in Chicago.,,draft
+inventions:eniac,inventions,invention,Electronic computer,1945,,39.95,-75.2,"Tommy Flowers, Eckert and Mauchly",Computing,"The size of a room, programmed mostly by six women.",,draft
+inventions:micwave,inventions,invention,Microwave oven,1945,,42.4,-71.2,Percy Spencer,Food and home,The chocolate in his pocket melted.,,draft
+inventions:trans,inventions,invention,Transistor,1947,,40.7,-74.4,"Bardeen, Brattain and Shockley",Computing,The most manufactured object in history.,,draft
+inventions:info2,inventions,invention,Information theory,1948,,40.7,-74.4,Claude Shannon,Words and signals,Everything can be said in ones and zeros.,,draft
+inventions:dna,inventions,invention,Structure of DNA,1953,,52.2,0.12,"Franklin, Watson, Crick and Wilkins",Health,"A photograph, a cardboard model and an argument over credit.",,draft
+inventions:solar,inventions,invention,Solar cell,1954,,40.7,-74.4,Bell Labs,Power and engines,The first one ran a toy windmill.,,draft
+inventions:box,inventions,invention,Shipping container,1956,,40.7,-74.1,Malcom McLean,Getting around,A plain box that made almost everything you own cheaper.,,draft
+inventions:sat,inventions,invention,Satellite,1957,,45.9,63.3,Sergei Korolev’s team,Getting around,Beep.,,draft
+inventions:chip,inventions,invention,Microchip,1958,,32.9,-96.8,Jack Kilby and Robert Noyce,Computing,A whole circuit printed like a photograph.,,draft
+inventions:laser,inventions,invention,Laser,1960,,34,-118.7,Theodore Maiman,Seeing and measuring,"“A solution looking for a problem”, people said.",,draft
+inventions:pill,inventions,invention,Contraceptive pill,1960,,42.3,-71.8,"Pincus, Rock and others",Health,"Began with a Mexican yam. Changed work, family and law.",,draft
+inventions:led,inventions,invention,LED,1962,,43,-76.1,Nick Holonyak,Power and engines,Red first. Blue took thirty more years and a Nobel Prize.,,draft
+inventions:ai1,inventions,invention,Neural networks,1958,,42.4,-76.5,Frank Rosenblatt,Computing,"Promised far too much, and then waited fifty years to be right.",,draft
+inventions:fibre,inventions,invention,Optical fibre,1966,,51.78,0.13,Charles Kao,Words and signals,A thread of glass that carries the world.,,draft
+inventions:mouse,inventions,invention,Mouse and windows,1968,,37.5,-122.2,Douglas Engelbart,Computing,Shown all at once in one 90-minute demonstration.,,draft
+inventions:net,inventions,invention,Internet,1969,,34.1,-118.4,ARPANET team,Words and signals,The first message was “LO”. It crashed before “GIN”.,,draft
+inventions:mri,inventions,invention,MRI scanner,1977,,52.95,-1.15,"Damadian, Lauterbur and Mansfield",Health,Magnets that see inside you without a cut.,,draft
+inventions:cpu,inventions,invention,Microprocessor,1971,,37.4,-121.9,Intel team,Computing,"A computer the size of a fingernail, for a calculator.",,draft
+inventions:touch,inventions,invention,Touchscreen,1965,,52.1,-2.3,E. A. Johnson,Seeing and measuring,Made for air traffic control.,,draft
+inventions:email,inventions,invention,Email,1971,,42.4,-71.1,Ray Tomlinson,Words and signals,He chose the @ sign because nobody was using it.,,draft
+inventions:digcam,inventions,invention,Digital camera,1975,,43.2,-77.6,Steve Sasson,Seeing and measuring,Took 23 seconds. His bosses asked him to keep it quiet.,,draft
+inventions:mobile,inventions,invention,Mobile phone,1973,,40.76,-74,Martin Cooper,Words and signals,Weighed over a kilo.,,draft
+inventions:lion,inventions,invention,Lithium-ion battery,1985,,35.7,139.7,"Goodenough, Whittingham and Yoshino",Power and engines,"Three people on three continents, each solving a part.",,draft
+inventions:gps,inventions,invention,GPS,1978,,38.8,-104.5,US military,Seeing and measuring,Free for everyone since 1983.,,draft
+inventions:clock2,inventions,invention,Atomic clock,1955,,51.42,-0.34,Louis Essen,Seeing and measuring,Loses a second in millions of years.,,draft
+inventions:print3,inventions,invention,3D printer,1984,,34.1,-118.1,Chuck Hull,Materials,Built from light and liquid plastic.,,draft
+inventions:web,inventions,invention,World Wide Web,1989,,46.23,6.05,Tim Berners-Lee,Words and signals,His boss wrote “vague but exciting” on the proposal.,,draft
+inventions:wifi,inventions,invention,Wi-Fi,1997,,-33.8,151.1,CSIRO and others,Words and signals,Part of the maths came from looking for black holes.,,draft
+inventions:bluetooth,inventions,invention,Bluetooth,1999,,55.7,13.2,Jaap Haartsen and team,Words and signals,Named after a Viking king.,,draft
+inventions:search,inventions,invention,Web search,1998,,37.4,-122.2,Larry Page and Sergey Brin,Words and signals,Counted links as votes.,,draft
+inventions:crispr,inventions,invention,Gene editing (CRISPR),2012,,37.9,-122.3,Charpentier and Doudna,Health,Borrowed from the way bacteria remember viruses.,,draft
+inventions:smart,inventions,invention,Smartphone,2007,,37.3,-122,"Apple team, after many others",Computing,Hardly anything in it was new. Putting it together was.,,draft
+inventions:deep,inventions,invention,Deep learning,2012,,43.7,-79.4,"Hinton, Krizhevsky and Sutskever",Computing,"Old idea, big data, gaming chips.",,draft
+inventions:gpu,inventions,invention,Graphics chip,1999,,37.4,-121.9,Nvidia team,Computing,"Made for games, and turned out to be good at thinking.",,draft
+inventions:mrna,inventions,invention,mRNA vaccine,2020,,50,8.27,"Karikó, Weissman and many others",Health,"Thirty years of being ignored, and then eleven months.",,draft
+inventions:llm,inventions,invention,AI you can talk to,2022,,37.8,-122.4,Many teams,Computing,Learnt from a large part of what people have written down.,,draft

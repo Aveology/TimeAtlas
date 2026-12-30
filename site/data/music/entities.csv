@@ -1,0 +1,212 @@
+id,topic,kind,name,start,end,lat,lon,place,group,summary,source,status
+music:opera,music,style,Opera,1600,,43.77,11.25,Florence,"Folk, country and classical",Florentine gentlemen tried to bring back Greek drama and invented something else.,,draft
+music:classical,music,style,Western classical,1750,,48.21,16.37,Vienna,"Folk, country and classical","The orchestra, the symphony and the idea of a concert where you sit still.",,draft
+music:gamelan,music,style,Gamelan,1300,,-7.6,110.4,Central Java,Asian and Middle Eastern,Bronze orchestras tuned to themselves and to nobody else. Debussy heard one in 1889 and was never the same.,,draft
+music:qawwali,music,style,Qawwali,1300,,28.65,77.24,Delhi,Asian and Middle Eastern,"Sufi devotional singing, built to lift a whole room.",,draft
+music:hindust,music,style,Indian classical,1500,,26.22,78.18,Gwalior,Asian and Middle Eastern,"Ragas for the time of day and the season, passed from teacher to pupil.",,draft
+music:flamenco,music,style,Flamenco,1780,,37.39,-5.98,Seville,Latin and Brazilian,"Roma, Moorish, Jewish and Andalusian music met in the south of Spain.",,draft
+music:fado,music,style,Fado,1820,,38.71,-9.14,Lisbon,Latin and Brazilian,Songs of longing from the harbour bars.,,draft
+music:tango,music,style,Tango,1890,,-34.6,-58.38,Buenos Aires,Latin and Brazilian,"Began among migrants and dockworkers, and shocked Paris.",,draft
+music:spirit,music,style,Spirituals,1800,,32.78,-79.93,Charleston,"Blues, jazz and gospel","Songs of enslaved Africans in America, some said to carry messages.",,draft
+music:ragtime,music,style,Ragtime,1895,,38.7,-93.23,"Sedalia, Missouri","Blues, jazz and gospel",The left hand marches while the right hand dodges.,,draft
+music:blues,music,style,Blues,1900,,34.2,-90.57,"Clarksdale, Mississippi","Blues, jazz and gospel",Twelve bars that most of modern pop still stands on.,,draft
+music:jazz,music,style,Jazz,1905,,29.95,-90.07,New Orleans,"Blues, jazz and gospel","Marching bands, blues and ragtime, made up on the spot.",,draft
+music:calypso,music,style,Calypso,1912,,10.65,-61.52,Port of Spain,Caribbean,"News and insults, sung at carnival.",,draft
+music:son,music,style,Son cubano,1910,,20.02,-75.83,Santiago de Cuba,Latin and Brazilian,Spanish guitar on African rhythm. Half of Latin dance music comes from it.,,draft
+music:samba,music,style,Samba,1917,,-22.91,-43.17,Rio de Janeiro,Latin and Brazilian,From the houses of Bahian women in Rio to the whole country’s carnival.,,draft
+music:highlife,music,style,Highlife,1920,,5.6,-0.19,Accra,African,"Named by people outside the smart dance halls, looking in.",,draft
+music:country,music,style,Country,1927,,36.6,-82.19,"Bristol, Tennessee","Folk, country and classical",Two weeks of recordings in a hat warehouse started an industry.,,draft
+music:gospel,music,style,Gospel,1930,,41.88,-87.63,Chicago,"Blues, jazz and gospel",A blues pianist took his skills to church.,,draft
+music:swing,music,style,Swing,1932,,40.81,-73.95,New York,"Blues, jazz and gospel","Jazz for dancing, by the roomful.",,draft
+music:rai,music,style,Raï,1930,,35.7,-0.64,Oran,African,"Blunt songs from Algeria’s port, later with synthesisers and trouble.",,draft
+music:filmi,music,style,Film songs of India,1935,,19.08,72.88,Mumbai,Asian and Middle Eastern,"Almost every Indian film sings, and almost everybody knows the words.",,draft
+music:mambo,music,style,Mambo,1940,,23.13,-82.38,Havana,Latin and Brazilian,Cuban rhythm with a big band’s brass.,,draft
+music:cumbia,music,style,Cumbia,1940,,10.97,-74.8,Barranquilla,Latin and Brazilian,Colombian courtship dance that became the shared pop of Latin America.,,draft
+music:bebop,music,style,Bebop,1944,,40.8,-73.95,New York,"Blues, jazz and gospel","Too fast to dance to, on purpose.",,draft
+music:rnb,music,style,Rhythm and blues,1947,,40.73,-74,New York,"Soul, funk and disco",The industry’s new name for records it used to call something worse.,,draft
+music:chicago,music,style,Electric blues,1948,,41.85,-87.65,Chicago,"Blues, jazz and gospel",Delta players moved north and plugged in to be heard over the bar.,,draft
+music:soukous,music,style,Congolese rumba and soukous,1950,,-4.32,15.3,Kinshasa,African,Cuban records came back across the Atlantic and were answered with guitars.,,draft
+music:rocknroll,music,style,Rock and roll,1951,,35.15,-90.05,Memphis,Rock and metal,"Rhythm and blues met country, and parents were alarmed.",,draft
+music:skiffle,music,style,Skiffle,1955,,51.51,-0.13,London,"Folk, country and classical",Tea chests and washboards got thousands of British teenagers into bands.,,draft
+music:soul,music,style,Soul,1957,,35.12,-90.03,Memphis,"Soul, funk and disco",Church singing with the subject changed.,,draft
+music:bossa,music,style,Bossa nova,1958,,-22.98,-43.19,Rio de Janeiro,Latin and Brazilian,"Samba, whispered.",,draft
+music:motown,music,style,Motown,1959,,42.36,-83.09,Detroit,"Soul, funk and disco","One house, one band and a hit factory modelled on a car plant.",,draft
+music:ska,music,style,Ska,1959,,17.99,-76.79,Kingston,Caribbean,"American radio heard from Jamaica, with the beat turned inside out.",,draft
+music:folkrev,music,style,Folk revival,1960,,40.72,-74,New York,"Folk, country and classical","Old songs, new politics and a lot of coffee.",,draft
+music:beat,music,style,British beat,1963,,53.41,-2.98,Liverpool,Rock and metal,"Sold America its own music back, with better haircuts.",,draft
+music:funk,music,style,Funk,1965,,39.1,-84.51,Cincinnati,"Soul, funk and disco",Everything lands on the one.,,draft
+music:rocksteady,music,style,Rocksteady,1966,,18.01,-76.77,Kingston,Caribbean,"Ska slowed down, by legend because of a very hot summer.",,draft
+music:psych,music,style,Psychedelic rock,1966,,37.77,-122.45,San Francisco,Rock and metal,"Longer songs, backwards tapes and Indian scales.",,draft
+music:salsa,music,style,Salsa,1968,,40.82,-73.92,New York,Latin and Brazilian,Cuban and Puerto Rican New York gave old rhythms a new name.,,draft
+music:tropic,music,style,Tropicália,1967,,-12.97,-38.5,Salvador,Latin and Brazilian,Brazil under dictatorship answered with everything at once.,,draft
+music:reggae,music,style,Reggae,1968,,18,-76.78,Kingston,Caribbean,"The bass takes over from the guitar, and the message from the dance.",,draft
+music:metal,music,style,Heavy metal,1969,,52.48,-1.9,Birmingham,Rock and metal,A guitarist lost two fingertips in a factory and tuned his strings down.,,draft
+music:prog,music,style,Progressive rock,1969,,51.49,-0.17,London,Rock and metal,Rock goes to music college.,,draft
+music:kraut,music,style,Krautrock,1970,,51.23,6.78,Düsseldorf,Electronic,Young Germans who wanted neither American rock nor their parents’ songs.,,draft
+music:afrobeat,music,style,Afrobeat,1970,,6.52,3.38,Lagos,African,Twenty-minute songs with a government in their sights.,,draft
+music:glam,music,style,Glam rock,1971,,51.52,-0.14,London,Rock and metal,Stamping beats and borrowed make-up.,,draft
+music:dub,music,style,Dub,1971,,18.01,-76.8,Kingston,Caribbean,"The mixing desk becomes an instrument, and the remix is born.",,draft
+music:disco,music,style,Disco,1973,,40.72,-73.99,New York,"Soul, funk and disco","Black, Latin and gay clubs built the modern dance floor.",,draft
+music:hiphop,music,style,Hip-hop,1973,,40.85,-73.92,The Bronx,Hip-hop,A DJ with two copies of a record kept the best bit going.,,draft
+music:punk,music,style,Punk,1974,,40.73,-73.99,New York,Rock and metal,"Three chords, no solos.",,draft
+music:mbalax,music,style,Mbalax,1975,,14.7,-17.45,Dakar,African,Senegalese sabar drums pushed to the front of a dance band.,,draft
+music:citypop,music,style,City pop,1977,,35.66,139.7,Tokyo,Asian and Middle Eastern,"Bright, expensive-sounding night drives through a booming Tokyo.",,draft
+music:postpunk,music,style,Post-punk,1978,,53.48,-2.24,Manchester,Rock and metal,"Punk’s energy, with space and doubt let in.",,draft
+music:synth,music,style,Synth-pop,1978,,53.38,-1.47,Sheffield,Electronic,Machines cheap enough for teenagers.,,draft
+music:bhangra,music,style,British bhangra,1980,,51.51,-0.38,Southall,Asian and Middle Eastern,"Punjabi harvest drums, turned into a British club sound.",,draft
+music:zouk,music,style,Zouk,1980,,16.24,-61.53,Pointe-à-Pitre,Caribbean,The name just means party.,,draft
+music:dancehall,music,style,Dancehall,1980,,18.02,-76.76,Kingston,Caribbean,After 1985 one keyboard’s preset rhythm changed it overnight.,,draft
+music:electro,music,style,Electro,1982,,40.83,-73.9,New York,Electronic,The Bronx heard Kraftwerk.,,draft
+music:house,music,style,House,1984,,41.88,-87.64,Chicago,Electronic,"Disco was declared dead, so a club called the Warehouse rebuilt it from machines.",,draft
+music:indie,music,style,Indie,1984,,53.47,-2.25,Manchester,Rock and metal,"Small labels, big feelings.",,draft
+music:techno,music,style,Techno,1985,,42.33,-83.05,Detroit,Electronic,Three school friends from Belleville imagined the city after the factories.,,draft
+music:gangsta,music,style,West Coast rap,1986,,33.9,-118.22,Compton,Hip-hop,"Reports from the street over slow, heavy funk.",,draft
+music:grunge,music,style,Grunge,1987,,47.61,-122.33,Seattle,Rock and metal,"Metal’s weight, punk’s temper and a cardigan.",,draft
+music:kwaito,music,style,Kwaito,1993,,-26.2,28.04,Johannesburg,African,House slowed down for a newly free South Africa.,,draft
+music:triphop,music,style,Trip hop,1991,,51.45,-2.59,Bristol,Electronic,Hip-hop on a rainy night.,,draft
+music:kpop,music,style,K-pop,1992,,37.57,126.98,Seoul,Asian and Middle Eastern,A talent show’s lowest marks went to the group that started it.,,draft
+music:rnb2,music,style,Modern R&B,1987,,40.81,-73.94,New York,"Soul, funk and disco",Soul singing over hip-hop drums.,,draft
+music:jungle,music,style,Jungle and drum and bass,1992,,51.55,-0.06,London,Electronic,"One six-second drum break, chopped and sped up for ever.",,draft
+music:trance,music,style,Trance,1992,,50.11,8.68,Frankfurt,Electronic,The long climb and the big release.,,draft
+music:reggaeton,music,style,Reggaeton,1994,,18.46,-66.1,San Juan,Latin and Brazilian,"Jamaican rhythm, Panamanian Spanish and Puerto Rican nerve.",,draft
+music:garage,music,style,UK garage,1995,,51.48,-0.1,London,Electronic,House with a skip in its step.,,draft
+music:grime,music,style,Grime,2002,,51.52,0,London,Hip-hop,Made on game consoles and phones in east London flats.,,draft
+music:dubstep,music,style,Dubstep,2002,,51.37,-0.1,Croydon,Electronic,"Half the speed, twice the bass.",,draft
+music:trap,music,style,Trap,2003,,33.75,-84.39,Atlanta,Hip-hop,Rattling hi-hats that ended up under nearly everything.,,draft
+music:afropop,music,style,Afrobeats,2004,,6.45,3.42,Lagos,African,"One letter away from Afrobeat, and a generation younger.",,draft
+music:drill,music,style,Drill,2011,,41.77,-87.62,Chicago,Hip-hop,"Went from Chicago to London, and from there to Brooklyn.",,draft
+music:hyper,music,style,Hyperpop,2014,,51.54,-0.05,London,Electronic,Pop with every dial past the end.,,draft
+music:amapiano,music,style,Amapiano,2014,,-25.75,28.19,Pretoria,African,"A log-drum bass, a slow shaker and all the time in the world.",,draft
+music:bach,music,artist,Johann Sebastian Bach,1703,,48.21,16.37,,"Folk, country and classical",Known in his day mostly as an organist. Has since been borrowed by almost everyone.,,draft
+music:beethoven,music,artist,Ludwig van Beethoven,1795,,48.21,16.37,,"Folk, country and classical",Wrote some of his greatest music after he could no longer hear it.,,draft
+music:debussy,music,artist,Claude Debussy,1884,,48.21,16.37,,"Folk, country and classical",Heard a gamelan at the Paris exhibition and let the air into European music.,,draft
+music:tansen,music,artist,Tansen,1562,,26.22,78.18,,Asian and Middle Eastern,Star of Akbar the Great’s court. He was said to light lamps by singing.,,draft
+music:shankar,music,artist,Ravi Shankar,1939,,26.22,78.18,,Asian and Middle Eastern,"Took the sitar to the world’s concert halls, and taught a Beatle.",,draft
+music:nusrat,music,artist,Nusrat Fateh Ali Khan,1971,,28.65,77.24,,Asian and Middle Eastern,"One of the great voices of the century, from a family with 600 years in the trade.",,draft
+music:gardel,music,artist,Carlos Gardel,1917,,-34.6,-58.38,,Latin and Brazilian,The voice of tango.,,draft
+music:piazz,music,artist,Astor Piazzolla,1946,,-34.6,-58.38,,Latin and Brazilian,"Remade tango for listening, and got into fights over it.",,draft
+music:joplin,music,artist,Scott Joplin,1895,,38.7,-93.23,,"Blues, jazz and gospel",The King of Ragtime wrote an opera that was staged only after his death.,,draft
+music:rjohnson,music,artist,Robert Johnson,1936,,34.2,-90.57,,"Blues, jazz and gospel","Twenty-nine songs, and a legend about a crossroads.",,draft
+music:bessie,music,artist,Bessie Smith,1923,,34.2,-90.57,,"Blues, jazz and gospel","The Empress of the Blues, and the best-paid Black entertainer of her day.",,draft
+music:tharpe,music,artist,Sister Rosetta Tharpe,1938,,41.88,-87.63,,"Blues, jazz and gospel","Played electric guitar in church like rock and roll, before there was any.",,draft
+music:mahalia,music,artist,Mahalia Jackson,1927,,41.88,-87.63,,"Blues, jazz and gospel",Called out “tell them about the dream” to Martin Luther King.,,draft
+music:armstrong,music,artist,Louis Armstrong,1923,,29.95,-90.07,,"Blues, jazz and gospel",Made jazz a soloist’s art.,,draft
+music:ellington,music,artist,Duke Ellington,1924,,40.81,-73.95,,"Blues, jazz and gospel",Wrote for his players by name.,,draft
+music:holiday,music,artist,Billie Holiday,1933,,40.81,-73.95,,"Blues, jazz and gospel",Sang behind the beat and in front of everybody.,,draft
+music:parker,music,artist,Charlie Parker,1940,,40.8,-73.95,,"Blues, jazz and gospel",Bird. Everything after him had to deal with him.,,draft
+music:miles,music,artist,Miles Davis,1945,,40.8,-73.95,,"Blues, jazz and gospel",Changed jazz about five times.,,draft
+music:coltrane,music,artist,John Coltrane,1955,,40.8,-73.95,,"Blues, jazz and gospel","Practised until his reeds were red, and then went further.",,draft
+music:rodgers,music,artist,Jimmie Rodgers,1927,,36.6,-82.19,,"Folk, country and classical",The Singing Brakeman put blues and yodels into country.,,draft
+music:carter,music,artist,The Carter Family,1927,,36.6,-82.19,,"Folk, country and classical",Maybelle’s guitar style is under half of country music.,,draft
+music:hank,music,artist,Hank Williams,1937,,36.6,-82.19,,"Folk, country and classical","Gone at 29, with the songs already standards.",,draft
+music:cash,music,artist,Johnny Cash,1955,,36.6,-82.19,,"Folk, country and classical","Country, gospel and prison concerts, in black.",,draft
+music:dolly,music,artist,Dolly Parton,1967,,36.6,-82.19,,"Folk, country and classical","Wrote two of her most famous songs around the same time, by some accounts on one day.",,draft
+music:muddy,music,artist,Muddy Waters,1941,,41.85,-87.65,,"Blues, jazz and gospel",Took the Delta to Chicago and gave a British band its name.,,draft
+music:wolf,music,artist,Howlin’ Wolf,1951,,41.85,-87.65,,"Blues, jazz and gospel",A voice like gravel in a bucket.,,draft
+music:guthrie,music,artist,Woody Guthrie,1935,,40.72,-74,,"Folk, country and classical",Wrote a warning to fascists on his guitar.,,draft
+music:dylan,music,artist,Bob Dylan,1961,,40.72,-74,,"Folk, country and classical","Went electric, won a Nobel Prize and explained neither.",,draft
+music:mitchell,music,artist,Joni Mitchell,1964,,40.72,-74,,"Folk, country and classical",Tuned her guitar in dozens of ways of her own.,,draft
+music:makeba,music,artist,Miriam Makeba,1954,,5.6,-0.19,,African,Mama Africa. She sang against apartheid from three decades of exile.,,draft
+music:arsenio,music,artist,Arsenio Rodríguez,1935,,20.02,-75.83,,Latin and Brazilian,Blind bandleader who rebuilt Cuban son.,,draft
+music:prado,music,artist,Pérez Prado,1943,,23.13,-82.38,,Latin and Brazilian,"Grunted, kicked and sold mambo to the world.",,draft
+music:celia,music,artist,Celia Cruz,1948,,40.82,-73.92,,Latin and Brazilian,"The Queen of Salsa, and her cry was “sugar!”",,draft
+music:puente,music,artist,Tito Puente,1946,,40.82,-73.92,,Latin and Brazilian,King of the timbales.,,draft
+music:shakira,music,artist,Shakira,1991,,10.97,-74.8,,Latin and Brazilian,Colombian pop with Lebanese roots.,,draft
+music:jobim,music,artist,Antônio Carlos Jobim,1956,,-22.98,-43.19,,Latin and Brazilian,Wrote the tunes that the world hums in lifts.,,draft
+music:gilgil,music,artist,Gilberto Gil,1965,,-12.97,-38.5,,Latin and Brazilian,"Jailed and exiled by one government, and minister of culture in another.",,draft
+music:veloso,music,artist,Caetano Veloso,1965,,-12.97,-38.5,,Latin and Brazilian,Brazil’s other great troublemaker poet.,,draft
+music:little,music,artist,Little Richard,1951,,35.15,-90.05,,Rock and metal,Said he was the architect of rock and roll. Few argued.,,draft
+music:berry,music,artist,Chuck Berry,1953,,35.15,-90.05,,Rock and metal,Wrote the grammar of the electric guitar song.,,draft
+music:elvis,music,artist,Elvis Presley,1954,,35.15,-90.05,,Rock and metal,"Walked into a studio to make a record for his mother, he said.",,draft
+music:donegan,music,artist,Lonnie Donegan,1955,,51.51,-0.13,,"Folk, country and classical",One hit made thousands of British teenagers buy guitars.,,draft
+music:charles,music,artist,Ray Charles,1949,,35.12,-90.03,,"Soul, funk and disco",Put gospel and blues together and was told off for it.,,draft
+music:aretha,music,artist,Aretha Franklin,1956,,35.12,-90.03,,"Soul, funk and disco","Asked for respect, and spelled it out.",,draft
+music:cooke,music,artist,Sam Cooke,1951,,35.12,-90.03,,"Soul, funk and disco",Left the church choir and invented the soul star.,,draft
+music:jb,music,artist,James Brown,1956,,39.1,-84.51,,"Soul, funk and disco","The most sampled man in music, on the one.",,draft
+music:sly,music,artist,Sly and the Family Stone,1966,,39.1,-84.51,,"Soul, funk and disco","Men and women, Black and white, on one stage in 1967.",,draft
+music:pfunk,music,artist,Parliament-Funkadelic,1968,,39.1,-84.51,,"Soul, funk and disco",Landed a spaceship on stage every night.,,draft
+music:stevie,music,artist,Stevie Wonder,1961,,42.36,-83.09,,"Soul, funk and disco","Signed at 11, and won three Album of the Year awards out of four in the 1970s.",,draft
+music:marvin,music,artist,Marvin Gaye,1961,,42.36,-83.09,,"Soul, funk and disco",Fought his own label to release his masterpiece.,,draft
+music:supremes,music,artist,The Supremes,1959,,42.36,-83.09,,"Soul, funk and disco",Twelve American number ones.,,draft
+music:jackson,music,artist,Michael Jackson,1964,,42.36,-83.09,,"Soul, funk and disco",From child star to the best-selling album ever made.,,draft
+music:beatles,music,artist,The Beatles,1960,,53.41,-2.98,,Rock and metal,Eight years of records. Pop is still working through the ideas.,,draft
+music:stones,music,artist,The Rolling Stones,1962,,53.41,-2.98,,Rock and metal,"Blues fans from the London suburbs, still at it.",,draft
+music:bowie,music,artist,David Bowie,1964,,51.52,-0.14,,Rock and metal,Killed off his own characters while they were winning.,,draft
+music:hendrix,music,artist,Jimi Hendrix,1963,,37.77,-122.45,,Rock and metal,"Four years at the front, and the guitar has not recovered.",,draft
+music:velvet,music,artist,The Velvet Underground,1964,,37.77,-122.45,,Rock and metal,"Few bought the first album, the joke goes, but they all started bands.",,draft
+music:floyd,music,artist,Pink Floyd,1965,,51.49,-0.17,,Rock and metal,One album stayed in the American chart for over 900 weeks.,,draft
+music:sabbath,music,artist,Black Sabbath,1968,,52.48,-1.9,,Rock and metal,"Bells, rain and one very heavy chord.",,draft
+music:zeppelin,music,artist,Led Zeppelin,1968,,52.48,-1.9,,Rock and metal,Blues at the size of a cathedral.,,draft
+music:metallica,music,artist,Metallica,1981,,52.48,-1.9,,Rock and metal,"Faster and louder, and then everywhere.",,draft
+music:bush,music,artist,Kate Bush,1975,,51.49,-0.17,,Rock and metal,First woman to reach number one in Britain with a song she wrote herself.,,draft
+music:kraft,music,artist,Kraftwerk,1970,,51.23,6.78,,Electronic,Dressed as robots and wrote the instructions for the next fifty years.,,draft
+music:can,music,artist,Can,1968,,51.23,6.78,,Electronic,Two pupils of Stockhausen in search of a groove.,,draft
+music:eno,music,artist,Brian Eno,1971,,51.52,-0.14,,Rock and metal,"Calls himself a non-musician, and is on everybody’s records.",,draft
+music:moroder,music,artist,Giorgio Moroder,1969,,40.72,-73.99,,"Soul, funk and disco",One pulsing synthesiser track in 1977 and the future arrived.,,draft
+music:donna,music,artist,Donna Summer,1968,,40.72,-73.99,,"Soul, funk and disco",The voice on it.,,draft
+music:chic,music,artist,Chic,1976,,40.72,-73.99,,"Soul, funk and disco",One bass line that launched rap on record.,,draft
+music:toots,music,artist,Toots and the Maytals,1962,,17.99,-76.79,,Caribbean,A 1968 single of theirs gave reggae its name.,,draft
+music:marley,music,artist,Bob Marley,1963,,18,-76.78,,Caribbean,Carried Jamaica to the world.,,draft
+music:perry,music,artist,Lee “Scratch” Perry,1961,,18.01,-76.8,,Caribbean,"Blew smoke on the tapes, and buried some in the garden.",,draft
+music:tubby,music,artist,King Tubby,1968,,18.01,-76.8,,Caribbean,An electrician who fixed amplifiers and invented the remix.,,draft
+music:sleng,music,artist,Prince Jammy,1974,,18.02,-76.76,,Caribbean,His 1985 rhythm made the band optional.,,draft
+music:fela,music,artist,Fela Kuti,1958,,6.52,3.38,,African,Declared his house an independent republic.,,draft
+music:youssou,music,artist,Youssou N’Dour,1975,,14.7,-17.45,,African,"Senegal’s greatest voice, later a minister.",,draft
+music:franco,music,artist,Franco Luambo,1953,,-4.32,15.3,,African,The Sorcerer of the Guitar.,,draft
+music:khaled,music,artist,Khaled,1974,,35.7,-0.64,,African,The King of Raï.,,draft
+music:ramones,music,artist,Ramones,1974,,40.73,-73.99,,Rock and metal,Fourteen songs in under half an hour.,,draft
+music:patti,music,artist,Patti Smith,1974,,40.73,-73.99,,Rock and metal,Poetry with a guitar behind it.,,draft
+music:pistols,music,artist,Sex Pistols,1975,,40.73,-73.99,,Rock and metal,"One album, and one argument about it that never ended.",,draft
+music:clash,music,artist,The Clash,1976,,40.73,-73.99,,Rock and metal,Punk that had been listening to reggae.,,draft
+music:joyd,music,artist,Joy Division,1976,,53.48,-2.24,,Rock and metal,Became New Order after the death of their singer.,,draft
+music:neworder,music,artist,New Order,1980,,53.38,-1.47,,Electronic,"Made the best-selling twelve-inch single ever, and lost money on the sleeve.",,draft
+music:heads,music,artist,Talking Heads,1975,,53.48,-2.24,,Rock and metal,Art students who found African rhythm.,,draft
+music:depeche,music,artist,Depeche Mode,1980,,53.38,-1.47,,Electronic,Four lads from Basildon who filled stadiums with synthesisers.,,draft
+music:smiths,music,artist,The Smiths,1982,,53.47,-2.25,,Rock and metal,Five years that shaped British guitar music.,,draft
+music:radiohead,music,artist,Radiohead,1985,,53.47,-2.25,,Rock and metal,Kept taking their own sound apart.,,draft
+music:prince,music,artist,Prince,1976,,39.1,-84.51,,"Soul, funk and disco",Played nearly everything himself.,,draft
+music:madonna,music,artist,Madonna,1979,,40.72,-73.99,,"Soul, funk and disco",Turned change itself into a career.,,draft
+music:herc,music,artist,DJ Kool Herc,1973,,40.85,-73.92,,Hip-hop,Threw a back-to-school party in the Bronx with his sister. It is counted as hip-hop’s birthday.,,draft
+music:flash,music,artist,Grandmaster Flash,1974,,40.85,-73.92,,Hip-hop,Turned the turntable into an instrument.,,draft
+music:bam,music,artist,Afrika Bambaataa,1977,,40.83,-73.9,,Electronic,Put Kraftwerk under a rap in 1982.,,draft
+music:rundmc,music,artist,Run-DMC,1983,,40.85,-73.92,,Hip-hop,Took rap to the rock charts.,,draft
+music:penemy,music,artist,Public Enemy,1985,,40.85,-73.92,,Hip-hop,"Dozens of samples to a song, and all of them shouting.",,draft
+music:nwa,music,artist,N.W.A,1987,,33.9,-118.22,,Hip-hop,Got a warning letter from the FBI.,,draft
+music:dre,music,artist,Dr. Dre,1985,,33.9,-118.22,,Hip-hop,Built the sound of the West Coast out of Parliament records.,,draft
+music:tupac,music,artist,Tupac Shakur,1987,,33.9,-118.22,,Hip-hop,"Rapper, actor and poet, killed at 25.",,draft
+music:kendrick,music,artist,Kendrick Lamar,2003,,33.9,-118.22,,Hip-hop,The first rapper to win a Pulitzer Prize.,,draft
+music:lauryn,music,artist,Lauryn Hill,1993,,40.81,-73.94,,"Soul, funk and disco",One solo studio album was enough.,,draft
+music:beyonce,music,artist,Beyoncé,1997,,40.81,-73.94,,"Soul, funk and disco",Has won more Grammys than anyone.,,draft
+music:missy,music,artist,Missy Elliott,1991,,40.81,-73.94,,"Soul, funk and disco",Made the radio sound like the future.,,draft
+music:knuckles,music,artist,Frankie Knuckles,1977,,41.88,-87.64,,Electronic,The Godfather of House.,,draft
+music:atkins,music,artist,Juan Atkins,1981,,42.33,-83.05,,Electronic,The first of the three from Belleville.,,draft
+music:daft,music,artist,Daft Punk,1993,,41.88,-87.64,,Electronic,Two Parisians in helmets who loved Chicago.,,draft
+music:aphex,music,artist,Aphex Twin,1985,,42.33,-83.05,,Electronic,Hid his own face in the sound waves of a track.,,draft
+music:massive,music,artist,Massive Attack,1988,,51.45,-2.59,,Electronic,Came out of a Bristol sound system.,,draft
+music:portis,music,artist,Portishead,1991,,51.45,-2.59,,Electronic,Pressed their own playing to vinyl so that they could sample it.,,draft
+music:goldie,music,artist,Goldie,1991,,51.55,-0.06,,Electronic,Graffiti artist who took drum and bass to the album charts.,,draft
+music:nirvana,music,artist,Nirvana,1987,,47.61,-122.33,,Rock and metal,Knocked Michael Jackson off number one.,,draft
+music:bjork,music,artist,Björk,1977,,51.45,-2.59,,Electronic,"Volcanoes, choirs and beats, all from Iceland.",,draft
+music:yellow,music,artist,Yellow Magic Orchestra,1978,,35.66,139.7,,Asian and Middle Eastern,"Tokyo’s answer to Düsseldorf, with jokes.",,draft
+music:taeji,music,artist,Seo Taiji and Boys,1992,,37.57,126.98,,Asian and Middle Eastern,Changed Korean pop in one television appearance.,,draft
+music:bts,music,artist,BTS,2013,,37.57,126.98,,Asian and Middle Eastern,The first Korean act to top the main American singles chart.,,draft
+music:blackpink,music,artist,Blackpink,2016,,37.57,126.98,,Asian and Middle Eastern,"Headlined Coachella, a first for a Korean group.",,draft
+music:lata,music,artist,Lata Mangeshkar,1942,,19.08,72.88,,Asian and Middle Eastern,Recorded thousands of film songs in dozens of languages.,,draft
+music:rahman,music,artist,A. R. Rahman,1992,,19.08,72.88,,Asian and Middle Eastern,Two Oscars for one film.,,draft
+music:asha,music,artist,Asha Bhosle,1943,,19.08,72.88,,Asian and Middle Eastern,"Lata’s sister, and the adventurous one.",,draft
+music:panjabi,music,artist,Panjabi MC,1993,,51.51,-0.38,,Asian and Middle Eastern,Put a Punjabi song over a television theme and got a hit from Berlin to New York.,,draft
+music:yankee,music,artist,Daddy Yankee,1994,,18.46,-66.1,,Latin and Brazilian,Took reggaeton worldwide in 2004.,,draft
+music:badb,music,artist,Bad Bunny,2016,,18.46,-66.1,,Latin and Brazilian,"The world’s most streamed artist, without switching to English.",,draft
+music:dizzee,music,artist,Dizzee Rascal,2001,,51.52,0,,Hip-hop,Won the Mercury Prize at 18.,,draft
+music:skepta,music,artist,Skepta,2003,,51.52,0,,Hip-hop,Won it again for grime in 2016.,,draft
+music:burial,music,artist,Burial,2005,,51.37,-0.1,,Electronic,Stayed anonymous for years while everybody argued about who he was.,,draft
+music:outkast,music,artist,OutKast,1992,,33.75,-84.39,,Hip-hop,Told New York in 1995 that the South had something to say.,,draft
+music:sophie,music,artist,SOPHIE,2013,,51.54,-0.05,,Electronic,"Built every sound from scratch, like a sculptor.",,draft
+music:charli,music,artist,Charli XCX,2008,,51.54,-0.05,,Electronic,Took the club’s strangest corners into the charts.,,draft
+music:burna,music,artist,Burna Boy,2010,,6.45,3.42,,African,Calls it Afro-fusion.,,draft
+music:wizkid,music,artist,Wizkid,2009,,6.45,3.42,,African,Lagos to the top of the charts.,,draft
+music:kabza,music,artist,Kabza De Small,2009,,-25.75,28.19,,African,Known as the King of the Piano.,,draft
+music:winehouse,music,artist,Amy Winehouse,2003,,35.12,-90.03,,"Soul, funk and disco","Sang 1960s soul as if it had happened to her, because it had.",,draft
+music:gaga,music,artist,Lady Gaga,2005,,40.72,-73.99,,"Soul, funk and disco",Took her name from a Queen song.,,draft
+music:queen,music,artist,Queen,1970,,51.52,-0.14,,Rock and metal,"Opera, music hall and heavy metal, sometimes in one song.",,draft
+music:simone,music,artist,Nina Simone,1954,,29.95,-90.07,,"Blues, jazz and gospel","Trained for Bach, and sang for civil rights.",,draft

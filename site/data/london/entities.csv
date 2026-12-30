@@ -1,0 +1,108 @@
+id,topic,kind,name,start,end,lat,lon,place,group,summary,source,status
+london:londinium,london,place or event,Londinium,47,,51.5128,-0.088,London,Money and trade,"Roman traders bridged the river at the first firm ground, and a town followed.",,draft
+london:bridge,london,place or event,London Bridge,50,,51.5079,-0.0877,London,Rivers and bridges,There has been one here for most of 2000 years. For five centuries it had houses on it. The 1831 one is in Arizona.,,draft
+london:boudica,london,place or event,Boudica burns London,60,61,51.5118,-0.0855,London,"Fire, plague and war",She burnt it so well that there is still a red layer of ash under the City.,,draft
+london:amphi,london,place or event,Roman amphitheatre,70,300,51.5155,-0.092,London,Out for the evening,"Held 7000 people. Found by accident in 1988, under the Guildhall art gallery.",,draft
+london:mithras,london,place or event,Temple of Mithras,240,400,51.5124,-0.0906,London,Churches,"A dark, secret temple for soldiers. Now under a bank’s headquarters.",,draft
+london:wall,london,place or event,Roman wall,200,,51.5181,-0.0968,London,Homes and parks,"Six metres high, and it still decides where the City ends.",,draft
+london:lunden,london,place or event,Lundenwic,650,886,51.5117,-0.123,London,Money and trade,The Saxons ignored the Roman ruins and lived where Covent Garden is now.,,draft
+london:alfred,london,place or event,Alfred moves back inside,886,,51.511,-0.0935,London,Kings and Parliament,"King Alfred refounded the city within the walls, against the Vikings.",,draft
+london:stpauls,london,place or event,St Paul’s Cathedral,604,,51.5138,-0.0984,London,Churches,This is at least the fourth. Wren’s opened in stages up to 1710.,,draft
+london:abbey,london,place or event,Westminster Abbey,1065,,51.4993,-0.1273,London,Churches,Every coronation since 1066.,,draft
+london:whall,london,place or event,Westminster Hall,1097,,51.4994,-0.1254,London,Kings and Parliament,The roof beams from the 1390s are still holding.,,draft
+london:tower,london,place or event,Tower of London,1078,,51.5081,-0.0759,London,Kings and Parliament,"Fortress, palace, mint, prison and, for 600 years, a zoo.",,draft
+london:barts,london,place or event,St Bartholomew’s Hospital,1123,,51.5177,-0.1,London,Museums and ideas,Still treating people on the spot where it began.,,draft
+london:smith,london,place or event,Smithfield,1174,,51.519,-0.101,London,Money and trade,"Meat market, jousting ground and place of execution.",,draft
+london:borough,london,place or event,Borough Market,1014,,51.5055,-0.0905,London,Money and trade,People have been buying food by the bridge for about a thousand years.,,draft
+london:lambeth,london,place or event,Lambeth Palace,1200,,51.4955,-0.12,London,Kings and Parliament,Home of the Archbishop of Canterbury.,,draft
+london:guild,london,place or event,Guildhall,1411,,51.5159,-0.092,London,Kings and Parliament,Where the City’s merchants ran the City.,,draft
+london:death,london,place or event,The Black Death,1348,1350,51.519,-0.099,London,"Fire, plague and war",Killed perhaps half of London. Crossrail’s builders found a burial ground at Charterhouse.,,draft
+london:hampton,london,place or event,Hampton Court,1514,,51.4036,-0.3378,London,Kings and Parliament,"Cardinal Wolsey’s house, until Henry VIII admired it too much.",,draft
+london:hydepark,london,place or event,Hyde Park,1637,,51.5073,-0.1657,London,Homes and parks,"Henry VIII’s hunting ground, opened to everyone by Charles I.",,draft
+london:deptford,london,place or event,Deptford Dockyard,1513,1869,51.486,-0.029,London,Money and trade,Henry VIII’s shipyard. Drake was knighted beside it.,,draft
+london:exchange,london,place or event,Royal Exchange,1571,,51.5136,-0.0871,London,Money and trade,"The first shopping arcade, with the first gossip about prices.",,draft
+london:theatre,london,place or event,The Theatre,1576,1598,51.5246,-0.0797,London,Out for the evening,"When the lease ran out, the actors took it apart one night and carried it over the river.",,draft
+london:rose,london,place or event,The Rose,1587,1605,51.5067,-0.0957,London,Out for the evening,Bankside’s first playhouse. Its foundations are kept under water in a basement.,,draft
+london:globe,london,place or event,The Globe,1599,1644,51.5067,-0.0945,London,Out for the evening,Shakespeare’s stage. A cannon set the roof alight in 1613.,,draft
+london:covent,london,place or event,Covent Garden,1631,,51.512,-0.1229,London,Money and trade,"Piazza, then vegetables, then opera, then shoppers.",,draft
+london:queens,london,place or event,Queen’s House,1635,,51.4812,-0.0037,London,Kings and Parliament,The first truly classical house in England.,,draft
+london:execut,london,place or event,Charles I is beheaded,1649,1649,51.5046,-0.1258,London,"Fire, plague and war",Outside his own Banqueting House. He wore two shirts so as not to shiver.,,draft
+london:coffee,london,place or event,The first coffee house,1652,1666,51.513,-0.0862,London,Money and trade,"News, insurance and science all came out of coffee houses.",,draft
+london:plague,london,place or event,The Great Plague,1665,1666,51.516,-0.125,London,"Fire, plague and war","It began in the parish of St Giles and killed around 100,000 people.",,draft
+london:fire,london,place or event,The Great Fire,1666,1666,51.5096,-0.0864,London,"Fire, plague and war","A baker’s oven in Pudding Lane, four days of east wind, and 13,000 houses gone.",,draft
+london:monument,london,place or event,The Monument,1677,,51.5101,-0.0859,London,Museums and ideas,As tall as its distance from the baker’s shop. Wren and Hooke also meant it to be a telescope.,,draft
+london:obs,london,place or event,Royal Observatory,1675,,51.4779,-0.0015,London,Museums and ideas,The world sets its clocks and its maps from here.,,draft
+london:lloyds,london,place or event,Lloyd’s,1688,,51.5131,-0.0822,London,Money and trade,"A coffee house where sailors talked, and then insured the world.",,draft
+london:boe,london,place or event,Bank of England,1694,,51.5142,-0.0885,London,Money and trade,Eight levels of vault and a very large amount of gold.,,draft
+london:spital,london,place or event,Spitalfields,1682,,51.5196,-0.0748,London,Homes and parks,"Huguenots, then Irish, then Jewish, then Bangladeshi families. One building has been a church, a synagogue and a mosque.",,draft
+london:buck,london,place or event,Buckingham Palace,1703,,51.5014,-0.1419,London,Kings and Parliament,Built as a duke’s town house.,,draft
+london:kensing,london,place or event,Kensington Palace,1689,,51.505,-0.1877,London,Kings and Parliament,"William III had asthma, and wanted cleaner air.",,draft
+london:bm,london,place or event,British Museum,1759,,51.5194,-0.127,London,Museums and ideas,"Free from the first day, though you had to apply in writing. Much in it is claimed by somewhere else.",,draft
+london:kew,london,place or event,Kew Gardens,1759,,51.4787,-0.2956,London,Homes and parks,The largest collection of living plants anywhere.,,draft
+london:westbr,london,place or event,Westminster Bridge,1750,,51.5009,-0.1219,London,Rivers and bridges,"Until this opened, London had managed with one bridge.",,draft
+london:lords,london,place or event,Lord’s,1814,,51.5294,-0.1729,London,Out for the evening,The third ground that Thomas Lord laid out.,,draft
+london:regents,london,place or event,Regent’s Park,1818,,51.5313,-0.157,London,Homes and parks,Meant to be villas for the Prince Regent’s friends.,,draft
+london:docks,london,place or event,West India Docks,1802,1980,51.506,-0.02,London,Money and trade,Built for sugar grown by enslaved people. Now Canary Wharf.,,draft
+london:katha,london,place or event,St Katharine Docks,1828,,51.5066,-0.0715,London,Money and trade,Eleven thousand people lost their homes to make room.,,draft
+london:traf,london,place or event,Trafalgar Square,1844,,51.508,-0.1281,London,Homes and parks,Nelson’s column has a police box and a lot of history at its foot.,,draft
+london:zoo,london,place or event,London Zoo,1828,,51.5353,-0.1534,London,Museums and ideas,The first scientific zoo.,,draft
+london:nat,london,place or event,National Gallery,1824,,51.5089,-0.1283,London,Museums and ideas,It began as 38 paintings in a house on Pall Mall.,,draft
+london:ucl,london,place or event,University College London,1826,,51.5246,-0.134,London,Museums and ideas,The first in England to take students of any religion. Its founder’s dressed skeleton is on show.,,draft
+london:tunnel,london,place or event,Thames Tunnel,1843,,51.503,-0.053,London,Rivers and bridges,The first tunnel under any navigable river. The Overground still runs through it.,,draft
+london:euston,london,place or event,Euston,1837,,51.5282,-0.1337,London,Stations and roads,The first main-line station in the capital.,,draft
+london:kingsx,london,place or event,King’s Cross,1852,,51.5308,-0.1238,London,Stations and roads,Boudica is not under platform 10. People still ask.,,draft
+london:parl,london,place or event,Houses of Parliament,1840,,51.4995,-0.1248,London,Kings and Parliament,"Rebuilt after the old palace burnt down in 1834, thanks to a stove full of tally sticks.",,draft
+london:bigben,london,place or event,Big Ben,1859,,51.5007,-0.1246,London,Kings and Parliament,"The name of the bell, which cracked within months and still sounds slightly off.",,draft
+london:crystal,london,place or event,"Crystal Palace, Hyde Park",1851,1852,51.5025,-0.172,London,Museums and ideas,The Great Exhibition: a glass hall three times as long as St Paul’s.,,draft
+london:cp2,london,place or event,"Crystal Palace, Sydenham",1854,1936,51.4222,-0.0756,London,Out for the evening,"Moved piece by piece, and burnt in a single night. The dinosaurs survived.",,draft
+london:broad,london,place or event,The Broad Street pump,1854,1854,51.5133,-0.1366,London,"Fire, plague and war","John Snow drew the cholera deaths on a map, and the pump was in the middle.",,draft
+london:sewer,london,place or event,Bazalgette’s sewers,1865,,51.53,0.005,London,Rivers and bridges,The Great Stink moved Parliament to pay. He guessed at the population and doubled the pipes.,,draft
+london:va,london,place or event,Victoria and Albert Museum,1857,,51.4966,-0.1722,London,Museums and ideas,The first museum with a restaurant.,,draft
+london:nhm,london,place or event,Natural History Museum,1881,,51.4967,-0.1764,London,Museums and ideas,Look up: every arch has an animal on it.,,draft
+london:rah,london,place or event,Royal Albert Hall,1871,,51.5009,-0.1774,London,Out for the evening,The echo was so bad that people said you heard every piece twice.,,draft
+london:met,london,place or event,The first underground,1863,,51.5203,-0.175,London,Stations and roads,"Steam trains in a tunnel, from Paddington to Farringdon.",,draft
+london:towbr,london,place or event,Tower Bridge,1894,,51.5055,-0.0754,London,Rivers and bridges,In 1952 a bus had to jump the gap as it opened.,,draft
+london:ripper,london,place or event,Whitechapel,1888,1888,51.517,-0.065,London,Homes and parks,Newspapers made the murders famous. Reformers made the poverty famous.,,draft
+london:harrods,london,place or event,Harrods,1849,,51.4994,-0.1632,London,Money and trade,Offered brandy to customers shaken by its first moving staircase.,,draft
+london:tate,london,place or event,Tate Britain,1897,,51.4911,-0.1278,London,Museums and ideas,Stands where a huge prison used to be.,,draft
+london:olym1,london,place or event,The 1908 Olympics,1908,1985,51.5136,-0.227,London,Out for the evening,White City was built because Vesuvius erupted and Rome dropped out.,,draft
+london:sufg,london,place or event,The Suffragettes,1906,1914,51.5133,-0.1148,London,Kings and Parliament,"Their headquarters was at Clement’s Inn, near the Strand.",,draft
+london:selfr,london,place or event,Selfridges,1909,,51.5144,-0.1526,London,Money and trade,Put a real aeroplane on show and sold perfume at the front door.,,draft
+london:cable,london,place or event,Cable Street,1936,1936,51.511,-0.059,London,Kings and Parliament,The East End stopped a Fascist march with barricades and chamber pots.,,draft
+london:blitz,london,place or event,The Blitz,1940,1941,51.51,-0.07,London,"Fire, plague and war",Bombed on 57 nights in a row. People slept on the platforms.,,draft
+london:cwr,london,place or event,Churchill War Rooms,1939,1945,51.5021,-0.1293,London,Kings and Parliament,"The lights were switched off in 1945, and it was left as it was.",,draft
+london:wemb,london,place or event,Wembley,1923,,51.556,-0.2796,London,Out for the evening,The twin towers went in 2003. The arch can be seen from half of London.,,draft
+london:windrush,london,place or event,Windrush arrivals,1948,,51.453,-0.139,London,Homes and parks,"Many from the ship were first housed in a deep shelter at Clapham, and looked for work in nearby Brixton.",,draft
+london:rfh,london,place or event,Royal Festival Hall,1951,,51.5058,-0.1167,London,Out for the evening,What is left of the Festival of Britain.,,draft
+london:smog,london,place or event,The Great Smog,1952,1952,51.507,-0.1,London,"Fire, plague and war","Five days of yellow dark killed as many as 12,000 people and led to the Clean Air Act.",,draft
+london:heath,london,place or event,Heathrow,1946,,51.47,-0.4543,London,Stations and roads,Began with army tents for terminals.,,draft
+london:carnaby,london,place or event,Carnaby Street,1958,,51.513,-0.1389,London,Out for the evening,Where the sixties went to buy trousers.,,draft
+london:notting,london,place or event,Notting Hill Carnival,1966,,51.517,-0.205,London,Out for the evening,Grew from Trinidadian carnival and from a community answering riots with music.,,draft
+london:abbeyrd,london,place or event,Abbey Road,1931,,51.532,-0.1779,London,Out for the evening,A recording studio with the most photographed zebra crossing in the world.,,draft
+london:bt,london,place or event,BT Tower,1965,,51.5215,-0.1389,London,Stations and roads,"It was an official secret and left off maps, although it was the tallest building in London.",,draft
+london:barbi,london,place or event,Barbican,1969,,51.52,-0.0938,London,Homes and parks,Built on ground flattened in one night in 1940.,,draft
+london:nt,london,place or event,National Theatre,1976,,51.507,-0.114,London,Out for the evening,"Loved by some, and compared to a power station by a future king.",,draft
+london:barrier,london,place or event,Thames Barrier,1982,,51.497,0.0367,London,Rivers and bridges,Closed over 200 times so far to keep the sea out of the city.,,draft
+london:brix,london,place or event,Brixton uprising,1981,1981,51.4613,-0.1156,London,Kings and Parliament,Three days that changed how Britain talked about policing and race.,,draft
+london:canary,london,place or event,Canary Wharf,1991,,51.5049,-0.0195,London,Money and trade,Banks where the bananas used to land.,,draft
+london:chan,london,place or event,Channel Tunnel trains,1994,,51.5031,-0.1132,London,Stations and roads,"Paris in under three hours, from Waterloo first and St Pancras since 2007.",,draft
+london:eye,london,place or event,London Eye,2000,,51.5033,-0.1196,London,Out for the evening,Put up for five years. It is still there.,,draft
+london:modern,london,place or event,Tate Modern,2000,,51.5076,-0.0994,London,Museums and ideas,A power station full of ideas.,,draft
+london:millb,london,place or event,Millennium Bridge,2000,,51.5096,-0.0985,London,Rivers and bridges,Wobbled so much that it shut after two days.,,draft
+london:gherkin,london,place or event,The Gherkin,2004,,51.5145,-0.0803,London,Money and trade,"Only one piece of its glass is curved, at the very top.",,draft
+london:bombs,london,place or event,The 7 July bombings,2005,2005,51.5246,-0.129,London,"Fire, plague and war",Fifty-two people were killed on three Tube trains and a bus.,,draft
+london:shard,london,place or event,The Shard,2012,,51.5045,-0.0865,London,Homes and parks,"The tallest building in Britain, sketched first on a restaurant menu.",,draft
+london:olym3,london,place or event,Olympic Park,2012,,51.543,-0.0166,London,Out for the evening,"The first city to hold the Games three times, on land that had been rubbish and railways.",,draft
+london:grenf,london,place or event,Grenfell Tower,2017,2017,51.514,-0.2158,London,"Fire, plague and war",Seventy-two people died. The inquiry found that all of the deaths were avoidable.,,draft
+london:batter,london,place or event,Battersea Power Station,1933,,51.482,-0.1445,London,Stations and roads,"Made a fifth of London’s electricity, and now has shops.",,draft
+london:eliz,london,place or event,Elizabeth line,2022,,51.5174,-0.083,London,Stations and roads,The diggers found 68 million years of things on the way.,,draft
+london:tideway,london,place or event,The super sewer,2025,,51.485,-0.07,London,Rivers and bridges,"Twenty-five kilometres long, finished to do what Bazalgette’s could no longer manage.",,draft
+london:tube-metropolitan,london,Tube line,Metropolitan line,1863,,,,London,Stations and roads,First stretch opened 1863.,,draft
+london:tube-district,london,Tube line,District line,1868,,,,London,Stations and roads,First stretch opened 1868.,,draft
+london:tube-northern,london,Tube line,Northern line,1890,,,,London,Stations and roads,First stretch opened 1890.,,draft
+london:tube-central,london,Tube line,Central line,1900,,,,London,Stations and roads,First stretch opened 1900.,,draft
+london:tube-bakerloo,london,Tube line,Bakerloo line,1906,,,,London,Stations and roads,First stretch opened 1906.,,draft
+london:tube-piccadilly,london,Tube line,Piccadilly line,1906,,,,London,Stations and roads,First stretch opened 1906.,,draft
+london:tube-victoria,london,Tube line,Victoria line,1968,,,,London,Stations and roads,First stretch opened 1968.,,draft
+london:tube-jubilee,london,Tube line,Jubilee line,1979,,,,London,Stations and roads,First stretch opened 1979.,,draft
+london:tube-elizabeth,london,Tube line,Elizabeth line,2022,,,,London,Stations and roads,First stretch opened 2022.,,draft

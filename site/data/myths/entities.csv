@@ -1,0 +1,218 @@
+id,topic,kind,name,start,end,lat,lon,place,group,summary,source,status
+myths:c.greek,myths,tradition,Greek,-700,,,,Greece,Greek,A quarrelling family on a mountain. The Romans borrowed nearly all of them and changed the names.,,draft
+myths:c.norse,myths,tradition,Norse,1220,,,,Scandinavia and Iceland,Norse,"Gods who know exactly how they will die, and feast anyway.",,draft
+myths:c.egypt,myths,tradition,Egyptian,-2400,,,,Egypt,Egyptian,Each great city told it differently. This is mainly the version from Heliopolis.,,draft
+myths:c.meso,myths,tradition,Mesopotamian,-2500,,,,Iraq,Mesopotamian,The oldest stories we can still read.,,draft
+myths:c.hindu,myths,tradition,Hindu,-1200,,,,India,Hindu,"A living religion with over a billion followers. Different traditions tell these stories differently, and see many gods as forms of one.",,draft
+myths:c.irish,myths,tradition,Irish,1100,,,,Ireland,Irish,A tribe of magicians who lost Ireland and moved under its hills.,,draft
+myths:c.slav,myths,tradition,Slavic,1110,,,,Eastern Europe,Slavic,"Pieced together from church complaints, place names and folk tales.",,draft
+myths:c.japan,myths,tradition,Japanese (Shinto),712,,,,Japan,Japanese (Shinto),Part of a living faith. The imperial family claims descent from the sun.,,draft
+myths:c.china,myths,tradition,Chinese,-300,,,,China,Chinese,"Gods, immortals and heroes, organised in heaven like a civil service.",,draft
+myths:c.aztec,myths,tradition,Aztec,1540,,,,Mexico,Aztec,The world has ended four times already. This is the fifth sun.,,draft
+myths:c.maya,myths,tradition,Maya,1550,,,,Guatemala and Mexico,Maya,Heroes who beat Death at a ball game.,,draft
+myths:c.yoruba,myths,tradition,Yoruba,1843,,,,Nigeria and Benin,Yoruba,A living religion that crossed the Atlantic and became part of Santería and Candomblé.,,draft
+myths:c.maori,myths,tradition,Māori,1849,,,,Aotearoa New Zealand,Māori,"Told differently by different tribes, and still part of daily life.",,draft
+myths:c.inuit,myths,tradition,Inuit,1866,,,,The Arctic,Inuit,"Everything depends on the sea, and on staying on good terms with her.",,draft
+myths:chaos,myths,god or hero,Chaos,,,,,Creators and first beings,Greek,The gap that was there before anything else.,,draft
+myths:gaia,myths,god or hero,Gaia,,,,,Earth and harvest,Greek,"The Earth herself, and the grandmother of nearly everybody.",,draft
+myths:ouranos,myths,god or hero,Ouranos,,,,,Sky and storm,Greek,The sky. Hid his children until one of them had a sickle.,,draft
+myths:kronos,myths,god or hero,Kronos,,,,,Earth and harvest,Greek,Swallowed his children in case one replaced him. One did.,,draft
+myths:rhea,myths,god or hero,Rhea,,,,,Earth and harvest,Greek,"Wrapped a stone in baby clothes, and saved the youngest.",,draft
+myths:iapetos,myths,god or hero,Iapetos,,,,,Creators and first beings,Greek,"A Titan, and father of troublemakers.",,draft
+myths:prometheus,myths,god or hero,Prometheus,,,,,Tricksters,Greek,"Stole fire for people, and paid with his liver, daily.",,draft
+myths:atlas,myths,god or hero,Atlas,,,,,Creators and first beings,Greek,"Holds up the sky, not the Earth.",,draft
+myths:zeus,myths,god or hero,Zeus,,,,,Sky and storm,Greek,"King of the gods, thrower of thunder, unreliable husband.",,draft
+myths:hera,myths,god or hero,Hera,,,,,Love and home,Greek,"Goddess of marriage, with good reason to be angry.",,draft
+myths:poseidon,myths,god or hero,Poseidon,,,,,Sea and rivers,Greek,"Sea, horses and earthquakes.",,draft
+myths:hades,myths,god or hero,Hades,,,,,Death and the underworld,Greek,"Runs the underworld. Strict, but not evil.",,draft
+myths:demeter,myths,god or hero,Demeter,,,,,Earth and harvest,Greek,"When her daughter goes below, nothing grows. That is winter.",,draft
+myths:hestia,myths,god or hero,Hestia,,,,,Love and home,Greek,The hearth. She stayed out of every quarrel.,,draft
+myths:persephone,myths,god or hero,Persephone,,,,,Death and the underworld,Greek,"Ate a few pomegranate seeds, and so spends part of each year below.",,draft
+myths:athena,myths,god or hero,Athena,,,,,Wisdom and craft,Greek,Sprang fully armed from her father’s headache.,,draft
+myths:apollo,myths,god or hero,Apollo,,,,,"Sun, moon and light",Greek,"Music, medicine, prophecy and plague.",,draft
+myths:artemis,myths,god or hero,Artemis,,,,,Earth and harvest,Greek,"The hunt, wild places and the moon.",,draft
+myths:leto,myths,god or hero,Leto,,,,,Love and home,Greek,Hunted across the world while expecting twins.,,draft
+myths:ares,myths,god or hero,Ares,,,,,War,Greek,"War at its worst. Nobody liked him much, except Aphrodite.",,draft
+myths:hephaistos,myths,god or hero,Hephaistos,,,,,Wisdom and craft,Greek,"The smith, thrown off Olympus and called back for his skill.",,draft
+myths:aphrodite,myths,god or hero,Aphrodite,,,,,Love and home,Greek,Rose from the sea foam.,,draft
+myths:hermes,myths,god or hero,Hermes,,,,,Tricksters,Greek,"Stole Apollo’s cattle on the day he was born. Guides the dead, too.",,draft
+myths:dionysos,myths,god or hero,Dionysos,,,,,Earth and harvest,Greek,"Wine, theatre and losing yourself.",,draft
+myths:herakles,myths,god or hero,Herakles,,,,,Heroes and mortals,Greek,Twelve impossible jobs as punishment for a terrible crime.,,draft
+myths:perseus,myths,god or hero,Perseus,,,,,Heroes and mortals,Greek,Cut off Medusa’s head by looking at her reflection.,,draft
+myths:orpheus,myths,god or hero,Orpheus,,,,,Heroes and mortals,Greek,"Sang his way into the underworld, and looked back.",,draft
+myths:typhon,myths,god or hero,Typhon,,,,,Monsters and beasts,Greek,A hundred snake heads. Zeus dropped a volcano on him.,,draft
+myths:deucalion,myths,god or hero,Deukalion,,,,,Heroes and mortals,Greek,Built a chest and floated out the flood.,,draft
+myths:ymir,myths,god or hero,Ymir,,,,,Creators and first beings,Norse,A giant of frost. The world was made out of him.,,draft
+myths:odin,myths,god or hero,Odin,,,,,Wisdom and craft,Norse,Gave an eye for wisdom and hung nine nights on a tree for the runes.,,draft
+myths:frigg,myths,god or hero,Frigg,,,,,Love and home,Norse,Knows everyone’s fate and says nothing.,,draft
+myths:thor,myths,god or hero,Thor,,,,,Sky and storm,Norse,"Hammer, goats and a short temper. The people’s favourite.",,draft
+myths:jord,myths,god or hero,Jörð,,,,,Earth and harvest,Norse,"The Earth, and Thor’s mother.",,draft
+myths:sif,myths,god or hero,Sif,,,,,Earth and harvest,Norse,"Loki cut off her hair, so the dwarves made her some in gold.",,draft
+myths:baldr,myths,god or hero,Baldr,,,,,"Sun, moon and light",Norse,"Loved by everyone, and safe from everything except mistletoe.",,draft
+myths:hodr,myths,god or hero,Höðr,,,,,War,Norse,"The blind brother, tricked into throwing it.",,draft
+myths:tyr,myths,god or hero,Týr,,,,,War,Norse,Put his hand in a wolf’s mouth as a promise he knew to be false.,,draft
+myths:loki,myths,god or hero,Loki,,,,,Tricksters,Norse,"Friend, joker and in the end the enemy.",,draft
+myths:angrboda,myths,god or hero,Angrboða,,,,,Monsters and beasts,Norse,"A giantess, and mother of three problems.",,draft
+myths:hel,myths,god or hero,Hel,,,,,Death and the underworld,Norse,Rules those who die of age and sickness.,,draft
+myths:fenrir,myths,god or hero,Fenrir,,,,,Monsters and beasts,Norse,A wolf held by a ribbon made of impossible things.,,draft
+myths:jorm,myths,god or hero,The Midgard Serpent,,,,,Monsters and beasts,Norse,So long that it circles the world and bites its own tail.,,draft
+myths:njord,myths,god or hero,Njörðr,,,,,Sea and rivers,Norse,Harbours and fair winds. His marriage to a mountain giantess did not last.,,draft
+myths:freyr,myths,god or hero,Freyr,,,,,Earth and harvest,Norse,Sunshine and good harvests. Gave away his sword for love.,,draft
+myths:freyja,myths,god or hero,Freyja,,,,,Love and home,Norse,"Love, magic, a chariot pulled by cats, and first pick of the fallen.",,draft
+myths:heimdall,myths,god or hero,Heimdall,,,,,Sky and storm,Norse,The watchman who can hear grass grow.,,draft
+myths:atum,myths,god or hero,Atum-Ra,,,,,"Sun, moon and light",Egyptian,Rose from the dark water and made everything from himself. Sails across the sky by day and through danger by night.,,draft
+myths:shu,myths,god or hero,Shu,,,,,Sky and storm,Egyptian,Air. He holds the sky up off the ground.,,draft
+myths:tefnut,myths,god or hero,Tefnut,,,,,Sky and storm,Egyptian,Moisture.,,draft
+myths:geb,myths,god or hero,Geb,,,,,Earth and harvest,Egyptian,The Earth is a man here. Earthquakes were his laughter.,,draft
+myths:nut,myths,god or hero,Nut,,,,,Sky and storm,Egyptian,Swallows the sun each evening and gives birth to it each morning.,,draft
+myths:osiris,myths,god or hero,Osiris,,,,,Death and the underworld,Egyptian,"Murdered, put back together and made king of the dead.",,draft
+myths:isis,myths,god or hero,Isis,,,,,Wisdom and craft,Egyptian,Searched the world for the pieces of her husband. Worshipped as far away as London.,,draft
+myths:set,myths,god or hero,Set,,,,,Tricksters,Egyptian,"Desert, storm and jealousy. Also the one who defends the sun at night.",,draft
+myths:nephthys,myths,god or hero,Nephthys,,,,,Death and the underworld,Egyptian,Stands beside her sister and mourns.,,draft
+myths:horus,myths,god or hero,Horus,,,,,Sky and storm,Egyptian,The falcon. Every living pharaoh was him.,,draft
+myths:anubis,myths,god or hero,Anubis,,,,,Death and the underworld,Egyptian,Jackal-headed. Invented the mummy and weighs the heart.,,draft
+myths:thoth,myths,god or hero,Thoth,,,,,Wisdom and craft,Egyptian,"Moon, writing and arithmetic. Won five extra days in a game.",,draft
+myths:hathor,myths,god or hero,Hathor,,,,,Love and home,Egyptian,"Music, joy and motherhood, with a lioness inside.",,draft
+myths:maat,myths,god or hero,Maat,,,,,Wisdom and craft,Egyptian,"Truth, order and a single feather.",,draft
+myths:apep,myths,god or hero,Apep,,,,,Monsters and beasts,Egyptian,The serpent who tries to swallow the sun every night.,,draft
+myths:nammu,myths,god or hero,Nammu,,,,,Sea and rivers,Mesopotamian,"The first sea, who gave birth to heaven and Earth.",,draft
+myths:an,myths,god or hero,An,,,,,Sky and storm,Mesopotamian,"The sky, distant and rarely helpful.",,draft
+myths:ki,myths,god or hero,Ki,,,,,Earth and harvest,Mesopotamian,The Earth.,,draft
+myths:enlil,myths,god or hero,Enlil,,,,,Sky and storm,Mesopotamian,Wind and orders. Sent the flood because people were too noisy.,,draft
+myths:ninlil,myths,god or hero,Ninlil,,,,,Sky and storm,Mesopotamian,The lady of the wind.,,draft
+myths:enki,myths,god or hero,Enki (Ea),,,,,Wisdom and craft,Mesopotamian,"Fresh water, cunning and kindness. Warned one man through a reed wall.",,draft
+myths:nanna,myths,god or hero,Nanna (Sin),,,,,"Sun, moon and light",Mesopotamian,"The moon, whose great temple was at Ur.",,draft
+myths:utu,myths,god or hero,Utu (Shamash),,,,,"Sun, moon and light",Mesopotamian,"The sun sees everything, so he is also justice.",,draft
+myths:inanna,myths,god or hero,Inanna (Ishtar),,,,,Love and home,Mesopotamian,Love and war in one goddess. Went to the underworld and came back.,,draft
+myths:eresh,myths,god or hero,Ereshkigal,,,,,Death and the underworld,Mesopotamian,"Her sister, queen of the place without return.",,draft
+myths:dumuzi,myths,god or hero,Dumuzi (Tammuz),,,,,Earth and harvest,Mesopotamian,The shepherd who takes Inanna’s place below for half of each year.,,draft
+myths:tiamat,myths,god or hero,Tiamat,,,,,Monsters and beasts,Mesopotamian,"The salt sea as a dragon, in the Babylonian telling. The sky is half of her.",,draft
+myths:marduk,myths,god or hero,Marduk,,,,,Sky and storm,Mesopotamian,"Babylon’s own god, promoted for killing Tiamat.",,draft
+myths:gilgamesh,myths,god or hero,Gilgamesh,,,,,Heroes and mortals,Mesopotamian,"A king who lost his best friend, and went looking for a way not to die.",,draft
+myths:utnap,myths,god or hero,Utnapishtim,,,,,Heroes and mortals,Mesopotamian,"The man with the boat, and the only one given eternal life.",,draft
+myths:brahma,myths,god or hero,Brahma,,,,,Creators and first beings,Hindu,Creates each universe in turn.,,draft
+myths:vishnu,myths,god or hero,Vishnu,,,,,Sky and storm,Hindu,"Keeps the world going, and comes down in person when it goes wrong.",,draft
+myths:shiva,myths,god or hero,Shiva,,,,,Creators and first beings,Hindu,"Destroyer, dancer and meditator. An ending makes room.",,draft
+myths:saraswati,myths,god or hero,Saraswati,,,,,Wisdom and craft,Hindu,"Learning, music and a white swan.",,draft
+myths:lakshmi,myths,god or hero,Lakshmi,,,,,Love and home,Hindu,"Fortune and beauty, who rose from an ocean of milk.",,draft
+myths:parvati,myths,god or hero,Parvati,,,,,Love and home,Hindu,Won Shiva by out-meditating him.,,draft
+myths:himavat,myths,god or hero,Himavat,,,,,Earth and harvest,Hindu,"The Himalaya, as a king.",,draft
+myths:ganga,myths,god or hero,Ganga,,,,,Sea and rivers,Hindu,"The river Ganges, caught in Shiva’s hair so that her fall would not break the Earth.",,draft
+myths:ganesha,myths,god or hero,Ganesha,,,,,Wisdom and craft,Hindu,"Remover of obstacles, prayed to first of all.",,draft
+myths:kartik,myths,god or hero,Kartikeya (Murugan),,,,,War,Hindu,"Commander of the gods’ army, and very dear to the Tamils.",,draft
+myths:durga,myths,god or hero,Durga,,,,,War,Hindu,"Made from the combined power of all the gods, for a demon none of them could beat.",,draft
+myths:kali,myths,god or hero,Kali,,,,,War,Hindu,"Time and fury, and to her devotees a mother.",,draft
+myths:rama,myths,god or hero,Rama,,,,,Heroes and mortals,Hindu,A form of Vishnu. The perfect king crosses the sea to bring home his wife.,,draft
+myths:sita,myths,god or hero,Sita,,,,,Love and home,Hindu,"Found in a furrow, and stolen by a ten-headed king.",,draft
+myths:krishna,myths,god or hero,Krishna,,,,,Heroes and mortals,Hindu,"A form of Vishnu: butter thief, flute player and teacher on a battlefield.",,draft
+myths:hanuman,myths,god or hero,Hanuman,,,,,Heroes and mortals,Hindu,Leapt to Lanka in one bound. Strength in the service of love.,,draft
+myths:vayu,myths,god or hero,Vayu,,,,,Sky and storm,Hindu,The wind.,,draft
+myths:indra,myths,god or hero,Indra,,,,,Sky and storm,Hindu,King of the gods in the oldest hymns. Killed the dragon who was holding back the water.,,draft
+myths:vritra,myths,god or hero,Vritra,,,,,Monsters and beasts,Hindu,That dragon.,,draft
+myths:manu,myths,god or hero,Manu,,,,,Heroes and mortals,Hindu,"Kind to a small fish, which turned out to be Vishnu, with news of a flood.",,draft
+myths:surya,myths,god or hero,Surya,,,,,"Sun, moon and light",Hindu,"The sun, in a chariot with seven horses.",,draft
+myths:yama,myths,god or hero,Yama,,,,,Death and the underworld,Hindu,"The first to die, and so the king of the dead.",,draft
+myths:danu,myths,god or hero,Danu,,,,,Earth and harvest,Irish,The mother after whom the whole tribe is named.,,draft
+myths:dagda,myths,god or hero,The Dagda,,,,,Earth and harvest,Irish,"A huge, jolly god with a pot that never empties and a club that can also bring you back.",,draft
+myths:morrigan,myths,god or hero,The Morrígan,,,,,War,Irish,A crow over the battlefield.,,draft
+myths:brigid,myths,god or hero,Brigid,,,,,Wisdom and craft,Irish,"Poetry, healing and smithing. Later remembered as a saint too.",,draft
+myths:oengus,myths,god or hero,Óengus,,,,,Love and home,Irish,"Young love, with birds for kisses.",,draft
+myths:lugh,myths,god or hero,Lugh,,,,,"Sun, moon and light",Irish,Master of every skill at once. August is still named after him in Irish.,,draft
+myths:balor,myths,god or hero,Balor,,,,,Monsters and beasts,Irish,One eye that kills what it sees. His grandson Lugh knocked it out.,,draft
+myths:cu,myths,god or hero,Cú Chulainn,,,,,Heroes and mortals,Irish,"Held off an army alone, tied to a stone at the end so as to die standing.",,draft
+myths:lir,myths,god or hero,Lir,,,,,Sea and rivers,Irish,The sea.,,draft
+myths:manannan,myths,god or hero,Manannán,,,,,Sea and rivers,Irish,"Rides across the waves as if they were a field, and gave his name to the Isle of Man.",,draft
+myths:children,myths,god or hero,The Children of Lir,,,,,Heroes and mortals,Irish,Four children turned into swans for 900 years. Their father is a different Lir.,,draft
+myths:rod,myths,god or hero,Rod,,,,,Creators and first beings,Slavic,"Birth, kin and fate, perhaps the oldest of them.",,draft
+myths:svarog,myths,god or hero,Svarog,,,,,Wisdom and craft,Slavic,The heavenly smith.,,draft
+myths:dazhbog,myths,god or hero,Dazhbog,,,,,"Sun, moon and light",Slavic,"The sun, giver of gifts.",,draft
+myths:perun,myths,god or hero,Perun,,,,,Sky and storm,Slavic,"Thunder, oak trees and axes.",,draft
+myths:veles,myths,god or hero,Veles,,,,,Tricksters,Slavic,"Cattle, magic and the wet places below. Steals from Perun, and gets chased by lightning.",,draft
+myths:mokosh,myths,god or hero,Mokosh,,,,,Earth and harvest,Slavic,"The damp Earth, spinning and women’s work.",,draft
+myths:morana,myths,god or hero,Morana,,,,,Death and the underworld,Slavic,Winter. Her straw figure is still burnt or drowned in spring.,,draft
+myths:yarilo,myths,god or hero,Yarilo,,,,,Earth and harvest,Slavic,"Spring, who dies at harvest and returns.",,draft
+myths:baba,myths,god or hero,Baba Yaga,,,,,Tricksters,Slavic,"A hut on chicken legs. She may help you, or eat you.",,draft
+myths:izanagi,myths,god or hero,Izanagi,,,,,Creators and first beings,Japanese (Shinto),"Stirred the sea with a spear, and the drops became Japan.",,draft
+myths:izanami,myths,god or hero,Izanami,,,,,Death and the underworld,Japanese (Shinto),"Died giving birth to fire, and became the queen below.",,draft
+myths:amaterasu,myths,god or hero,Amaterasu,,,,,"Sun, moon and light",Japanese (Shinto),"The sun. Once hid in a cave, and was brought out by a joke and a mirror.",,draft
+myths:tsuku,myths,god or hero,Tsukuyomi,,,,,"Sun, moon and light",Japanese (Shinto),The moon. He and the sun no longer speak.,,draft
+myths:susanoo,myths,god or hero,Susanoo,,,,,Sky and storm,Japanese (Shinto),"Storms. Thrown out of heaven, he then killed an eight-headed serpent.",,draft
+myths:orochi,myths,god or hero,Yamata no Orochi,,,,,Monsters and beasts,Japanese (Shinto),"Eight heads, eight tails and a weakness for rice wine.",,draft
+myths:okuni,myths,god or hero,Ōkuninushi,,,,,Earth and harvest,Japanese (Shinto),"Kind to a skinned rabbit, and rewarded with a country.",,draft
+myths:ninigi,myths,god or hero,Ninigi,,,,,Heroes and mortals,Japanese (Shinto),"The sun’s grandson came down with rice, a mirror and a sword.",,draft
+myths:inari,myths,god or hero,Inari,,,,,Earth and harvest,Japanese (Shinto),"Rice, business and foxes. About a third of Japan’s shrines are hers, or his.",,draft
+myths:kagut,myths,god or hero,Kagutsuchi,,,,,Monsters and beasts,Japanese (Shinto),Fire. His birth killed his mother.,,draft
+myths:pangu,myths,god or hero,Pangu,,,,,Creators and first beings,Chinese,Hatched from an egg and pushed the sky up for 18000 years.,,draft
+myths:nuwa,myths,god or hero,Nüwa,,,,,Creators and first beings,Chinese,"Made people from yellow clay, and mended a hole in the sky.",,draft
+myths:fuxi,myths,god or hero,Fuxi,,,,,Wisdom and craft,Chinese,"Taught fishing, writing and how to read the future.",,draft
+myths:jade,myths,god or hero,The Jade Emperor,,,,,Sky and storm,Chinese,Head of the heavenly government.,,draft
+myths:xiwang,myths,god or hero,Queen Mother of the West,,,,,Love and home,Chinese,Grows peaches that ripen every 3000 years and make you immortal.,,draft
+myths:yi,myths,god or hero,Hou Yi,,,,,Heroes and mortals,Chinese,Shot down nine of ten suns.,,draft
+myths:change,myths,god or hero,Chang’e,,,,,"Sun, moon and light",Chinese,Drank her husband’s potion and floated to the Moon. China’s lunar probes are named after her.,,draft
+myths:wukong,myths,god or hero,Sun Wukong,,,,,Tricksters,Chinese,"The Monkey King. Stole the peaches, fought heaven and ended up enlightened.",,draft
+myths:gun,myths,god or hero,Gun,,,,,Heroes and mortals,Chinese,"Stole magic soil to stop the flood, and failed.",,draft
+myths:yu,myths,god or hero,Yu the Great,,,,,Heroes and mortals,Chinese,"Dug channels for 13 years instead, and walked past his own door three times.",,draft
+myths:long,myths,god or hero,Yinglong,,,,,Monsters and beasts,Chinese,A winged dragon who brings rain. Dragons here are mostly good news.,,draft
+myths:ometeotl,myths,god or hero,Ometeotl,,,,,Creators and first beings,Aztec,Two in one: the father and mother of the gods.,,draft
+myths:tezca,myths,god or hero,Tezcatlipoca,,,,,Tricksters,Aztec,The Smoking Mirror. He lost a foot to the Earth monster.,,draft
+myths:quetzal,myths,god or hero,Quetzalcoatl,,,,,Wisdom and craft,Aztec,The Feathered Serpent. Fetched the bones of the dead to make us.,,draft
+myths:xipe,myths,god or hero,Xipe Totec,,,,,Earth and harvest,Aztec,"Sheds his skin like a seed, so that spring can come.",,draft
+myths:huitzi,myths,god or hero,Huitzilopochtli,,,,,War,Aztec,Born fully armed. Led the Aztecs to an eagle on a cactus.,,draft
+myths:coatlicue,myths,god or hero,Coatlicue,,,,,Earth and harvest,Aztec,Mother Earth in a skirt of snakes.,,draft
+myths:coyol,myths,god or hero,Coyolxauhqui,,,,,"Sun, moon and light",Aztec,"The moon, defeated by her brother each morning.",,draft
+myths:tlaloc,myths,god or hero,Tlaloc,,,,,Sky and storm,Aztec,"Rain, with goggle eyes and fangs.",,draft
+myths:chalchi,myths,god or hero,Chalchiuhtlicue,,,,,Sea and rivers,Aztec,Rivers and lakes. Her flood ended the fourth world.,,draft
+myths:mictl,myths,god or hero,Mictlantecuhtli,,,,,Death and the underworld,Aztec,"Keeps the bones, and tried to get them back.",,draft
+myths:cipac,myths,god or hero,Cipactli,,,,,Monsters and beasts,Aztec,A crocodile monster floating in the dark. The Earth is her back.,,draft
+myths:heart,myths,god or hero,Heart of Sky,,,,,Creators and first beings,Maya,"Also called Huracan, which may be where “hurricane” comes from.",,draft
+myths:kukul,myths,god or hero,Q’uq’umatz,,,,,Creators and first beings,Maya,"The feathered serpent in the still water. Made people from mud, then wood, then maize.",,draft
+myths:xpiya,myths,god or hero,Xpiyacoc,,,,,Wisdom and craft,Maya,"The first grandfather, and a counter of days.",,draft
+myths:xmuc,myths,god or hero,Xmucane,,,,,Love and home,Maya,The first grandmother. Ground the maize that became us.,,draft
+myths:hunhun,myths,god or hero,One Hunahpu,,,,,Earth and harvest,Maya,"Lost a ball game in the underworld, and his head. The Maize God in many paintings.",,draft
+myths:xquic,myths,god or hero,Xquic,,,,,Love and home,Maya,"Daughter of a lord of death. Spoke to a skull in a tree, and had twins.",,draft
+myths:hunah,myths,god or hero,Hunahpu,,,,,Heroes and mortals,Maya,"One of the Hero Twins. He became the sun, or by some accounts Venus.",,draft
+myths:xbal,myths,god or hero,Xbalanque,,,,,Heroes and mortals,Maya,The other. He became the moon.,,draft
+myths:onedeath,myths,god or hero,One Death and Seven Death,,,,,Death and the underworld,Maya,"Lords of Xibalba, the place of fear, who cheat at ball games.",,draft
+myths:vucub,myths,god or hero,Seven Macaw,,,,,Monsters and beasts,Maya,A vain bird who said that he was the sun.,,draft
+myths:olodu,myths,god or hero,Olodumare,,,,,Creators and first beings,Yoruba,"The owner of heaven, too great to have a shrine.",,draft
+myths:obatala,myths,god or hero,Obatala,,,,,Creators and first beings,Yoruba,Shaped people from clay. Protects those who are born different.,,draft
+myths:oduduwa,myths,god or hero,Oduduwa,,,,,Creators and first beings,Yoruba,"Climbed down a chain with soil, a chicken and a palm nut, and made dry land.",,draft
+myths:orunmila,myths,god or hero,Orunmila,,,,,Wisdom and craft,Yoruba,"Knows every fate, and can be asked.",,draft
+myths:eshu,myths,god or hero,Eshu,,,,,Tricksters,Yoruba,Messenger at the crossroads. Always greet him first.,,draft
+myths:yemoja,myths,god or hero,Yemoja,,,,,Sea and rivers,Yoruba,"Mother of waters, and in Brazil of the sea.",,draft
+myths:shango,myths,god or hero,Shango,,,,,Sky and storm,Yoruba,"Thunder, drums and an axe with two heads.",,draft
+myths:ogun,myths,god or hero,Ogun,,,,,War,Yoruba,"Iron, from swords to surgery to car engines.",,draft
+myths:oshun,myths,god or hero,Oshun,,,,,Love and home,Yoruba,"Sweet water, honey and gold. Once saved the world after being left out of a meeting.",,draft
+myths:oya,myths,god or hero,Oya,,,,,Sky and storm,Yoruba,"Wind, and the gate of the graveyard.",,draft
+myths:ranginui,myths,god or hero,Ranginui,,,,,Sky and storm,Māori,"The sky father, pushed away from the Earth. Rain is his tears.",,draft
+myths:papa,myths,god or hero,Papatūānuku,,,,,Earth and harvest,Māori,The Earth mother. Mist is her sigh.,,draft
+myths:tane,myths,god or hero,Tāne,,,,,Earth and harvest,Māori,Lay on his back and pushed his parents apart. Forests and birds are his.,,draft
+myths:tanga,myths,god or hero,Tangaroa,,,,,Sea and rivers,Māori,"The sea, always at war with the forest.",,draft
+myths:tawhiri,myths,god or hero,Tāwhirimātea,,,,,Sky and storm,Māori,Winds. The only son who took his father’s side.,,draft
+myths:tu,myths,god or hero,Tūmatauenga,,,,,War,Māori,"War, and the ancestor of people.",,draft
+myths:rongo,myths,god or hero,Rongo,,,,,Earth and harvest,Māori,Peace and sweet potatoes.,,draft
+myths:hine,myths,god or hero,Hine-nui-te-pō,,,,,Death and the underworld,Māori,"Guards the dead like a mother. Māui tried to cheat her, and a bird laughed.",,draft
+myths:maui,myths,god or hero,Māui,,,,,Tricksters,Māori,"Fished up the North Island, slowed the sun and stole fire from fingernails.",,draft
+myths:mahuika,myths,god or hero,Mahuika,,,,,Death and the underworld,Māori,"The keeper of fire, in her fingernails.",,draft
+myths:sedna,myths,god or hero,Sedna,,,,,Sea and rivers,Inuit,"Her fingers became seals and whales. When people break the rules, she keeps the animals back.",,draft
+myths:anguta,myths,god or hero,Sedna’s father,,,,,Death and the underworld,Inuit,"Threw her from the boat, and now lives with her below.",,draft
+myths:siku,myths,god or hero,Sun (Siqiniq),,,,,"Sun, moon and light",Inuit,Runs across the sky with a torch.,,draft
+myths:aning,myths,god or hero,Moon (Aningaaq),,,,,"Sun, moon and light",Inuit,"Her brother, always chasing her.",,draft
+myths:sila,myths,god or hero,Sila,,,,,Sky and storm,Inuit,"Air, weather and mind, and not quite a person.",,draft
+myths:raven,myths,god or hero,Raven,,,,,Tricksters,Inuit,"Brought daylight to the dark north, in tales of the western Arctic.",,draft
+myths:nanuq,myths,god or hero,Nanuq,,,,,Monsters and beasts,Inuit,"Master of the polar bears, who decides whether a hunter deserves one.",,draft
+myths:flood,myths,story,The great flood,,,,,,Shared stories,"The world is drowned, and somebody is warned. Many early cities stood on rivers that flooded, which may be reason enough. The Mesopotamian version is older than the Bible’s and close to it in detail.",,draft
+myths:below,myths,story,Going down to the land of the dead,,,,,,Shared stories,"Someone goes below to fetch or free a person they love. There is nearly always a rule, and it is nearly always broken.",,draft
+myths:fire,myths,story,Stealing fire,,,,,,Shared stories,"Fire belongs to somebody else, and a trickster takes it for us.",,draft
+myths:dragon,myths,story,The hero and the serpent,,,,,,Shared stories,"A storm god fights a giant snake, often over water. Some scholars think that several of these come from one story, thousands of years old.",,draft
+myths:clay,myths,story,People made from clay,,,,,,Shared stories,Potters imagining a potter.,,draft
+myths:body,myths,story,A world made from a body,,,,,,Shared stories,"Something enormous dies or is cut up, and becomes the land and sky.",,draft
+myths:parents,myths,story,Pushing the sky off the Earth,,,,,,Shared stories,"Sky and Earth are parents lying too close together, and their children need room.",,draft
+myths:sunhide,myths,story,The sun goes missing,,,,,,Shared stories,"The light hides, is stolen or misbehaves, and someone clever puts it right.",,draft
+myths:spring,myths,story,The one who goes and comes back,,,,,,Shared stories,"A god dies or goes below, and the plants go too. Then spring.",,draft
+myths:twins,myths,story,"Brothers at odds, twins at work",,,,,,Shared stories,Pairs who build the world or break it.,,draft
+myths:trick,myths,story,The trickster,,,,,,Shared stories,"Breaks the rules, starts the trouble and gives us our best things.",,draft
+myths:end,myths,story,How the world ends,,,,,,Shared stories,"Some worlds end once, and some go round again.",,draft
+myths:bird,myths,story,The world on a tree or a chain,,,,,,Shared stories,A road between above and below.,,draft
+myths:weigh,myths,story,Judged after death,,,,,,Shared stories,Somebody checks what sort of person you were.,,draft
+myths:thunder,myths,story,The thunderer,,,,,,Shared stories,"Axe, hammer or bolt: storms look like somebody hitting something.",,draft

@@ -1,0 +1,191 @@
+from,to,kind,year,note,source,status
+life:trex,films:jurassic/jp1,joined to,,"T. rex saves everybody at the end, by accident.",,draft
+life:veloc,films:jurassic/jp1,joined to,,"The film’s raptors are far too big. The real ones were the size of a turkey, with feathers.",,draft
+life:diplo,films:jurassic/jp1,joined to,,Long-necked giants are the first dinosaurs the visitors see.,,draft
+life:spino,films:jurassic/jp3,joined to,,It beats a T. rex on screen. They lived 25 million years apart.,,draft
+life:quetz,films:jurassic/jp7,joined to,,One of the three giants whose blood they need.,,draft
+life:chimp,films:apes/z6,joined to,,Caesar is a chimpanzee.,,draft
+life:gorilla,films:apes/z1,joined to,,The army is made of gorillas.,,draft
+life:mammoth,crowns:d.oldk,joined to,,The last mammoths were still alive when the pyramids were built.,,draft
+life:horse,crowns:d.mongol,joined to,,"Each Mongol rider took several horses, and the empire was as wide as they could ride.",,draft
+life:eleph,crowns:d.seleu,joined to,,Its founder gave up provinces for 500 war elephants.,,draft
+life:dodo,crowns:d.orange,joined to,,"Dutch sailors reached Mauritius in 1598, and the dodo was gone within a century.",,draft
+life:chick,inventions:vaccine,joined to,,Louis Pasteur found out how to weaken a germ while studying chicken cholera.,,draft
+life:yeast,crowns:d.oldk,joined to,,Pyramid builders were paid partly in bread and beer.,,draft
+life:fungi,crowns:i.penic,joined to,,The first antibiotic came from a mould.,,draft
+life:cat,myths:hathor,joined to,,"Cats were sacred in Egypt, and Hathor could turn into a lioness.",,draft
+life:gink,crowns:i.print,joined to,,"Some of the oldest ginkgos stand in the temple gardens of China, where printing began.",,draft
+life:ichthy,crowns:d.hanov,joined to,,"Mary Anning sold fossils on the beach in George III’s reign, and corrected professors.",,draft
+life:whale,myths:sedna,joined to,,Whales are her cut fingers.,,draft
+life:monkey,myths:hanuman,joined to,,Monkeys are cared for at his temples.,,draft
+life:snake,myths:vritra,joined to,,One of the oldest monsters in any story is a snake.,,draft
+life:coel,crowns:d.windsor,joined to,,"Found in 1938 off South Africa, while George VI was king there.",,draft
+myths:gilgamesh,crowns:d.sumer,joined to,,He was probably a real king of Uruk.,,draft
+myths:amaterasu,crowns:d.yamato,joined to,,Japan’s emperors claim descent from her.,,draft
+myths:horus,crowns:d.oldk,joined to,,Every pharaoh was Horus while alive.,,draft
+myths:osiris,crowns:d.e18,joined to,,And Osiris once dead.,,draft
+myths:isis,crowns:p.cleo,joined to,,Cleopatra dressed as Isis in public.,,draft
+myths:zeus,crowns:d.argead,joined to,,Alexander the Great was told that he was the son of Zeus.,,draft
+myths:quetzal,crowns:d.aztec,joined to,,Priests of the Feathered Serpent served in the Aztec capital.,,draft
+myths:kukul,films:mcu/m30,joined to,,The film’s sea king is named after the Maya feathered serpent.,,draft
+myths:tlaloc,films:mcu/m30,joined to,,His underwater city takes its name from Tlaloc’s paradise.,,draft
+myths:thor,films:mcu/m4,joined to,,"The Marvel Thor borrows the hammer and leaves out the goats, at first.",,draft
+myths:loki,films:mcu/lok,joined to,,From Norse troublemaker to star of his own series.,,draft
+myths:hel,films:mcu/m17,joined to,,"Hela is Loki’s daughter in the myths, and Thor’s sister in the film.",,draft
+myths:odin,films:mcu/m17,joined to,,The film is named after the end of the world that he knows is coming.,,draft
+myths:zeus,films:mcu/m29,joined to,,"He turns up, to disappoint everybody.",,draft
+myths:gilgamesh,films:mcu/m26,joined to,,He fights beside the other Eternals.,,draft
+myths:prometheus,films:alien/a1,joined to,,The ship is named after the Titan who made people and was punished for it.,,draft
+myths:apollo,films:bsg/g0,joined to,,"The pilots’ names, and the colonies’ gods, are Greek.",,draft
+myths:apollo,space:apollo11,joined to,,NASA named the Moon programme after him.,,draft
+myths:change,space:change4,joined to,,China’s lunar probes carry her name.,,draft
+myths:shango,music:samba,joined to,,"Yoruba gods and rhythms crossed to Brazil with enslaved people, and are inside samba.",,draft
+myths:yemoja,music:gilgil,joined to,,"He has sung for her under her Brazilian name, Iemanjá.",,draft
+myths:anubis,crowns:d.e18,joined to,,The jackal watched over the tombs in the Valley of the Kings.,,draft
+music:tansen,crowns:p.akbar,joined to,,He was one of the “nine jewels” of Akbar’s court.,,draft
+music:tansen,crowns:d.mughal,joined to,,He sang for the Mughals.,,draft
+music:marley,crowns:d.solom,joined to,,"Rastafarians honour Haile Selassie, whose speech became the words of Marley’s “War”.",,draft
+music:beethoven,crowns:p.napoleon,joined to,,"He dedicated a symphony to Napoleon, then scratched out the name so hard that he tore the page.",,draft
+music:bach,crowns:p.fredgr,joined to,,"Frederick the Great gave him an impossible tune, and he turned it into a masterpiece.",,draft
+music:beatles,crowns:p.eliz2,joined to,,Honoured by the queen in 1965. John Lennon sent his medal back.,,draft
+music:pistols,crowns:p.eliz2,joined to,,Released their anti-royal single during her Silver Jubilee.,,draft
+music:queen,crowns:p.eliz2,joined to,,Brian May played the national anthem on her palace roof in 2002.,,draft
+music:sabbath,films:mcu/m1,joined to,,"“Iron Man” plays over the end credits, though the song is not about him.",,draft
+music:kendrick,films:mcu/m18,joined to,,He put together the album that goes with the film.,,draft
+music:daft,films:tron/tr2,joined to,,"They wrote the music, and appear in the film in their helmets.",,draft
+music:berry,films:bttf/f1,joined to,,Marty plays “Johnny B. Goode” three years early.,,draft
+music:jackson,films:mcu/m10,joined to,,A Jackson 5 song sends the film out dancing.,,draft
+music:bowie,films:mcu/m10,joined to,,On the mixtape.,,draft
+music:zeppelin,films:mcu/m17,joined to,,“Immigrant Song” is itself about Vikings.,,draft
+music:debussy,music:gamelan,joined to,,Heard one in Paris in 1889.,,draft
+music:gamelan,crowns:d.hameng,joined to,,The sultans of Central Java have kept court gamelans for centuries.,,draft
+music:calypso,crowns:d.windsor,joined to,,Lord Kitchener sang one about London as he stepped off the ship Windrush in 1948.,,draft
+music:opera,crowns:d.medici,joined to,,"The first operas were staged in Medici Florence, for a royal wedding.",,draft
+music:flamenco,crowns:d.nasrid,joined to,,Its roots reach back to the Spain of the last Muslim kings.,,draft
+music:spirit,crowns:i.abol,joined to,,Sung by enslaved people before abolition.,,draft
+music:techno,crowns:i.car,joined to,,"Made in Detroit, the car city.",,draft
+crowns:i.space,films:trek/s1,joined to,,The first space shuttle was named Enterprise after a letter campaign by fans.,,draft
+crowns:i.cell,films:trek/s2,joined to,,Its inventor has said that Star Trek’s communicator was in his mind.,,draft
+crowns:i.dna,films:jurassic/jp1,joined to,,The whole plot.,,draft
+crowns:i.print,crowns:p.henry8,joined to,,His break with Rome was fought in printed pamphlets.,,draft
+crowns:i.farm,life:grass,joined to,,"Wheat, rice and maize are all grasses.",,draft
+crowns:i.silk,crowns:d.justin,joined to,,Justinian’s monks smuggled silkworms out in hollow canes.,,draft
+crowns:i.potato,crowns:p.fredgr,joined to,,He ordered his peasants to plant it.,,draft
+crowns:i.inoc,crowns:p.cath2,joined to,,"Catherine the Great was inoculated first, to show that it was safe.",,draft
+crowns:i.anaes,crowns:p.victoria,joined to,,She used chloroform in childbirth in 1853.,,draft
+crowns:i.phone,crowns:d.braga,joined to,,Brazil’s emperor made the telephone famous.,,draft
+crowns:i.magna,crowns:p.john,joined to,,"He sealed it, and cancelled it.",,draft
+crowns:i.coffee,crowns:d.ottom,joined to,,"Coffee houses spread through the Ottoman Empire, and one sultan had drinkers executed.",,draft
+crowns:i.chess,crowns:d.gupta,joined to,,It probably began in Gupta India.,,draft
+crowns:i.paper,crowns:d.han,joined to,,Announced at the Han court in AD 105.,,draft
+crowns:i.farm,inventions:farm,same thing as,,"The same thing, seen from two topics.",,draft
+crowns:i.wheel,inventions:wheel,same thing as,,"The same thing, seen from two topics.",,draft
+crowns:i.write,inventions:write,same thing as,,"The same thing, seen from two topics.",,draft
+crowns:i.iron,inventions:iron,same thing as,,"The same thing, seen from two topics.",,draft
+crowns:i.paper,inventions:paper,same thing as,,"The same thing, seen from two topics.",,draft
+crowns:i.print,inventions:print1,same thing as,,"The same thing, seen from two topics.",,draft
+crowns:i.windmill,inventions:windmill,same thing as,,"The same thing, seen from two topics.",,draft
+crowns:i.powder,inventions:powder,same thing as,,"The same thing, seen from two topics.",,draft
+crowns:i.compass,inventions:compass,same thing as,,"The same thing, seen from two topics.",,draft
+crowns:i.glasses,inventions:specs,same thing as,,"The same thing, seen from two topics.",,draft
+crowns:i.clock,inventions:clock,same thing as,,"The same thing, seen from two topics.",,draft
+crowns:i.scope,inventions:tele,same thing as,,"The same thing, seen from two topics.",,draft
+crowns:i.steam,inventions:steam,same thing as,,"The same thing, seen from two topics.",,draft
+crowns:i.rail,inventions:train,same thing as,,"The same thing, seen from two topics.",,draft
+crowns:i.wire,inventions:telegraph,same thing as,,"The same thing, seen from two topics.",,draft
+crowns:i.phone,inventions:phone,same thing as,,"The same thing, seen from two topics.",,draft
+crowns:i.light,inventions:bulb,same thing as,,"The same thing, seen from two topics.",,draft
+crowns:i.car,inventions:car,same thing as,,"The same thing, seen from two topics.",,draft
+crowns:i.radio,inventions:radio,same thing as,,"The same thing, seen from two topics.",,draft
+crowns:i.fly,inventions:plane,same thing as,,"The same thing, seen from two topics.",,draft
+crowns:i.penic,inventions:penic,same thing as,,"The same thing, seen from two topics.",,draft
+crowns:i.anaes,inventions:anaes,same thing as,,"The same thing, seen from two topics.",,draft
+crowns:i.dna,inventions:dna,same thing as,,"The same thing, seen from two topics.",,draft
+crowns:i.space,inventions:sat,same thing as,,"The same thing, seen from two topics.",,draft
+crowns:i.web,inventions:web,same thing as,,"The same thing, seen from two topics.",,draft
+crowns:i.cell,inventions:mobile,same thing as,,"The same thing, seen from two topics.",,draft
+crowns:i.inoc,inventions:vaccine,joined to,,Inoculation used smallpox itself. Vaccination used a milder cousin.,,draft
+crowns:i.germ,inventions:germ,joined to,,"Once germs were understood, surgeons began to kill them.",,draft
+inventions:sat,space:sputnik,joined to,,The first one.,,draft
+inventions:rocket,space:sputnik,joined to,,"No rocket, no orbit.",,draft
+inventions:rocket,films:trek/s8,joined to,,"In the film, a rocket turns into the first ship faster than light.",,draft
+inventions:gps,space:webb,joined to,,"Both need Einstein’s sums, or their timing would drift.",,draft
+inventions:fire,myths:prometheus,joined to,,"He stole it for us, and paid for it.",,draft
+inventions:fire,myths:maui,joined to,,He tricked fire out of his ancestor’s fingernails.,,draft
+inventions:beer,myths:hathor,joined to,,Red beer put her to sleep and saved the human race.,,draft
+inventions:iron,myths:hephaistos,joined to,,"The god of the forge, with burnt hands and a limp.",,draft
+inventions:write,myths:thoth,joined to,,Egyptians said that he invented it.,,draft
+inventions:rope,life:human,joined to,,People and Neanderthals both made it.,,draft
+inventions:can,crowns:p.napoleon,joined to,,He offered a prize for a way to feed an army.,,draft
+inventions:battery,crowns:p.napoleon,joined to,,Volta showed it to him in Paris.,,draft
+inventions:antik,crowns:d.ptol,joined to,,The same Greek world of gears and star charts as Ptolemaic Alexandria.,,draft
+inventions:penic,life:fungi,joined to,,Made by a mould on a forgotten dish.,,draft
+inventions:crispr,life:bact,joined to,,"Bacteria invented it first, to fight viruses.",,draft
+inventions:plane,life:bird,joined to,,The Wrights watched birds twist their wings.,,draft
+inventions:sound,music:blues,joined to,,Recording carried the blues out of the Delta.,,draft
+inventions:radio,music:rocknroll,joined to,,"Teenagers heard it at night, from stations their parents did not know.",,draft
+inventions:trans,music:rocknroll,joined to,,The pocket radio took it out of the living room.,,draft
+inventions:chip,music:hiphop,joined to,,Samplers and drum machines run on chips.,,draft
+inventions:loom,inventions:engine,joined to,,Ada Lovelace said that the engine weaves algebra as the loom weaves flowers.,,draft
+inventions:llm,films:term/t1,joined to,,"An old fear, with a new address.",,draft
+inventions:llm,films:bladerunner/b1,joined to,,The film’s test asks whether you can tell.,,draft
+inventions:print1,crowns:d.tang,joined to,,Block printing grew up in Tang China.,,draft
+inventions:compass,crowns:d.song,joined to,,Shen Kuo described it in Song China.,,draft
+inventions:steel,crowns:d.chola,joined to,,South Indian steel was traded across the ocean.,,draft
+inventions:nuke,films:bttf/f1,joined to,,The car needs 1.21 gigawatts.,,draft
+inventions:gpu,films:tron/tr1,joined to,,One of the first films to use long computer-made scenes.,,draft
+space:voyager1,music:berry,joined to,,“Johnny B. Goode” is on the golden record.,,draft
+space:voyager1,music:bach,joined to,,Bach opens the music on the golden record.,,draft
+space:voyager1,music:beethoven,joined to,,A late quartet closes the golden record.,,draft
+space:voyager2,music:gamelan,joined to,,Javanese gamelan is on the record it carries.,,draft
+space:voyager1,films:trek/s1,joined to,,The film’s mysterious V’ger is a lost Voyager probe.,,draft
+space:lucy,life:lucy,joined to,,"Named after the fossil, which was named after a Beatles song.",,draft
+space:lucy,music:beatles,joined to,,The fossil was named after the song that was playing at the camp.,,draft
+space:laika,life:dog,joined to,,A stray from the streets of Moscow.,,draft
+space:yutu,myths:change,joined to,,Her rabbit gave the rover its name.,,draft
+space:juno,myths:hera,joined to,,"Juno, her Roman self, could see through Jupiter’s clouds.",,draft
+space:saturn,myths:kronos,joined to,,His Roman name.,,draft
+space:neptune,myths:poseidon,joined to,,His Roman name.,,draft
+space:mars,myths:ares,joined to,,His Roman name.,,draft
+space:venus,myths:aphrodite,joined to,,Her Roman name.,,draft
+space:jupiter,myths:zeus,joined to,,His Roman name.,,draft
+space:mercury,myths:hermes,joined to,,"His Roman name, for the quickest planet.",,draft
+space:pluto,myths:hades,joined to,,His Roman name.,,draft
+space:shuttle,films:trek/s1,joined to,,The test shuttle was called Enterprise after a fan campaign.,,draft
+space:apollo11,music:bowie,joined to,,“Space Oddity” came out nine days before launch.,,draft
+space:uranus,crowns:p.george3,joined to,,Its finder wanted to name it after George III.,,draft
+space:persev,inventions:plane,joined to,,The helicopter carried a scrap of cloth from the Wright brothers’ aeroplane.,,draft
+london:londinium,crowns:d.jclau,joined to,,Founded in the reign of Claudius.,,draft
+london:tower,crowns:d.norman,joined to,,"William the Conqueror’s threat, in stone.",,draft
+london:tower,crowns:p.anneb,joined to,,She was executed here in 1536.,,draft
+london:hampton,crowns:p.henry8,joined to,,He admired it so much that he took it.,,draft
+london:hydepark,crowns:p.henry8,joined to,,His hunting ground.,,draft
+london:hydepark,crowns:p.charles1,joined to,,He opened it to everybody.,,draft
+london:execut,crowns:p.charles1,joined to,,The only English king to be tried and executed.,,draft
+london:abbey,crowns:p.eliz2,joined to,,Married and crowned here.,,draft
+london:buck,crowns:p.victoria,joined to,,The first monarch to live here.,,draft
+london:crystal,crowns:p.albert,joined to,,His idea.,,draft
+london:va,crowns:p.albert,joined to,,Paid for by the Great Exhibition’s profits.,,draft
+london:rah,crowns:p.albert,joined to,,Victoria had it named after him.,,draft
+london:rah,music:hendrix,joined to,,He played here in 1969.,,draft
+london:globe,crowns:p.james6,joined to,,Shakespeare’s company became the King’s Men.,,draft
+london:nhm,life:diplo,joined to,,A cast of Diplodocus stood in the hall for decades.,,draft
+london:nhm,life:whale,joined to,,A blue whale now dives through the main hall.,,draft
+london:cp2,life:iguan,joined to,,"The first life-size dinosaur models, with the Iguanodon’s thumb on its nose.",,draft
+london:obs,inventions:clock,joined to,,Built so that sailors could find where they were.,,draft
+london:sewer,crowns:i.germ,joined to,,"He built it to remove the smell, and it removed the cholera.",,draft
+london:broad,crowns:i.germ,joined to,,Snow worked it out before anybody could see the germ.,,draft
+london:abbeyrd,music:beatles,joined to,,They walked across it in August 1969.,,draft
+london:windrush,music:calypso,joined to,,Lord Kitchener sang on arrival.,,draft
+london:notting,music:calypso,joined to,,"Trinidad’s carnival, in west London.",,draft
+london:wemb,music:queen,joined to,,Their 20 minutes at Live Aid in 1985.,,draft
+london:batter,music:floyd,joined to,,"They flew a pig over it, and it escaped.",,draft
+london:met,inventions:steam,joined to,,"Steam trains, in a tunnel.",,draft
+london:tunnel,inventions:steam,joined to,,"Pumps kept the river out, mostly.",,draft
+london:traf,crowns:p.napoleon,joined to,,Named after a battle that he lost at sea.,,draft
+london:docks,crowns:i.abol,joined to,,Built for sugar grown by enslaved people.,,draft
+london:barbi,inventions:concrete,joined to,,"Hand-hammered concrete, all of it.",,draft
+london:zoo,life:eleph,joined to,,Jumbo lived here before he was sold to a circus.,,draft
+london:kew,life:fern,joined to,,The Victorians were wild about them.,,draft
+london:bigben,inventions:clock,joined to,,Accurate to a second or so. Old pennies adjust it.,,draft
+london:spital,inventions:loom,joined to,,Huguenot silk weavers settled here.,,draft

@@ -1,0 +1,25 @@
+/* Shared by Life, Music and Myths. Each topic sets its own colours and display face in its page. */
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 Figtree,system-ui,sans-serif;display:flex;flex-direction:column;overflow:hidden}
+button,input{font:inherit;color:inherit}button{border:0;background:none;padding:0;cursor:pointer}:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+h1,h2,#big{font-family:var(--face);font-weight:var(--fw,400);line-height:1.05;margin:0}
+header{flex:none;display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding:8px 14px;position:relative;z-index:3}h1{font-size:27px;margin-right:auto;white-space:nowrap}header i{flex-basis:100%;height:0}
+.bt{min-height:44px;padding:0 14px;border-radius:22px;background:var(--up);font-weight:600;white-space:nowrap}.bt.k{background:var(--acc);color:var(--on)}
+.seg{display:flex;background:var(--up);border-radius:22px;padding:3px}.seg button{min-height:40px;padding:0 14px;border-radius:20px;font-weight:600}.seg [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#main{flex:1;min-height:0;position:relative}#cv{position:absolute;inset:0;width:100%;height:100%;touch-action:none;display:block;cursor:grab}
+#cap{position:absolute;left:16px;top:2px;pointer-events:none;max-width:min(420px,calc(100% - 80px))}#big{font-size:clamp(36px,8vw,64px);display:block}#sub{display:block;font-weight:600;line-height:1.25}
+#zm{position:absolute;right:12px;top:6px;display:grid;gap:6px}#zm .bt{width:44px;padding:0;font-size:22px}
+#say{flex:none;display:flex;align-items:center;gap:8px;min-height:60px;padding:7px 16px;background:var(--bar)}#say p{flex:1;margin:0;font-size:16px;line-height:1.28}#say .bt{flex:none}
+#scr{flex:none;display:flex;gap:10px;align-items:center;padding:6px 16px max(10px,env(safe-area-inset-bottom));background:var(--bar)}#scr:empty{display:none}#say:last-of-type{padding-bottom:max(10px,env(safe-area-inset-bottom))}
+#play{width:52px;height:52px;border-radius:50%;background:var(--acc);display:grid;place-items:center;flex:none}#play svg{width:22px;fill:var(--on)}#trk{flex:1;height:58px;touch-action:none;cursor:ew-resize}
+#pan{position:fixed;z-index:9;background:var(--card);overflow:auto;overscroll-behavior:contain;padding:18px 20px 28px;transition:transform .28s cubic-bezier(.2,.8,.3,1),visibility .28s;box-shadow:0 0 40px #0006}#pan.x{visibility:hidden}
+#pan h2{font-size:31px;padding-right:50px}#pan h3{font-size:18px;margin:20px 0 8px}#pan p{margin:8px 0;max-width:62ch}#cl{position:sticky;float:right;top:0;width:44px;height:44px;border-radius:50%;background:var(--up);display:grid;place-items:center;z-index:2}#cl svg{width:17px}
+.ls{display:grid;gap:4px}.ls button,.ls .no{display:flex;gap:12px;align-items:center;text-align:left;padding:8px 11px;border-radius:12px;min-height:48px;background:var(--up);width:100%}.ls b{display:block;line-height:1.2}.ls small,.sm{display:block;font-size:15px;line-height:1.28;color:var(--dim)}
+.dot{flex:none;width:16px;height:16px;border-radius:50%}.row{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.slots{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0}.slot{text-align:left;padding:9px 12px;border:2px solid var(--dim);border-radius:12px;min-height:62px}.slot[aria-current]{border-color:var(--acc)}.slot small{display:block;font-size:14px;color:var(--dim)}.slot b{line-height:1.15;display:block}
+.q{width:100%;min-height:48px;border:2px solid var(--dim);border-radius:12px;padding:0 14px;background:var(--bg);margin:10px 0;font-size:16px}.ans{font-size:21px;line-height:1.28}.ans b{color:var(--hot,var(--acc))}
+ol.st{list-style:none;margin:10px 0;padding:0;border-left:3px solid var(--acc)}.st li{padding:2px 0 8px 14px}.st button{font-weight:700;min-height:40px;text-align:left}.st p{margin:0!important;color:var(--dim)}
+@media(max-width:899px){#pan{left:0;right:0;bottom:0;max-height:66%;border-radius:20px 20px 0 0}#pan.x{transform:translateY(100%)}#pan.tall{max-height:88%}.do{display:none!important}.seg button{padding:0 11px}.bt{padding:0 12px}#zm .bt,#nav{padding:0}}
+@media(min-width:900px){#pan{top:0;right:0;bottom:0;width:410px}#pan.x{transform:translateX(100%)}body.pn{padding-right:410px}header i,.po{display:none}header{padding:10px 16px}h1{font-size:30px}}
+@media(max-width:380px){h1{font-size:23px}.seg button,.bt{padding:0 9px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

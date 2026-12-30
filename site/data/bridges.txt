@@ -1,0 +1,191 @@
+# Links between topics, written by hand: one thing | another thing | how they are joined
+life:trex|film:jurassic/jp1|T. rex saves everybody at the end, by accident.
+life:veloc|film:jurassic/jp1|The film’s raptors are far too big. The real ones were the size of a turkey, with feathers.
+life:diplo|film:jurassic/jp1|Long-necked giants are the first dinosaurs the visitors see.
+life:spino|film:jurassic/jp3|It beats a T. rex on screen. They lived 25 million years apart.
+life:quetz|film:jurassic/jp7|One of the three giants whose blood they need.
+life:chimp|film:apes/z6|Caesar is a chimpanzee.
+life:gorilla|film:apes/z1|The army is made of gorillas.
+life:mammoth|crown:oldk|The last mammoths were still alive when the pyramids were built.
+life:horse|crown:mongol|Each Mongol rider took several horses, and the empire was as wide as they could ride.
+life:eleph|crown:seleu|Its founder gave up provinces for 500 war elephants.
+life:dodo|crown:orange|Dutch sailors reached Mauritius in 1598, and the dodo was gone within a century.
+life:chick|invention:vaccine|Louis Pasteur found out how to weaken a germ while studying chicken cholera.
+life:yeast|crown:oldk|Pyramid builders were paid partly in bread and beer.
+life:fungi|idea:penic|The first antibiotic came from a mould.
+life:cat|god:hathor|Cats were sacred in Egypt, and Hathor could turn into a lioness.
+life:gink|idea:print|Some of the oldest ginkgos stand in the temple gardens of China, where printing began.
+life:ichthy|crown:hanov|Mary Anning sold fossils on the beach in George III’s reign, and corrected professors.
+life:whale|god:sedna|Whales are her cut fingers.
+life:monkey|god:hanuman|Monkeys are cared for at his temples.
+life:snake|god:vritra|One of the oldest monsters in any story is a snake.
+life:coel|crown:windsor|Found in 1938 off South Africa, while George VI was king there.
+god:gilgamesh|crown:sumer|He was probably a real king of Uruk.
+god:amaterasu|crown:yamato|Japan’s emperors claim descent from her.
+god:horus|crown:oldk|Every pharaoh was Horus while alive.
+god:osiris|crown:e18|And Osiris once dead.
+god:isis|person:cleo|Cleopatra dressed as Isis in public.
+god:zeus|crown:argead|Alexander the Great was told that he was the son of Zeus.
+god:quetzal|crown:aztec|Priests of the Feathered Serpent served in the Aztec capital.
+god:kukul|film:mcu/m30|The film’s sea king is named after the Maya feathered serpent.
+god:tlaloc|film:mcu/m30|His underwater city takes its name from Tlaloc’s paradise.
+god:thor|film:mcu/m4|The Marvel Thor borrows the hammer and leaves out the goats, at first.
+god:loki|film:mcu/lok|From Norse troublemaker to star of his own series.
+god:hel|film:mcu/m17|Hela is Loki’s daughter in the myths, and Thor’s sister in the film.
+god:odin|film:mcu/m17|The film is named after the end of the world that he knows is coming.
+god:zeus|film:mcu/m29|He turns up, to disappoint everybody.
+god:gilgamesh|film:mcu/m26|He fights beside the other Eternals.
+god:prometheus|film:alien/a1|The ship is named after the Titan who made people and was punished for it.
+god:apollo|film:bsg/g0|The pilots’ names, and the colonies’ gods, are Greek.
+god:apollo|space:apollo11|NASA named the Moon programme after him.
+god:change|space:change4|China’s lunar probes carry her name.
+god:shango|music:samba|Yoruba gods and rhythms crossed to Brazil with enslaved people, and are inside samba.
+god:yemoja|artist:gilgil|He has sung for her under her Brazilian name, Iemanjá.
+god:anubis|crown:e18|The jackal watched over the tombs in the Valley of the Kings.
+artist:tansen|person:akbar|He was one of the “nine jewels” of Akbar’s court.
+artist:tansen|crown:mughal|He sang for the Mughals.
+artist:marley|crown:solom|Rastafarians honour Haile Selassie, whose speech became the words of Marley’s “War”.
+artist:beethoven|person:napoleon|He dedicated a symphony to Napoleon, then scratched out the name so hard that he tore the page.
+artist:bach|person:fredgr|Frederick the Great gave him an impossible tune, and he turned it into a masterpiece.
+artist:beatles|person:eliz2|Honoured by the queen in 1965. John Lennon sent his medal back.
+artist:pistols|person:eliz2|Released their anti-royal single during her Silver Jubilee.
+artist:queen|person:eliz2|Brian May played the national anthem on her palace roof in 2002.
+artist:sabbath|film:mcu/m1|“Iron Man” plays over the end credits, though the song is not about him.
+artist:kendrick|film:mcu/m18|He put together the album that goes with the film.
+artist:daft|film:tron/tr2|They wrote the music, and appear in the film in their helmets.
+artist:berry|film:bttf/f1|Marty plays “Johnny B. Goode” three years early.
+artist:jackson|film:mcu/m10|A Jackson 5 song sends the film out dancing.
+artist:bowie|film:mcu/m10|On the mixtape.
+artist:zeppelin|film:mcu/m17|“Immigrant Song” is itself about Vikings.
+artist:debussy|music:gamelan|Heard one in Paris in 1889.
+music:gamelan|crown:hameng|The sultans of Central Java have kept court gamelans for centuries.
+music:calypso|crown:windsor|Lord Kitchener sang one about London as he stepped off the ship Windrush in 1948.
+music:opera|crown:medici|The first operas were staged in Medici Florence, for a royal wedding.
+music:flamenco|crown:nasrid|Its roots reach back to the Spain of the last Muslim kings.
+music:spirit|idea:abol|Sung by enslaved people before abolition.
+music:techno|idea:car|Made in Detroit, the car city.
+idea:space|film:trek/s1|The first space shuttle was named Enterprise after a letter campaign by fans.
+idea:cell|film:trek/s2|Its inventor has said that Star Trek’s communicator was in his mind.
+idea:dna|film:jurassic/jp1|The whole plot.
+idea:print|person:henry8|His break with Rome was fought in printed pamphlets.
+idea:farm|life:grass|Wheat, rice and maize are all grasses.
+idea:silk|crown:justin|Justinian’s monks smuggled silkworms out in hollow canes.
+idea:potato|person:fredgr|He ordered his peasants to plant it.
+idea:inoc|person:cath2|Catherine the Great was inoculated first, to show that it was safe.
+idea:anaes|person:victoria|She used chloroform in childbirth in 1853.
+idea:phone|crown:braga|Brazil’s emperor made the telephone famous.
+idea:magna|person:john|He sealed it, and cancelled it.
+idea:coffee|crown:ottom|Coffee houses spread through the Ottoman Empire, and one sultan had drinkers executed.
+idea:chess|crown:gupta|It probably began in Gupta India.
+idea:paper|crown:han|Announced at the Han court in AD 105.
+idea:farm|invention:farm|=
+idea:wheel|invention:wheel|=
+idea:write|invention:write|=
+idea:iron|invention:iron|=
+idea:paper|invention:paper|=
+idea:print|invention:print1|=
+idea:windmill|invention:windmill|=
+idea:powder|invention:powder|=
+idea:compass|invention:compass|=
+idea:glasses|invention:specs|=
+idea:clock|invention:clock|=
+idea:scope|invention:tele|=
+idea:steam|invention:steam|=
+idea:rail|invention:train|=
+idea:wire|invention:telegraph|=
+idea:phone|invention:phone|=
+idea:light|invention:bulb|=
+idea:car|invention:car|=
+idea:radio|invention:radio|=
+idea:fly|invention:plane|=
+idea:penic|invention:penic|=
+idea:anaes|invention:anaes|=
+idea:dna|invention:dna|=
+idea:space|invention:sat|=
+idea:web|invention:web|=
+idea:cell|invention:mobile|=
+idea:inoc|invention:vaccine|Inoculation used smallpox itself. Vaccination used a milder cousin.
+idea:germ|invention:germ|Once germs were understood, surgeons began to kill them.
+invention:sat|space:sputnik|The first one.
+invention:rocket|space:sputnik|No rocket, no orbit.
+invention:rocket|film:trek/s8|In the film, a rocket turns into the first ship faster than light.
+invention:gps|space:webb|Both need Einstein’s sums, or their timing would drift.
+invention:fire|god:prometheus|He stole it for us, and paid for it.
+invention:fire|god:maui|He tricked fire out of his ancestor’s fingernails.
+invention:beer|god:hathor|Red beer put her to sleep and saved the human race.
+invention:iron|god:hephaistos|The god of the forge, with burnt hands and a limp.
+invention:write|god:thoth|Egyptians said that he invented it.
+invention:rope|life:human|People and Neanderthals both made it.
+invention:can|person:napoleon|He offered a prize for a way to feed an army.
+invention:battery|person:napoleon|Volta showed it to him in Paris.
+invention:antik|crown:ptol|The same Greek world of gears and star charts as Ptolemaic Alexandria.
+invention:penic|life:fungi|Made by a mould on a forgotten dish.
+invention:crispr|life:bact|Bacteria invented it first, to fight viruses.
+invention:plane|life:bird|The Wrights watched birds twist their wings.
+invention:sound|music:blues|Recording carried the blues out of the Delta.
+invention:radio|music:rocknroll|Teenagers heard it at night, from stations their parents did not know.
+invention:trans|music:rocknroll|The pocket radio took it out of the living room.
+invention:chip|music:hiphop|Samplers and drum machines run on chips.
+invention:loom|invention:engine|Ada Lovelace said that the engine weaves algebra as the loom weaves flowers.
+invention:llm|film:term/t1|An old fear, with a new address.
+invention:llm|film:bladerunner/b1|The film’s test asks whether you can tell.
+invention:print1|crown:tang|Block printing grew up in Tang China.
+invention:compass|crown:song|Shen Kuo described it in Song China.
+invention:steel|crown:chola|South Indian steel was traded across the ocean.
+invention:nuke|film:bttf/f1|The car needs 1.21 gigawatts.
+invention:gpu|film:tron/tr1|One of the first films to use long computer-made scenes.
+space:voyager1|artist:berry|“Johnny B. Goode” is on the golden record.
+space:voyager1|artist:bach|Bach opens the music on the golden record.
+space:voyager1|artist:beethoven|A late quartet closes the golden record.
+space:voyager2|music:gamelan|Javanese gamelan is on the record it carries.
+space:voyager1|film:trek/s1|The film’s mysterious V’ger is a lost Voyager probe.
+space:lucy|life:lucy|Named after the fossil, which was named after a Beatles song.
+space:lucy|artist:beatles|The fossil was named after the song that was playing at the camp.
+space:laika|life:dog|A stray from the streets of Moscow.
+space:yutu|god:change|Her rabbit gave the rover its name.
+space:juno|god:hera|Juno, her Roman self, could see through Jupiter’s clouds.
+space:saturn|god:kronos|His Roman name.
+space:neptune|god:poseidon|His Roman name.
+space:mars|god:ares|His Roman name.
+space:venus|god:aphrodite|Her Roman name.
+space:jupiter|god:zeus|His Roman name.
+space:mercury|god:hermes|His Roman name, for the quickest planet.
+space:pluto|god:hades|His Roman name.
+space:shuttle|film:trek/s1|The test shuttle was called Enterprise after a fan campaign.
+space:apollo11|artist:bowie|“Space Oddity” came out nine days before launch.
+space:uranus|person:george3|Its finder wanted to name it after George III.
+space:persev|invention:plane|The helicopter carried a scrap of cloth from the Wright brothers’ aeroplane.
+london:londinium|crown:jclau|Founded in the reign of Claudius.
+london:tower|crown:norman|William the Conqueror’s threat, in stone.
+london:tower|person:anneb|She was executed here in 1536.
+london:hampton|person:henry8|He admired it so much that he took it.
+london:hydepark|person:henry8|His hunting ground.
+london:hydepark|person:charles1|He opened it to everybody.
+london:execut|person:charles1|The only English king to be tried and executed.
+london:abbey|person:eliz2|Married and crowned here.
+london:buck|person:victoria|The first monarch to live here.
+london:crystal|person:albert|His idea.
+london:va|person:albert|Paid for by the Great Exhibition’s profits.
+london:rah|person:albert|Victoria had it named after him.
+london:rah|artist:hendrix|He played here in 1969.
+london:globe|person:james6|Shakespeare’s company became the King’s Men.
+london:nhm|life:diplo|A cast of Diplodocus stood in the hall for decades.
+london:nhm|life:whale|A blue whale now dives through the main hall.
+london:cp2|life:iguan|The first life-size dinosaur models, with the Iguanodon’s thumb on its nose.
+london:obs|invention:clock|Built so that sailors could find where they were.
+london:sewer|idea:germ|He built it to remove the smell, and it removed the cholera.
+london:broad|idea:germ|Snow worked it out before anybody could see the germ.
+london:abbeyrd|artist:beatles|They walked across it in August 1969.
+london:windrush|music:calypso|Lord Kitchener sang on arrival.
+london:notting|music:calypso|Trinidad’s carnival, in west London.
+london:wemb|artist:queen|Their 20 minutes at Live Aid in 1985.
+london:batter|artist:floyd|They flew a pig over it, and it escaped.
+london:met|invention:steam|Steam trains, in a tunnel.
+london:tunnel|invention:steam|Pumps kept the river out, mostly.
+london:traf|person:napoleon|Named after a battle that he lost at sea.
+london:docks|idea:abol|Built for sugar grown by enslaved people.
+london:barbi|invention:concrete|Hand-hammered concrete, all of it.
+london:zoo|life:eleph|Jumbo lived here before he was sold to a circus.
+london:kew|life:fern|The Victorians were wild about them.
+london:bigben|invention:clock|Accurate to a second or so. Old pennies adjust it.
+london:spital|invention:loom|Huguenot silk weavers settled here.

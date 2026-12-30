@@ -1,0 +1,133 @@
+{
+ "made": "node tools/export.js",
+ "topics": [
+  {
+   "id": "crowns",
+   "name": "Crowns and families",
+   "line": "Who ruled, who married whom and how the map kept changing.",
+   "ask": "Who ruled your country in 1500?",
+   "things": 1225,
+   "links": 2270,
+   "checked": 27,
+   "dated": 1225,
+   "placed": 379,
+   "kinds": {
+    "ruling family": 321,
+    "person": 845,
+    "idea": 59
+   }
+  },
+  {
+   "id": "films",
+   "name": "Films",
+   "line": "Fourteen film worlds on one clock, and everything that joins them.",
+   "ask": "How far is Dune from today?",
+   "things": 457,
+   "links": 808,
+   "checked": 0,
+   "dated": 215,
+   "placed": 0,
+   "kinds": {
+    "series": 14,
+    "character": 242,
+    "series or show": 33,
+    "film": 127,
+    "real science": 41
+   }
+  },
+  {
+   "id": "music",
+   "name": "Music",
+   "line": "How a work song became techno.",
+   "ask": "What did Bach do for Amy Winehouse?",
+   "things": 211,
+   "links": 494,
+   "checked": 0,
+   "dated": 211,
+   "placed": 211,
+   "kinds": {
+    "style": 78,
+    "artist": 133
+   }
+  },
+  {
+   "id": "life",
+   "name": "Life on Earth",
+   "line": "Four billion years of relatives on a planet that would not keep still.",
+   "ask": "Are you related to a mushroom?",
+   "things": 155,
+   "links": 149,
+   "checked": 0,
+   "dated": 155,
+   "placed": 109,
+   "kinds": {
+    "living thing": 150,
+    "mass extinction": 5
+   }
+  },
+  {
+   "id": "myths",
+   "name": "Myths",
+   "line": "The night sky of gods, and the stories that keep turning up.",
+   "ask": "Why does everybody have a flood?",
+   "things": 217,
+   "links": 457,
+   "checked": 0,
+   "dated": 14,
+   "placed": 0,
+   "kinds": {
+    "tradition": 14,
+    "god or hero": 188,
+    "story": 15
+   }
+  },
+  {
+   "id": "inventions",
+   "name": "Inventions",
+   "line": "Take anything apart, right back to fire.",
+   "ask": "What is inside a smartphone?",
+   "things": 112,
+   "links": 192,
+   "checked": 0,
+   "dated": 112,
+   "placed": 112,
+   "kinds": {
+    "invention": 112
+   }
+  },
+  {
+   "id": "space",
+   "name": "Space",
+   "line": "Every step off this planet, on a turning solar system.",
+   "ask": "Who has been to Venus?",
+   "things": 98,
+   "links": 83,
+   "checked": 0,
+   "dated": 83,
+   "placed": 0,
+   "kinds": {
+    "world": 15,
+    "mission": 67,
+    "crewed mission": 16
+   }
+  },
+  {
+   "id": "london",
+   "name": "London",
+   "line": "One Roman bridge, and then two thousand years.",
+   "ask": "What did the Great Fire burn?",
+   "things": 107,
+   "links": 0,
+   "checked": 0,
+   "dated": 107,
+   "placed": 98,
+   "kinds": {
+    "place or event": 98,
+    "Tube line": 9
+   }
+  }
+ ],
+ "bridges": 190,
+ "things": 2582,
+ "links": 4453
+}

@@ -1,0 +1,85 @@
+# Builds the Android APK and the desktop apps. A tag such as v1.0.0 also puts them on the Releases page.
+name: Apps
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: apps-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, cache: npm, cache-dependency-path: app/android/package-lock.json }
+      - uses: actions/setup-java@v6
+        with: { distribution: temurin, java-version: 21 }
+      - name: Build the APK
+        env:
+          KEY: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          VERSION_CODE: ${{ github.run_number }}
+        run: |
+          case "$GITHUB_REF" in refs/tags/v*) export VERSION="${GITHUB_REF_NAME#v}";; *) export VERSION="0.0.$GITHUB_RUN_NUMBER";; esac
+          if [ -n "$KEY" ]; then printf %s "$KEY" | base64 -d > "$RUNNER_TEMP/key.p12"; export KEYSTORE="$RUNNER_TEMP/key.p12"; fi
+          bash app/android/build.sh
+      - name: Check the signature and what is inside
+        run: |
+          T=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          "$T/apksigner" verify --print-certs app/android/out/*.apk
+          "$T/aapt2" dump badging app/android/out/*.apk | grep -E "^package|^application:|dkVersion"
+          unzip -l app/android/out/*.apk > list
+          for t in index.html crowns/index.html films/index.html music/index.html life/index.html myths/index.html inventions/index.html space/index.html london/index.html lab/index.html; do grep -q "assets/public/$t" list || { echo "::error::$t is missing from the APK"; exit 1; }; done
+      - uses: actions/upload-artifact@v7
+        with: { name: time-atlas-android, path: app/android/out/*.apk, if-no-files-found: error }
+  desktop:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run: { shell: bash, working-directory: app/desktop }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, cache: npm, cache-dependency-path: app/desktop/package-lock.json }
+      - run: npm ci
+      - name: Open it and check that the topics appear
+        if: runner.os == 'Linux'
+        run: xvfb-run -a npx electron . --no-sandbox --smoke
+      - name: Build
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+        run: |
+          case "$GITHUB_REF" in refs/tags/v*) V="${GITHUB_REF_NAME#v}";; *) V="0.0.$GITHUB_RUN_NUMBER";; esac
+          npm version "$V" --no-git-tag-version --allow-same-version
+          npm run build
+      - uses: actions/upload-artifact@v7
+        with:
+          name: time-atlas-${{ matrix.os }}
+          path: |
+            app/desktop/out/*.AppImage
+            app/desktop/out/*.exe
+            app/desktop/out/*.dmg
+          if-no-files-found: error
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [android, desktop]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with: { path: files, merge-multiple: true }
+      - name: Put them on the Releases page
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh release create "$GITHUB_REF_NAME" files/* --verify-tag --generate-notes --title "Time Atlas ${GITHUB_REF_NAME#v}"
