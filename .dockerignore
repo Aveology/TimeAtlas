@@ -1,0 +1,4 @@
+# Only nginx.conf and site/ go into the image
+*
+!nginx.conf
+!site/

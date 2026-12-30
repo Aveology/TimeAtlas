@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Crowns of the World</title>
+<meta name="claude:search" content="An interactive world history of royal families and dynasties, from the first pharaohs to today's kings and queens. A world map redraws as empires grow and fall, beside one timeline split by country. Follow Egyptians, Greeks, Romans, Maya, Chinese, Mongols and others, browse family trees of Caesars, pharaohs, sultans, khans, Mughals and Europe's royals, find how any two people are related, and watch inventions and social changes such as printing and votes for women spread between countries.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../fonts/fonts.css"><link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../shared/nav.css">
+<style>
+/* Duck-egg sea, ink, and heraldic enamels. Every family gets an invented field of two tinctures, used on the map and in the timeline alike. */
+:root{color-scheme:light;--sea:#cfe3e3;--sea2:#bcd6d8;--land:#f3f6f1;--ink:#13202b;--dim:#4d5d68;--line:#a9c3c6;--card:#fbfdfb;--red:#b81d2c;--navbg:#fbfdfb}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:var(--sea);color:var(--ink);font:17px/1.45 "Alegreya Sans",system-ui,sans-serif;display:flex;flex-direction:column;overflow:hidden}
+button,input{font:inherit;color:inherit}button{border:0;background:none;padding:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+h1,h2,#yr{font-family:Rakkas,Georgia,serif;font-weight:400;line-height:1;margin:0}
+header{flex:none;display:flex;align-items:center;gap:8px 10px;padding:10px 16px 8px;flex-wrap:wrap;position:relative;z-index:3}
+h1{font-size:30px;margin-right:auto;white-space:nowrap}
+.bt{min-height:44px;padding:0 15px;border-radius:8px;background:var(--card);font-weight:700;white-space:nowrap}
+.bt.k{background:var(--ink);color:#fff}.seg{display:flex;background:var(--sea2);border-radius:8px;padding:3px}
+.seg button{min-height:40px;padding:0 14px;border-radius:6px;font-weight:700}.seg [aria-pressed=true]{background:var(--card)}
+#main{flex:1;min-height:0;display:flex;flex-direction:column;position:relative}
+#mp,#tl{position:relative;flex:1;min-height:0;overflow:hidden}
+body[data-v=map] #tl,body[data-v=time] #mp{display:none}body[data-v=both] #mp{flex:1.25}
+#tl{background:var(--card)}#tl canvas,#map{position:absolute;inset:0;width:100%;height:100%;touch-action:none;display:block}
+#map .c{stroke:#ffffffc0;stroke-width:1;vector-effect:non-scaling-stroke;fill:var(--land);cursor:pointer;transition:opacity .25s}
+#map .c.off{opacity:.25}#map .c.part{fill-opacity:.5}#map .c.on{stroke:var(--ink);stroke-width:1.6}
+#lb text{font-family:Rakkas,Georgia,serif;text-anchor:middle;fill:var(--ink);paint-order:stroke;stroke:#ffffffd8;stroke-linejoin:round;pointer-events:none}
+#yrb{position:absolute;left:16px;top:4px;pointer-events:none;max-width:min(330px,calc(100% - 84px));text-shadow:0 0 6px var(--sea),0 0 6px var(--sea)}
+#yr{font-size:clamp(44px,9vw,72px);display:block}#ct{display:block;font-weight:700;font-size:16px;line-height:1.25}
+.zm{position:absolute;right:12px;top:6px;display:flex;flex-direction:column;gap:6px}.zm .bt{width:44px;padding:0;font-size:22px;line-height:1}
+#tl .zm{top:auto;bottom:12px;flex-direction:row}
+#say{flex:none;min-height:56px;display:flex;align-items:center;gap:10px;padding:6px 16px;background:var(--ink);color:#fff}
+#say p{flex:1;margin:0;line-height:1.25;font-size:16px}#say .bt{color:var(--ink)}#say .bt.g{background:#2b3c4a;color:#fff}
+#scr{flex:none;display:flex;gap:10px;align-items:center;padding:8px 16px max(10px,env(safe-area-inset-bottom));background:var(--ink)}
+#play{width:52px;height:52px;border-radius:50%;background:#f2b630;flex:none;display:grid;place-items:center}
+#play svg{width:22px;height:22px;fill:var(--ink)}#trk{flex:1;height:62px;touch-action:none;cursor:ew-resize;border-radius:6px}
+#tr{display:none;flex:1;min-height:0;flex-direction:column}body[data-v=tree] #main,body[data-v=tree] #say,body[data-v=tree] #scr{display:none!important}body[data-v=tree] #tr{display:flex}
+#tcs{flex:none;display:flex;gap:6px;overflow-x:auto;padding:4px 16px 10px;scrollbar-width:none}#tcs::-webkit-scrollbar{display:none}#tcs .bt{flex:none}#bT{background:#f2b630}#tcs [aria-pressed=true]{background:var(--ink);color:#fff}
+#tb{flex:1;position:relative;min-height:0;background:var(--card)}#tv{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+#tv .bx{fill:#e6efee;stroke:#a9c3c6;stroke-width:1.2}#tv .r .bx{fill:#fff;stroke:var(--ink);stroke-width:1.8}#tv .pn{cursor:pointer}#tv .nm{font:700 15px "Alegreya Sans",sans-serif;fill:var(--ink)}#tv .yr{font:500 13.5px "Alegreya Sans",sans-serif;fill:var(--dim)}#tv .cr{fill:#f2b630;stroke:var(--ink);stroke-width:1.3;stroke-linejoin:round}
+#tv .e{fill:none;stroke:#7f979d;stroke-width:1.8}#tv .e.hi{stroke:var(--red);stroke-width:3}#tv .e.off{opacity:.2}#tv .ad{stroke-dasharray:6 5;stroke:#c9651c}#tv .u{fill:var(--red)}#tv .pn.off{opacity:.2}#tv .pn.on .bx{stroke:var(--red);stroke-width:4}
+#tb .zm .bt{background:var(--sea)}#tv .big{display:none;font:800 24px "Alegreya Sans",sans-serif;text-anchor:middle;fill:var(--ink)}#tv.far .nm,#tv.far .yr{display:none}#tv.far .big{display:block}
+#tf{flex:none;display:flex;align-items:center;gap:12px;background:var(--ink);color:#fff;padding:10px 16px max(12px,env(safe-area-inset-bottom))}#tf p{flex:1;margin:0;font-size:16px;line-height:1.25}#tf .bt{color:var(--ink);background:#f2b630}
+.slots{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0}.slot{text-align:left;padding:9px 12px;border:2px solid #a9c3c6;border-radius:8px;min-height:62px;background:#fff}.slot[aria-current]{border-color:var(--red)}.slot small{display:block;color:var(--dim);font-size:14px}.slot b{line-height:1.15;display:block}
+#rq{width:100%;min-height:48px;border:2px solid var(--ink);border-radius:8px;padding:0 14px;background:#fff;margin:0 0 10px}.ans{font-size:22px;line-height:1.25}.ans b{color:var(--red)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0}.two.one{grid-template-columns:1fr}.two ol{list-style:none;margin:0;padding:0;border-left:3px solid var(--red)}.two button{text-align:left;padding:7px 0 7px 12px;font-weight:700;line-height:1.15;min-height:44px}.two small{display:block;font-weight:400;color:var(--dim);font-size:14px}
+#pan{position:fixed;z-index:9;background:var(--card);overflow:auto;overscroll-behavior:contain;transition:transform .28s cubic-bezier(.2,.8,.3,1),visibility .28s;padding:18px 20px 28px;box-shadow:0 0 30px #13202b40}
+#pan.x{visibility:hidden}@media(max-width:899px){#pan{left:0;right:0;bottom:0;max-height:66%;border-radius:16px 16px 0 0}#pan.x{transform:translateY(100%)}#pan.tall{max-height:88%}}
+@media(min-width:900px){#pan{top:0;right:0;bottom:0;width:410px}#pan.x{transform:translateX(100%)}}
+#pan h2{font-size:32px;padding-right:50px}#pan h3{font-size:18px;margin:20px 0 8px}#pan p{margin:8px 0;max-width:60ch}
+#cl{position:sticky;float:right;top:0;width:44px;height:44px;border-radius:50%;background:var(--sea);display:grid;place-items:center;z-index:2}#cl svg{width:18px}
+.fld{height:64px;border-radius:8px;margin:0 56px 14px 0}.sw{flex:none;width:34px;height:34px;border-radius:5px;background-size:17px}
+.ls{display:grid;gap:4px}.ls button{display:flex;gap:12px;align-items:center;text-align:left;padding:7px 9px;border-radius:8px;min-height:48px;background:#eaf2f1;width:100%}
+.ls b{display:block;line-height:1.2}.ls small,.sm{display:block;color:var(--dim);font-size:15px;line-height:1.25}.ls .no{padding:6px 9px;color:var(--dim)}
+.dot{flex:none;width:16px;height:16px;transform:rotate(45deg);border-radius:3px;margin:0 9px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.row .bt{background:var(--sea)}.row .bt.k{background:var(--ink)}
+ol.ru{list-style:none;margin:0;padding:0}.ru li{padding:7px 0 7px 14px;border-left:4px solid var(--c)}
+#q{width:100%;min-height:48px;border:2px solid var(--ink);border-radius:8px;padding:0 14px;background:#fff;margin:12px 0}
+header i{flex-basis:100%;height:0}@media(min-width:900px){.po{display:none}body.pn{padding-right:410px}body.pn header{gap:8px 6px}body.pn header .bt,body.pn .seg button{padding:0 9px}body.pn h1{font-size:24px}body.pn #bN{display:none}}@media(max-width:899px){.do{display:none!important}h1{font-size:27px}.bt,.seg button{padding:0 12px}header{padding:8px 12px 6px;gap:0 8px}header h1{margin-bottom:0}#bS2{min-height:44px;margin-bottom:6px}.zm .bt{padding:0}}
+@media(max-width:899px){#tf{flex-direction:column;align-items:stretch;gap:8px;padding-top:8px}#tf p{flex:none;font-size:15px;min-height:38px}#vw button{padding:0 10px}#bC,#bI{padding:0 11px}}@media(max-width:380px){.bt,.seg button{padding:0 9px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head>
+<body data-v="both">
+<header><h1>Crowns and families</h1><button class="bt po" id="bS2">Search</button><i class="po"></i>
+<div class="seg" id="vw" role="group" aria-label="View"><button data-v="both" class="do">Both</button><button data-v="map">Map</button><button data-v="time">Timeline</button><button data-v="tree"><span class="do">Family trees</span><span class="po">Trees</span></button></div>
+<button class="bt" id="bC"><span class="do">Civilisations</span><span class="po">Peoples</span></button><button class="bt" id="bI">Ideas</button><button class="bt do" id="bN">Reigning now</button><button class="bt do" id="bS">Search</button></header>
+<div id="main"><div id="mp"><svg id="map" role="img" aria-label="World map coloured by ruling family for the chosen year. Use Search for a list."><defs id="df"></defs><g id="gw"><g id="cs"></g><g id="ar"></g><g id="lb"></g></g></svg><div id="yrb"><span id="yr"></span><span id="ct"></span></div><div class="zm"><button class="bt" id="zi" aria-label="Zoom in">+</button><button class="bt" id="zo" aria-label="Zoom out">−</button></div></div>
+<div id="tl"><canvas id="tc" role="img" aria-label="Timeline of ruling families, one row per present-day country"></canvas><div class="zm"><button class="bt" id="ti" aria-label="Stretch time">+</button><button class="bt" id="to" aria-label="Squeeze time">−</button></div></div></div>
+<div id="tr"><div id="tcs" role="group" aria-label="Family trees"></div><div id="tb"><svg id="tv" role="img" aria-label="Family tree. Every person can also be found with Search."><g id="tg"></g></svg><div class="zm"><button class="bt" id="vi" aria-label="Zoom in">+</button><button class="bt" id="vo" aria-label="Zoom out">−</button></div></div><div id="tf"><p id="tw"></p><button class="bt" id="bR">How are two people related?</button></div></div>
+<div id="say" aria-live="polite"></div>
+<div id="scr"><button id="play" aria-label="Play through time"></button><canvas id="trk" role="slider" tabindex="0" aria-label="Year" aria-valuemin="-3200" aria-valuemax="2026"></canvas></div>
+<aside id="pan" class="x"><button id="cl" aria-label="Close"><svg viewBox="0 0 18 18"><path d="M2 2l14 14M16 2L2 16" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button><div id="pb"></div></aside>
+<script src="geo.js"></script><script src="dynasties.js"></script><script src="peoples.js"></script><script src="ideas.js"></script><script src="kin.js"></script><script src="trees.js"></script><script src="app.js"></script><script src="../shared/nav.js"></script>
+</body></html>

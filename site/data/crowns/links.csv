@@ -1,0 +1,2271 @@
+from,to,kind,year,note,source,status
+crowns:d.argead,crowns:d.ptol,passed to,-305,One of Alexander’s generals took Egypt.,,draft
+crowns:d.argead,crowns:d.seleu,passed to,-312,Another general took the east.,,draft
+crowns:d.argead,crowns:d.antig,passed to,-276,A third general’s family ended up with Macedon.,,draft
+crowns:d.carol,crowns:d.otton,passed to,919,"With no Carolingian left in Germany, the dukes chose a Saxon.",,draft
+crowns:d.mero,crowns:d.carol,overthrown by,751,The palace managers sent the last king to a monastery.,,draft
+crowns:d.carol,crowns:d.capet,passed to,987,The nobles passed over the last Carolingian.,,draft
+crowns:d.capet,crowns:d.valois,branched into,1328,"The main line died out, so a cousin took over.",,draft
+crowns:d.valois,crowns:d.bourb,branched into,1589,Both descended from Saint Louis.,,draft
+crowns:d.bourb,crowns:d.bourbs,branched into,1700,"Louis XIV’s grandson inherited Spain, and Europe fought about it for 13 years.",,draft
+crowns:d.bourbs,crowns:d.bourbn,branched into,1734,A younger son of the Spanish king got Naples.,,draft
+crowns:d.capet,crowns:d.angevin,branched into,1266,A brother of Saint Louis conquered Naples.,,draft
+crowns:d.capet,crowns:d.burgpt,branched into,1139,A distant Capetian cousin founded Portugal.,,draft
+crowns:d.burgpt,crowns:d.aviz,branched into,1385,An illegitimate half-brother won the crown.,,draft
+crowns:d.aviz,crowns:d.braga,branched into,1640,Another illegitimate branch of the same house.,,draft
+crowns:d.norman,crowns:d.plant,joined by marriage to,1128,"Matilda, the Conqueror’s granddaughter, married Geoffrey of Anjou.",,draft
+crowns:d.wessex,crowns:d.norman,joined by marriage to,1100,Henry I married a descendant of Alfred the Great.,,draft
+crowns:d.plant,crowns:d.tudor,joined by marriage to,1486,Henry VII married Elizabeth of York and ended the Wars of the Roses.,,draft
+crowns:d.tudor,crowns:d.stuart,joined by marriage to,1503,Margaret Tudor married James IV. A century later their great-grandson got both crowns.,,draft
+crowns:d.stuart,crowns:d.hanov,joined by marriage to,1658,A granddaughter of James I married the ruler of Hanover.,,draft
+crowns:d.stuart,crowns:d.orange,joined by marriage to,1677,Mary Stuart married William of Orange. They took the throne together.,,draft
+crowns:d.hanov,crowns:d.windsor,joined by marriage to,1840,Victoria married Albert of Saxe-Coburg.,,draft
+crowns:d.coburg,crowns:d.windsor,branched into,1840,Prince Albert came from the same small duchy as Belgium’s kings.,,draft
+crowns:d.glucks,crowns:d.windsor,joined by marriage to,1947,"Philip, born a prince of Greece and Denmark, married the future Elizabeth II.",,draft
+crowns:d.hanov,crowns:d.hohenz,joined by marriage to,1858,Victoria’s eldest daughter married the heir to Prussia. Her son was Kaiser Wilhelm II.,,draft
+crowns:d.hanov,crowns:d.romanov,joined by marriage to,1894,Victoria’s granddaughter Alix married Nicholas II.,,draft
+crowns:d.glucks,crowns:d.romanov,joined by marriage to,1866,Dagmar of Denmark became Empress of Russia.,,draft
+crowns:d.trast,crowns:d.habsp,joined by marriage to,1496,Joanna of Castile married Philip of Habsburg.,,draft
+crowns:d.trast,crowns:d.tudor,joined by marriage to,1509,Catherine of Aragon married Henry VIII.,,draft
+crowns:d.habs,crowns:d.habsp,branched into,1556,Charles V gave Spain to his son and Austria to his brother.,,draft
+crowns:d.habsp,crowns:d.aviz,joined by marriage to,1526,A Portuguese marriage let Philip II claim Portugal in 1580.,,draft
+crowns:d.habsp,crowns:d.bourbs,passed to,1700,The last Habsburg left Spain to a Bourbon.,,draft
+crowns:d.habs,crowns:d.jagi,joined by marriage to,1515,A double wedding brought Bohemia and Hungary to the Habsburgs in 1526.,,draft
+crowns:d.habs,crowns:d.bourb,joined by marriage to,1770,"Marie Antoinette, daughter of Maria Theresa, married the future Louis XVI.",,draft
+crowns:d.habs,crowns:d.napol,joined by marriage to,1810,Napoleon married the emperor’s daughter Marie Louise.,,draft
+crowns:d.habs,crowns:d.braga,joined by marriage to,1817,Leopoldina of Austria became Brazil’s first empress.,,draft
+crowns:d.medici,crowns:d.valois,joined by marriage to,1533,Catherine de’ Medici married the future Henry II.,,draft
+crowns:d.medici,crowns:d.bourb,joined by marriage to,1600,Marie de’ Medici married Henry IV.,,draft
+crowns:d.medici,crowns:d.habs,passed to,1737,"When the last Medici duke died, Florence went to a Habsburg husband.",,draft
+crowns:d.gedim,crowns:d.jagi,branched into,1386,A grandson of Gediminas took the Polish crown.,,draft
+crowns:d.angevin,crowns:d.jagi,joined by marriage to,1386,Jadwiga of Anjou married Jogaila of Lithuania.,,draft
+crowns:d.piast,crowns:d.angevin,joined by marriage to,1320,A Polish princess married the king of Hungary.,,draft
+crowns:d.arpad,crowns:d.angevin,joined by marriage to,1270,An Árpád princess carried the claim to Hungary.,,draft
+crowns:d.premys,crowns:d.luxem,joined by marriage to,1310,Elisabeth of Bohemia married John of Luxembourg.,,draft
+crowns:d.luxem,crowns:d.habs,joined by marriage to,1422,Elisabeth of Luxembourg married a Habsburg.,,draft
+crowns:d.vasa,crowns:d.jagi,joined by marriage to,1562,Catherine Jagiellon married John of Sweden.,,draft
+crowns:d.vasa,crowns:d.zweib,branched into,1654,Christina handed the crown to her cousin.,,draft
+crowns:d.gottorp,crowns:d.bernad,passed to,1810,A childless king adopted Marshal Bernadotte.,,draft
+crowns:d.oldenb,crowns:d.glucks,branched into,1863,A younger branch took over when the main line ended.,,draft
+crowns:d.oldenb,crowns:d.romanov,branched into,1762,"After Peter III, the Romanovs were Oldenburgs on the father’s side.",,draft
+crowns:d.rurik,crowns:d.capet,joined by marriage to,1051,Anna of Kyiv married Henry I of France.,,draft
+crowns:d.rurik,crowns:d.romanov,joined by marriage to,1547,Ivan the Terrible’s first wife was Anastasia Romanovna.,,draft
+crowns:d.palaio,crowns:d.rurik,joined by marriage to,1472,The last emperor’s niece Zoe married Ivan III of Moscow.,,draft
+crowns:d.macedo,crowns:d.otton,joined by marriage to,972,Theophanu came from Constantinople to marry Otto II.,,draft
+crowns:d.macedo,crowns:d.rurik,joined by marriage to,989,An emperor’s sister married Volodymyr of Kyiv.,,draft
+crowns:d.hautev,crowns:d.hohens,joined by marriage to,1186,Constance of Sicily married Henry VI. Frederick II was their son.,,draft
+crowns:d.barcel,crowns:d.hohens,joined by marriage to,1262,Constance of Hohenstaufen took the claim to Sicily to Aragon.,,draft
+crowns:d.umayy,crowns:d.abbas,overthrown by,750,The Abbasids invited the Umayyad princes to dinner and killed them.,,draft
+crowns:d.umayy,crowns:d.cordoba,branched into,756,The one who got away.,,draft
+crowns:d.almorav,crowns:d.almohad,conquered by,1147,Marrakesh fell.,,draft
+crowns:d.fatim,crowns:d.ayyub,overthrown by,1171,Saladin was their vizier.,,draft
+crowns:d.ayyub,crowns:d.mamluk,overthrown by,1250,Their own slave soldiers took over.,,draft
+crowns:d.mongol,crowns:d.yuan,branched into,1271,Kublai was Genghis’s grandson.,,draft
+crowns:d.mongol,crowns:d.ilkhan,branched into,1256,So was Hulagu.,,draft
+crowns:d.mongol,crowns:d.golden,branched into,1242,And Batu.,,draft
+crowns:d.mongol,crowns:d.chagat,branched into,1260,Chagatai was the second son.,,draft
+crowns:d.golden,crowns:d.giray,branched into,1441,A breakaway branch in Crimea.,,draft
+crowns:d.golden,crowns:d.kazakh,branched into,1465,Two sultans led their people away to found the Kazakh khanate.,,draft
+crowns:d.timur,crowns:d.mughal,branched into,1526,Babur was Timur’s great-great-great-grandson.,,draft
+crowns:d.mongol,crowns:d.mughal,joined by marriage to,1483,Babur’s mother descended from Genghis Khan.,,draft
+crowns:d.parth,crowns:d.arsarm,branched into,52,A Parthian prince became king of Armenia.,,draft
+crowns:d.artax,crowns:d.parth,conquered by,12,The Parthian and Roman spheres closed in.,,draft
+crowns:d.achae,crowns:d.argead,conquered by,-330,Alexander burned Persepolis.,,draft
+crowns:d.media,crowns:d.achae,conquered by,-550,Cyrus overthrew the Medes. Ancient writers say that their king was his grandfather.,,draft
+crowns:d.ptol,crowns:d.jclau,conquered by,-30,Cleopatra lost to Augustus.,,draft
+crowns:d.kush,crowns:d.assy,conquered by,-656,Assyria pushed the Kushites out of Egypt.,,draft
+crowns:d.goguryeo,crowns:d.silla,conquered by,668,Silla and Tang China brought it down.,,draft
+crowns:d.kamak,crowns:d.yamato,passed to,1192,The emperor reigned and the shogun ruled.,,draft
+crowns:d.tokug,crowns:d.yamato,passed to,1868,The last shogun handed power back to the emperor.,,draft
+crowns:d.yi,crowns:d.yamato,conquered by,1910,Japan annexed Korea.,,draft
+crowns:d.ming,crowns:d.qing,conquered by,1644,The Manchus came through a gate opened by a Ming general.,,draft
+crowns:d.sui,crowns:d.tang,overthrown by,618,The first Tang emperor was a cousin of the last Sui.,,draft
+crowns:d.aztec,crowns:d.habsp,conquered by,1521,Cortés took Tenochtitlan with many local allies.,,draft
+crowns:d.incas,crowns:d.habsp,conquered by,1533,Pizarro arrived in the middle of an Inca civil war.,,draft
+crowns:d.palaio,crowns:d.ottom,conquered by,1453,Mehmed II took Constantinople.,,draft
+crowns:d.mamluk,crowns:d.ottom,conquered by,1517,Selim I took Egypt.,,draft
+crowns:d.sasan,crowns:d.rashid,conquered by,651,The last Persian king was killed in a mill.,,draft
+crowns:d.nasrid,crowns:d.trast,conquered by,1492,Granada surrendered in the same year that Columbus sailed.,,draft
+crowns:d.safav,crowns:d.afshar,overthrown by,1736,Nader Shah was their general.,,draft
+crowns:d.ayutt,crowns:d.konb,conquered by,1767,Burma destroyed the city.,,draft
+crowns:d.kameh,crowns:d.hanov,allied with,1862,Queen Victoria was godmother to the Hawaiian crown prince.,,draft
+crowns:d.coburg,crowns:d.braga,joined by marriage to,1836,Ferdinand of Saxe-Coburg married Maria II of Portugal.,,draft
+crowns:d.savoy,crowns:d.solom,conquered by,1936,Italy invaded and Haile Selassie went into exile.,,draft
+crowns:d.yuan,crowns:d.nborj,branched into,1368,"Driven out of China, the family went home to Mongolia.",,draft
+crowns:d.nborj,crowns:d.qing,conquered by,1634,The last khan’s son handed over his seal.,,draft
+crowns:d.han,crowns:d.kings3,overthrown by,220,The last Han emperor was made to step down.,,draft
+crowns:d.kings3,crowns:d.jin,overthrown by,266,A general’s family swallowed all three.,,draft
+crowns:d.qin,crowns:d.han,overthrown by,-206,A peasant rebel came out on top.,,draft
+crowns:d.tang,crowns:d.fivedy,overthrown by,907,A former salt smuggler killed the last Tang emperor.,,draft
+crowns:d.fivedy,crowns:d.song,overthrown by,960,His own troops put the yellow robe on the first Song emperor.,,draft
+crowns:d.romek,crowns:d.repub,overthrown by,-509,The Romans threw out their last king and swore never to have another.,,draft
+crowns:d.repub,crowns:d.jclau,passed to,-27,"Julius Caesar’s adopted son ended it, politely.",,draft
+crowns:d.calak,crowns:d.tikal,conquered by,695,Tikal beat its great rival after a century and a half.,,draft
+crowns:d.e17,crowns:d.e18,branched into,-1550,The same family. Ahmose finished the war his father began.,,draft
+crowns:d.epirus,crowns:d.argead,joined by marriage to,-357,Olympias married Philip II. Their son was Alexander.,,draft
+crowns:d.nect,crowns:d.achae,conquered by,-343,Persia took Egypt back.,,draft
+crowns:d.khum,crowns:d.zulu,branched into,1823,Mzilikazi had been one of Shaka’s commanders.,,draft
+crowns:d.glucks,crowns:d.bourbs,joined by marriage to,1962,Sofia of Greece married Juan Carlos of Spain.,,draft
+crowns:d.bernad,crowns:d.glucks,joined by marriage to,1935,Ingrid of Sweden married the future king of Denmark.,,draft
+crowns:d.napol,crowns:d.bernad,joined by marriage to,1823,"Josephine, granddaughter of Napoleon’s first wife, became queen of Sweden.",,draft
+crowns:d.hashem,crowns:d.saud,conquered by,1925,Ibn Saud drove the Hashemites out of Mecca.,,draft
+crowns:d.tutong,crowns:d.makt,joined by marriage to,1845,The new line had long married into the sacred one.,,draft
+crowns:d.abbas,crowns:d.mongol,conquered by,1258,Baghdad fell to Genghis’s grandson.,,draft
+crowns:p.cjul,crowns:d.repub,member of,,,,draft
+crowns:p.aurelia,crowns:d.repub,member of,,,,draft
+crowns:p.caesar,crowns:d.repub,member of,,,,draft
+crowns:p.juliamin,crowns:d.repub,member of,,,,draft
+crowns:p.atius,crowns:d.repub,member of,,,,draft
+crowns:p.atia,crowns:d.repub,member of,,,,draft
+crowns:p.octavius,crowns:d.repub,member of,,,,draft
+crowns:p.augustus,crowns:d.jclau,member of,,,,draft
+crowns:p.octavia,crowns:d.jclau,member of,,,,draft
+crowns:p.antony,crowns:d.repub,member of,,,,draft
+crowns:p.cleo,crowns:d.ptol,member of,,,,draft
+crowns:p.ptol12,crowns:d.ptol,member of,,,,draft
+crowns:p.caesarion,crowns:d.ptol,member of,,,,draft
+crowns:p.selene,crowns:d.ptol,member of,,,,draft
+crowns:p.cornelia,crowns:d.repub,member of,,,,draft
+crowns:p.juliac,crowns:d.repub,member of,,,,draft
+crowns:p.pompey,crowns:d.repub,member of,,,,draft
+crowns:p.livia,crowns:d.jclau,member of,,,,draft
+crowns:p.tibnero,crowns:d.repub,member of,,,,draft
+crowns:p.tiberius,crowns:d.jclau,member of,,,,draft
+crowns:p.drusus1,crowns:d.jclau,member of,,,,draft
+crowns:p.scribonia,crowns:d.jclau,member of,,,,draft
+crowns:p.juliae,crowns:d.jclau,member of,,,,draft
+crowns:p.marc1,crowns:d.repub,member of,,,,draft
+crowns:p.marcellus,crowns:d.jclau,member of,,,,draft
+crowns:p.agrippa,crowns:d.jclau,member of,,,,draft
+crowns:p.gaiusc,crowns:d.jclau,member of,,,,draft
+crowns:p.luciusc,crowns:d.jclau,member of,,,,draft
+crowns:p.postumus,crowns:d.jclau,member of,,,,draft
+crowns:p.juliay,crowns:d.jclau,member of,,,,draft
+crowns:p.agripp1,crowns:d.jclau,member of,,,,draft
+crowns:p.antoniamin,crowns:d.jclau,member of,,,,draft
+crowns:p.antoniamaj,crowns:d.jclau,member of,,,,draft
+crowns:p.ahen1,crowns:d.jclau,member of,,,,draft
+crowns:p.ahen2,crowns:d.jclau,member of,,,,draft
+crowns:p.germanicus,crowns:d.jclau,member of,,,,draft
+crowns:p.claudius,crowns:d.jclau,member of,,,,draft
+crowns:p.livilla,crowns:d.jclau,member of,,,,draft
+crowns:p.vipsania,crowns:d.jclau,member of,,,,draft
+crowns:p.drusus2,crowns:d.jclau,member of,,,,draft
+crowns:p.caligula,crowns:d.jclau,member of,,,,draft
+crowns:p.drusilla,crowns:d.jclau,member of,,,,draft
+crowns:p.agripp2,crowns:d.jclau,member of,,,,draft
+crowns:p.nero,crowns:d.jclau,member of,,,,draft
+crowns:p.messalina,crowns:d.jclau,member of,,,,draft
+crowns:p.britannicus,crowns:d.jclau,member of,,,,draft
+crowns:p.octaviac,crowns:d.jclau,member of,,,,draft
+crowns:p.poppaea,crowns:d.jclau,member of,,,,draft
+crowns:p.vespasian,crowns:d.flav,member of,,,,draft
+crowns:p.domitilla,crowns:d.flav,member of,,,,draft
+crowns:p.titus,crowns:d.flav,member of,,,,draft
+crowns:p.domitian,crowns:d.flav,member of,,,,draft
+crowns:p.juliaf,crowns:d.flav,member of,,,,draft
+crowns:p.nerva,crowns:d.antonine,member of,,,,draft
+crowns:p.trsr,crowns:d.antonine,member of,,,,draft
+crowns:p.trajan,crowns:d.antonine,member of,,,,draft
+crowns:p.plotina,crowns:d.antonine,member of,,,,draft
+crowns:p.marciana,crowns:d.antonine,member of,,,,draft
+crowns:p.matidia,crowns:d.antonine,member of,,,,draft
+crowns:p.sabina,crowns:d.antonine,member of,,,,draft
+crowns:p.hadrian,crowns:d.antonine,member of,,,,draft
+crowns:p.aelius,crowns:d.antonine,member of,,,,draft
+crowns:p.antpius,crowns:d.antonine,member of,,,,draft
+crowns:p.faust1,crowns:d.antonine,member of,,,,draft
+crowns:p.faust2,crowns:d.antonine,member of,,,,draft
+crowns:p.marcus,crowns:d.antonine,member of,,,,draft
+crowns:p.verus,crowns:d.antonine,member of,,,,draft
+crowns:p.lucilla,crowns:d.antonine,member of,,,,draft
+crowns:p.commodus,crowns:d.antonine,member of,,,,draft
+crowns:p.bassianus,crowns:d.sever,member of,,,,draft
+crowns:p.severus,crowns:d.sever,member of,,,,draft
+crowns:p.domna,crowns:d.sever,member of,,,,draft
+crowns:p.maesa,crowns:d.sever,member of,,,,draft
+crowns:p.caracalla,crowns:d.sever,member of,,,,draft
+crowns:p.geta,crowns:d.sever,member of,,,,draft
+crowns:p.soaemias,crowns:d.sever,member of,,,,draft
+crowns:p.mamaea,crowns:d.sever,member of,,,,draft
+crowns:p.elagabalus,crowns:d.sever,member of,,,,draft
+crowns:p.alexsev,crowns:d.sever,member of,,,,draft
+crowns:p.chlorus,crowns:d.const,member of,,,,draft
+crowns:p.helena,crowns:d.const,member of,,,,draft
+crowns:p.theodora,crowns:d.const,member of,,,,draft
+crowns:p.constantine,crowns:d.const,member of,,,,draft
+crowns:p.minervina,crowns:d.const,member of,,,,draft
+crowns:p.crispus,crowns:d.const,member of,,,,draft
+crowns:p.maximian,crowns:d.soldier,member of,,,,draft
+crowns:p.maxentius,crowns:d.soldier,member of,,,,draft
+crowns:p.fausta,crowns:d.const,member of,,,,draft
+crowns:p.constantine2,crowns:d.const,member of,,,,draft
+crowns:p.constantius2,crowns:d.const,member of,,,,draft
+crowns:p.constans,crowns:d.const,member of,,,,draft
+crowns:p.constantina,crowns:d.const,member of,,,,draft
+crowns:p.constantia,crowns:d.const,member of,,,,draft
+crowns:p.licinius,crowns:d.soldier,member of,,,,draft
+crowns:p.jconst,crowns:d.const,member of,,,,draft
+crowns:p.basilina,crowns:d.const,member of,,,,draft
+crowns:p.gallus,crowns:d.const,member of,,,,draft
+crowns:p.julian,crowns:d.const,member of,,,,draft
+crowns:p.gratsr,crowns:d.theod,member of,,,,draft
+crowns:p.val1,crowns:d.theod,member of,,,,draft
+crowns:p.valens,crowns:d.theod,member of,,,,draft
+crowns:p.marinas,crowns:d.theod,member of,,,,draft
+crowns:p.justina,crowns:d.theod,member of,,,,draft
+crowns:p.gratian,crowns:d.theod,member of,,,,draft
+crowns:p.constpost,crowns:d.const,member of,,,,draft
+crowns:p.val2,crowns:d.theod,member of,,,,draft
+crowns:p.galla,crowns:d.theod,member of,,,,draft
+crowns:p.theod1,crowns:d.theod,member of,,,,draft
+crowns:p.flaccilla,crowns:d.theod,member of,,,,draft
+crowns:p.arcadius,crowns:d.theod,member of,,,,draft
+crowns:p.honorius,crowns:d.theod,member of,,,,draft
+crowns:p.gallap,crowns:d.theod,member of,,,,draft
+crowns:p.ataulf,crowns:d.visig,member of,,,,draft
+crowns:p.constantius3,crowns:d.theod,member of,,,,draft
+crowns:p.eudoxia,crowns:d.theod,member of,,,,draft
+crowns:p.pulcheria,crowns:d.theod,member of,,,,draft
+crowns:p.marcian,crowns:d.theod,member of,,,,draft
+crowns:p.theod2,crowns:d.theod,member of,,,,draft
+crowns:p.eudocia,crowns:d.theod,member of,,,,draft
+crowns:p.eudoxial,crowns:d.theod,member of,,,,draft
+crowns:p.honoria,crowns:d.theod,member of,,,,draft
+crowns:p.val3,crowns:d.theod,member of,,,,draft
+crowns:p.eudociay,crowns:d.theod,member of,,,,draft
+crowns:p.genseric,crowns:d.vandal,member of,,,,draft
+crowns:p.huneric,crowns:d.vandal,member of,,,,draft
+crowns:p.hilderic,crowns:d.vandal,member of,,,,draft
+crowns:p.alfred,crowns:d.wessex,member of,,,,draft
+crowns:p.edwardel,crowns:d.wessex,member of,,,,draft
+crowns:p.aethelfl,crowns:d.wessex,member of,,,,draft
+crowns:p.athelstan,crowns:d.wessex,member of,,,,draft
+crowns:p.edmund1,crowns:d.wessex,member of,,,,draft
+crowns:p.edgar,crowns:d.wessex,member of,,,,draft
+crowns:p.aethelred,crowns:d.wessex,member of,,,,draft
+crowns:p.emma,crowns:d.norman,member of,,,,draft
+crowns:p.cnut,crowns:d.jelling,member of,,,,draft
+crowns:p.harthacnut,crowns:d.jelling,member of,,,,draft
+crowns:p.confessor,crowns:d.wessex,member of,,,,draft
+crowns:p.ironside,crowns:d.wessex,member of,,,,draft
+crowns:p.edwex,crowns:d.wessex,member of,,,,draft
+crowns:p.margs,crowns:d.wessex,member of,,,,draft
+crowns:p.malcolm3,crowns:d.alpin,member of,,,,draft
+crowns:p.matildas,crowns:d.alpin,member of,,,,draft
+crowns:p.robertn,crowns:d.norman,member of,,,,draft
+crowns:p.herleva,crowns:d.norman,member of,,,,draft
+crowns:p.wm1,crowns:d.norman,member of,,,,draft
+crowns:p.matildaf,crowns:d.norman,member of,,,,draft
+crowns:p.wm2,crowns:d.norman,member of,,,,draft
+crowns:p.henry1,crowns:d.norman,member of,,,,draft
+crowns:p.adela,crowns:d.norman,member of,,,,draft
+crowns:p.stephen,crowns:d.norman,member of,,,,draft
+crowns:p.matilda,crowns:d.norman,member of,,,,draft
+crowns:p.geoffrey,crowns:d.plant,member of,,,,draft
+crowns:p.henry2,crowns:d.plant,member of,,,,draft
+crowns:p.eleanora,crowns:d.plant,member of,,,,draft
+crowns:p.louis7,crowns:d.capet,member of,,,,draft
+crowns:p.richard1,crowns:d.plant,member of,,,,draft
+crowns:p.john,crowns:d.plant,member of,,,,draft
+crowns:p.isabang,crowns:d.plant,member of,,,,draft
+crowns:p.eleanorc,crowns:d.plant,member of,,,,draft
+crowns:p.alfonso8,crowns:d.castile,member of,,,,draft
+crowns:p.blanche,crowns:d.castile,member of,,,,draft
+crowns:p.henry3,crowns:d.plant,member of,,,,draft
+crowns:p.eleanorp,crowns:d.plant,member of,,,,draft
+crowns:p.edward1,crowns:d.plant,member of,,,,draft
+crowns:p.eleanorcs,crowns:d.castile,member of,,,,draft
+crowns:p.edward2,crowns:d.plant,member of,,,,draft
+crowns:p.isabf,crowns:d.capet,member of,,,,draft
+crowns:p.edward3,crowns:d.plant,member of,,,,draft
+crowns:p.philippah,crowns:d.plant,member of,,,,draft
+crowns:p.blackp,crowns:d.plant,member of,,,,draft
+crowns:p.joank,crowns:d.plant,member of,,,,draft
+crowns:p.richard2,crowns:d.plant,member of,,,,draft
+crowns:p.lionel,crowns:d.plant,member of,,,,draft
+crowns:p.philippac,crowns:d.plant,member of,,,,draft
+crowns:p.rmort,crowns:d.plant,member of,,,,draft
+crowns:p.annem,crowns:d.plant,member of,,,,draft
+crowns:p.gaunt,crowns:d.plant,member of,,,,draft
+crowns:p.blanchel,crowns:d.plant,member of,,,,draft
+crowns:p.constc,crowns:d.castile,member of,,,,draft
+crowns:p.swynford,crowns:d.plant,member of,,,,draft
+crowns:p.henry4,crowns:d.plant,member of,,,,draft
+crowns:p.henry5,crowns:d.plant,member of,,,,draft
+crowns:p.henry6,crowns:d.plant,member of,,,,draft
+crowns:p.margan,crowns:d.plant,member of,,,,draft
+crowns:p.edwlanc,crowns:d.plant,member of,,,,draft
+crowns:p.jbeau,crowns:d.plant,member of,,,,draft
+crowns:p.jbeau2,crowns:d.plant,member of,,,,draft
+crowns:p.margbeau,crowns:d.tudor,member of,,,,draft
+crowns:p.owent,crowns:d.tudor,member of,,,,draft
+crowns:p.edmundt,crowns:d.tudor,member of,,,,draft
+crowns:p.edmundy,crowns:d.plant,member of,,,,draft
+crowns:p.richcam,crowns:d.plant,member of,,,,draft
+crowns:p.richyork,crowns:d.plant,member of,,,,draft
+crowns:p.joanb,crowns:d.plant,member of,,,,draft
+crowns:p.cecily,crowns:d.plant,member of,,,,draft
+crowns:p.edward4,crowns:d.plant,member of,,,,draft
+crowns:p.elizw,crowns:d.plant,member of,,,,draft
+crowns:p.richard3,crowns:d.plant,member of,,,,draft
+crowns:p.edward5,crowns:d.plant,member of,,,,draft
+crowns:p.elizy,crowns:d.plant,member of,,,,draft
+crowns:p.henry7,crowns:d.tudor,member of,,,,draft
+crowns:p.arthur,crowns:d.tudor,member of,,,,draft
+crowns:p.henry8,crowns:d.tudor,member of,,,,draft
+crowns:p.catha,crowns:d.trast,member of,,,,draft
+crowns:p.anneb,crowns:d.tudor,member of,,,,draft
+crowns:p.janes,crowns:d.tudor,member of,,,,draft
+crowns:p.mary1,crowns:d.tudor,member of,,,,draft
+crowns:p.eliz1,crowns:d.tudor,member of,,,,draft
+crowns:p.edward6,crowns:d.tudor,member of,,,,draft
+crowns:p.maryft,crowns:d.tudor,member of,,,,draft
+crowns:p.brandon,crowns:d.tudor,member of,,,,draft
+crowns:p.frances,crowns:d.tudor,member of,,,,draft
+crowns:p.jane,crowns:d.tudor,member of,,,,draft
+crowns:p.margt,crowns:d.tudor,member of,,,,draft
+crowns:p.james4,crowns:d.stuart,member of,,,,draft
+crowns:p.james5,crowns:d.stuart,member of,,,,draft
+crowns:p.maryg,crowns:d.stuart,member of,,,,draft
+crowns:p.angus,crowns:d.stuart,member of,,,,draft
+crowns:p.margd,crowns:d.stuart,member of,,,,draft
+crowns:p.darnley,crowns:d.stuart,member of,,,,draft
+crowns:p.maryqs,crowns:d.stuart,member of,,,,draft
+crowns:p.francis2,crowns:d.valois,member of,,,,draft
+crowns:p.james6,crowns:d.stuart,member of,,,,draft
+crowns:p.annedk,crowns:d.oldenb,member of,,,,draft
+crowns:p.charles1,crowns:d.stuart,member of,,,,draft
+crowns:p.henmar,crowns:d.bourb,member of,,,,draft
+crowns:p.elizb,crowns:d.stuart,member of,,,,draft
+crowns:p.fredpal,crowns:d.wittel,member of,,,,draft
+crowns:p.karllud,crowns:d.wittel,member of,,,,draft
+crowns:p.sophia,crowns:d.hanov,member of,,,,draft
+crowns:p.ernsta,crowns:d.hanov,member of,,,,draft
+crowns:p.charles2,crowns:d.stuart,member of,,,,draft
+crowns:p.cathbr,crowns:d.braga,member of,,,,draft
+crowns:p.james7,crowns:d.stuart,member of,,,,draft
+crowns:p.anneh,crowns:d.stuart,member of,,,,draft
+crowns:p.marymod,crowns:d.stuart,member of,,,,draft
+crowns:p.maryro,crowns:d.stuart,member of,,,,draft
+crowns:p.wm2o,crowns:d.orange,member of,,,,draft
+crowns:p.wm3,crowns:d.orange,member of,,,,draft
+crowns:p.mary2,crowns:d.stuart,member of,,,,draft
+crowns:p.anne,crowns:d.stuart,member of,,,,draft
+crowns:p.pretender,crowns:d.stuart,member of,,,,draft
+crowns:p.bonnie,crowns:d.stuart,member of,,,,draft
+crowns:p.george1,crowns:d.hanov,member of,,,,draft
+crowns:p.sophdor,crowns:d.hanov,member of,,,,draft
+crowns:p.george2,crowns:d.hanov,member of,,,,draft
+crowns:p.sophdorp,crowns:d.hanov,member of,,,,draft
+crowns:p.carolinea,crowns:d.hanov,member of,,,,draft
+crowns:p.annehan,crowns:d.hanov,member of,,,,draft
+crowns:p.fredw,crowns:d.hanov,member of,,,,draft
+crowns:p.augusta,crowns:d.hanov,member of,,,,draft
+crowns:p.george3,crowns:d.hanov,member of,,,,draft
+crowns:p.charlotte,crowns:d.hanov,member of,,,,draft
+crowns:p.george4,crowns:d.hanov,member of,,,,draft
+crowns:p.wm4,crowns:d.hanov,member of,,,,draft
+crowns:p.edwkent,crowns:d.hanov,member of,,,,draft
+crowns:p.francob,crowns:d.coburg,member of,,,,draft
+crowns:p.ernst1,crowns:d.coburg,member of,,,,draft
+crowns:p.vicsax,crowns:d.coburg,member of,,,,draft
+crowns:p.leopold1b,crowns:d.coburg,member of,,,,draft
+crowns:p.victoria,crowns:d.hanov,member of,,,,draft
+crowns:p.albert,crowns:d.coburg,member of,,,,draft
+crowns:p.vicky,crowns:d.hanov,member of,,,,draft
+crowns:p.edward7,crowns:d.windsor,member of,,,,draft
+crowns:p.alice,crowns:d.hanov,member of,,,,draft
+crowns:p.leopalb,crowns:d.hanov,member of,,,,draft
+crowns:p.arthurc,crowns:d.hanov,member of,,,,draft
+crowns:p.beatrice,crowns:d.hanov,member of,,,,draft
+crowns:p.henryb,crowns:d.hanov,member of,,,,draft
+crowns:p.charlesed,crowns:d.coburg,member of,,,,draft
+crowns:p.wm1g,crowns:d.hohenz,member of,,,,draft
+crowns:p.fred3g,crowns:d.hohenz,member of,,,,draft
+crowns:p.wm2g,crowns:d.hohenz,member of,,,,draft
+crowns:p.sophiagr,crowns:d.hohenz,member of,,,,draft
+crowns:p.chr9,crowns:d.glucks,member of,,,,draft
+crowns:p.louisehk,crowns:d.glucks,member of,,,,draft
+crowns:p.fred8,crowns:d.glucks,member of,,,,draft
+crowns:p.alexdk,crowns:d.glucks,member of,,,,draft
+crowns:p.george1gr,crowns:d.glucks,member of,,,,draft
+crowns:p.dagmar,crowns:d.glucks,member of,,,,draft
+crowns:p.george5,crowns:d.windsor,member of,,,,draft
+crowns:p.maryteck,crowns:d.windsor,member of,,,,draft
+crowns:p.maud,crowns:d.windsor,member of,,,,draft
+crowns:p.edward8,crowns:d.windsor,member of,,,,draft
+crowns:p.wallis,crowns:d.windsor,member of,,,,draft
+crowns:p.george6,crowns:d.windsor,member of,,,,draft
+crowns:p.elizbl,crowns:d.windsor,member of,,,,draft
+crowns:p.eliz2,crowns:d.windsor,member of,,,,draft
+crowns:p.margr,crowns:d.windsor,member of,,,,draft
+crowns:p.ludwig4,crowns:d.hanov,member of,,,,draft
+crowns:p.vichesse,crowns:d.hanov,member of,,,,draft
+crowns:p.louisbat,crowns:d.hanov,member of,,,,draft
+crowns:p.alicebat,crowns:d.glucks,member of,,,,draft
+crowns:p.mountb,crowns:d.windsor,member of,,,,draft
+crowns:p.alixh,crowns:d.romanov,member of,,,,draft
+crowns:p.andrewgr,crowns:d.glucks,member of,,,,draft
+crowns:p.olgar,crowns:d.romanov,member of,,,,draft
+crowns:p.konst,crowns:d.romanov,member of,,,,draft
+crowns:p.philip,crowns:d.windsor,member of,,,,draft
+crowns:p.charles3,crowns:d.windsor,member of,,,,draft
+crowns:p.diana,crowns:d.windsor,member of,,,,draft
+crowns:p.camilla,crowns:d.windsor,member of,,,,draft
+crowns:p.annepr,crowns:d.windsor,member of,,,,draft
+crowns:p.william,crowns:d.windsor,member of,,,,draft
+crowns:p.kate,crowns:d.windsor,member of,,,,draft
+crowns:p.george1etc,crowns:d.glucks,member of,,,,draft
+crowns:p.paulgr,crowns:d.glucks,member of,,,,draft
+crowns:p.frederica,crowns:d.glucks,member of,,,,draft
+crowns:p.const2,crowns:d.glucks,member of,,,,draft
+crowns:p.sofia,crowns:d.glucks,member of,,,,draft
+crowns:p.chr10,crowns:d.glucks,member of,,,,draft
+crowns:p.haakon7,crowns:d.glucks,member of,,,,draft
+crowns:p.ingebsw,crowns:d.glucks,member of,,,,draft
+crowns:p.louisesw,crowns:d.bernad,member of,,,,draft
+crowns:p.bernadotte,crowns:d.bernad,member of,,,,draft
+crowns:p.oscar1,crowns:d.bernad,member of,,,,draft
+crowns:p.eugene,crowns:d.napol,member of,,,,draft
+crowns:p.josephinel,crowns:d.bernad,member of,,,,draft
+crowns:p.charles15,crowns:d.bernad,member of,,,,draft
+crowns:p.oscar2,crowns:d.bernad,member of,,,,draft
+crowns:p.gustaf5,crowns:d.bernad,member of,,,,draft
+crowns:p.gustaf6,crowns:d.bernad,member of,,,,draft
+crowns:p.margconn,crowns:d.bernad,member of,,,,draft
+crowns:p.gustafad,crowns:d.bernad,member of,,,,draft
+crowns:p.sibylla,crowns:d.bernad,member of,,,,draft
+crowns:p.carl16,crowns:d.bernad,member of,,,,draft
+crowns:p.silvia,crowns:d.bernad,member of,,,,draft
+crowns:p.victoriasw,crowns:d.bernad,member of,,,,draft
+crowns:p.carlsw,crowns:d.bernad,member of,,,,draft
+crowns:p.marthasw,crowns:d.bernad,member of,,,,draft
+crowns:p.astrid,crowns:d.bernad,member of,,,,draft
+crowns:p.ingrid,crowns:d.bernad,member of,,,,draft
+crowns:p.olav5,crowns:d.glucks,member of,,,,draft
+crowns:p.harald5,crowns:d.glucks,member of,,,,draft
+crowns:p.sonja,crowns:d.glucks,member of,,,,draft
+crowns:p.haakon8,crowns:d.glucks,member of,,,,draft
+crowns:p.mette,crowns:d.glucks,member of,,,,draft
+crowns:p.ingrida,crowns:d.glucks,member of,,,,draft
+crowns:p.fred9,crowns:d.glucks,member of,,,,draft
+crowns:p.margr2,crowns:d.glucks,member of,,,,draft
+crowns:p.annemar,crowns:d.glucks,member of,,,,draft
+crowns:p.henrikdk,crowns:d.glucks,member of,,,,draft
+crowns:p.fred10,crowns:d.glucks,member of,,,,draft
+crowns:p.maryd,crowns:d.glucks,member of,,,,draft
+crowns:p.christdk,crowns:d.glucks,member of,,,,draft
+crowns:p.leopold2b,crowns:d.coburg,member of,,,,draft
+crowns:p.philfl,crowns:d.coburg,member of,,,,draft
+crowns:p.albert1b,crowns:d.coburg,member of,,,,draft
+crowns:p.elisbav,crowns:d.wittel,member of,,,,draft
+crowns:p.leopold3,crowns:d.coburg,member of,,,,draft
+crowns:p.baudouin,crowns:d.coburg,member of,,,,draft
+crowns:p.albert2b,crowns:d.coburg,member of,,,,draft
+crowns:p.paola,crowns:d.coburg,member of,,,,draft
+crowns:p.philippeb,crowns:d.coburg,member of,,,,draft
+crowns:p.mathilde,crowns:d.coburg,member of,,,,draft
+crowns:p.elisabethb,crowns:d.coburg,member of,,,,draft
+crowns:p.joschar,crowns:d.coburg,member of,,,,draft
+crowns:p.wm4l,crowns:d.nassau,member of,,,,draft
+crowns:p.charlottel,crowns:d.nassau,member of,,,,draft
+crowns:p.jeanl,crowns:d.nassau,member of,,,,draft
+crowns:p.henril,crowns:d.nassau,member of,,,,draft
+crowns:p.guil5,crowns:d.nassau,member of,,,,draft
+crowns:p.wm1n,crowns:d.orange,member of,,,,draft
+crowns:p.wm2n,crowns:d.orange,member of,,,,draft
+crowns:p.annap,crowns:d.romanov,member of,,,,draft
+crowns:p.wm3n,crowns:d.orange,member of,,,,draft
+crowns:p.emmaw,crowns:d.orange,member of,,,,draft
+crowns:p.wilh,crowns:d.orange,member of,,,,draft
+crowns:p.juliana,crowns:d.orange,member of,,,,draft
+crowns:p.bernhard,crowns:d.orange,member of,,,,draft
+crowns:p.beatrix,crowns:d.orange,member of,,,,draft
+crowns:p.claus,crowns:d.orange,member of,,,,draft
+crowns:p.willemalex,crowns:d.orange,member of,,,,draft
+crowns:p.maxima,crowns:d.orange,member of,,,,draft
+crowns:p.amalia,crowns:d.orange,member of,,,,draft
+crowns:p.viceug,crowns:d.bourbs,member of,,,,draft
+crowns:p.alf13,crowns:d.bourbs,member of,,,,draft
+crowns:p.juanb,crowns:d.bourbs,member of,,,,draft
+crowns:p.mariamer,crowns:d.bourbs,member of,,,,draft
+crowns:p.juanc,crowns:d.bourbs,member of,,,,draft
+crowns:p.felipe6,crowns:d.bourbs,member of,,,,draft
+crowns:p.letizia,crowns:d.bourbs,member of,,,,draft
+crowns:p.leonor,crowns:d.bourbs,member of,,,,draft
+crowns:p.philip2a,crowns:d.capet,member of,,,,draft
+crowns:p.louis8,crowns:d.capet,member of,,,,draft
+crowns:p.louis9,crowns:d.capet,member of,,,,draft
+crowns:p.philip3f,crowns:d.capet,member of,,,,draft
+crowns:p.philip4f,crowns:d.capet,member of,,,,draft
+crowns:p.charlesv,crowns:d.valois,member of,,,,draft
+crowns:p.philip6,crowns:d.valois,member of,,,,draft
+crowns:p.john2,crowns:d.valois,member of,,,,draft
+crowns:p.charles5f,crowns:d.valois,member of,,,,draft
+crowns:p.charles6f,crowns:d.valois,member of,,,,draft
+crowns:p.catherinev,crowns:d.valois,member of,,,,draft
+crowns:p.charles7,crowns:d.valois,member of,,,,draft
+crowns:p.louis11,crowns:d.valois,member of,,,,draft
+crowns:p.charles8,crowns:d.valois,member of,,,,draft
+crowns:p.louisorl,crowns:d.valois,member of,,,,draft
+crowns:p.charlesorl,crowns:d.valois,member of,,,,draft
+crowns:p.louis12,crowns:d.valois,member of,,,,draft
+crowns:p.annebr,crowns:d.valois,member of,,,,draft
+crowns:p.johnang,crowns:d.valois,member of,,,,draft
+crowns:p.charlesang,crowns:d.valois,member of,,,,draft
+crowns:p.louisesav,crowns:d.savoy,member of,,,,draft
+crowns:p.francis1f,crowns:d.valois,member of,,,,draft
+crowns:p.claude,crowns:d.valois,member of,,,,draft
+crowns:p.margnav,crowns:d.valois,member of,,,,draft
+crowns:p.antoine,crowns:d.bourb,member of,,,,draft
+crowns:p.cosimo,crowns:d.medici,member of,,,,draft
+crowns:p.pierog,crowns:d.medici,member of,,,,draft
+crowns:p.lorenzo,crowns:d.medici,member of,,,,draft
+crowns:p.piero2,crowns:d.medici,member of,,,,draft
+crowns:p.lorenzo2,crowns:d.medici,member of,,,,draft
+crowns:p.cathmed,crowns:d.medici,member of,,,,draft
+crowns:p.henri2,crowns:d.valois,member of,,,,draft
+crowns:p.charles9,crowns:d.valois,member of,,,,draft
+crowns:p.henry3f,crowns:d.valois,member of,,,,draft
+crowns:p.elizval,crowns:d.valois,member of,,,,draft
+crowns:p.margval,crowns:d.valois,member of,,,,draft
+crowns:p.henry4f,crowns:d.bourb,member of,,,,draft
+crowns:p.fmed,crowns:d.medici,member of,,,,draft
+crowns:p.joanau,crowns:d.habs,member of,,,,draft
+crowns:p.marmed,crowns:d.medici,member of,,,,draft
+crowns:p.louis13,crowns:d.bourb,member of,,,,draft
+crowns:p.isabbou,crowns:d.bourb,member of,,,,draft
+crowns:p.louis14,crowns:d.bourb,member of,,,,draft
+crowns:p.philo,crowns:d.bourb,member of,,,,draft
+crowns:p.liselotte,crowns:d.wittel,member of,,,,draft
+crowns:p.elischo,crowns:d.bourb,member of,,,,draft
+crowns:p.regent,crowns:d.bourb,member of,,,,draft
+crowns:p.louiso1,crowns:d.bourb,member of,,,,draft
+crowns:p.louiso2,crowns:d.bourb,member of,,,,draft
+crowns:p.egalite,crowns:d.bourb,member of,,,,draft
+crowns:p.louisphil,crowns:d.bourb,member of,,,,draft
+crowns:p.leoporl,crowns:d.bourb,member of,,,,draft
+crowns:p.louisdau,crowns:d.bourb,member of,,,,draft
+crowns:p.louisbur,crowns:d.bourb,member of,,,,draft
+crowns:p.louis15,crowns:d.bourb,member of,,,,draft
+crowns:p.louisf,crowns:d.bourb,member of,,,,draft
+crowns:p.louis16,crowns:d.bourb,member of,,,,draft
+crowns:p.louis17,crowns:d.bourb,member of,,,,draft
+crowns:p.louis18,crowns:d.bourb,member of,,,,draft
+crowns:p.charles10,crowns:d.bourb,member of,,,,draft
+crowns:p.juan1c,crowns:d.trast,member of,,,,draft
+crowns:p.cathlan,crowns:d.trast,member of,,,,draft
+crowns:p.enrique3,crowns:d.trast,member of,,,,draft
+crowns:p.juan2c,crowns:d.trast,member of,,,,draft
+crowns:p.ferd1a,crowns:d.trast,member of,,,,draft
+crowns:p.juan2a,crowns:d.trast,member of,,,,draft
+crowns:p.isab1,crowns:d.trast,member of,,,,draft
+crowns:p.ferd2,crowns:d.trast,member of,,,,draft
+crowns:p.joanna,crowns:d.trast,member of,,,,draft
+crowns:p.mariaar,crowns:d.trast,member of,,,,draft
+crowns:p.manuel1,crowns:d.aviz,member of,,,,draft
+crowns:p.john3p,crowns:d.aviz,member of,,,,draft
+crowns:p.fred3,crowns:d.habs,member of,,,,draft
+crowns:p.max1,crowns:d.habs,member of,,,,draft
+crowns:p.philiph,crowns:d.habs,member of,,,,draft
+crowns:p.charles5,crowns:d.habsp,member of,,,,draft
+crowns:p.isabp,crowns:d.aviz,member of,,,,draft
+crowns:p.ferd1,crowns:d.habs,member of,,,,draft
+crowns:p.annab,crowns:d.jagi,member of,,,,draft
+crowns:p.cathau,crowns:d.habs,member of,,,,draft
+crowns:p.mariamp,crowns:d.aviz,member of,,,,draft
+crowns:p.philip2,crowns:d.habsp,member of,,,,draft
+crowns:p.doncarlos,crowns:d.habsp,member of,,,,draft
+crowns:p.mariaau,crowns:d.habsp,member of,,,,draft
+crowns:p.max2,crowns:d.habs,member of,,,,draft
+crowns:p.annaau,crowns:d.habs,member of,,,,draft
+crowns:p.philip3,crowns:d.habsp,member of,,,,draft
+crowns:p.charlesst,crowns:d.habs,member of,,,,draft
+crowns:p.annabav,crowns:d.habs,member of,,,,draft
+crowns:p.mariabav,crowns:d.wittel,member of,,,,draft
+crowns:p.margau,crowns:d.habs,member of,,,,draft
+crowns:p.ferd2e,crowns:d.habs,member of,,,,draft
+crowns:p.anneau,crowns:d.habsp,member of,,,,draft
+crowns:p.mariaann,crowns:d.habsp,member of,,,,draft
+crowns:p.philip4,crowns:d.habsp,member of,,,,draft
+crowns:p.ferd3,crowns:d.habs,member of,,,,draft
+crowns:p.marianaau,crowns:d.habs,member of,,,,draft
+crowns:p.mariats,crowns:d.habsp,member of,,,,draft
+crowns:p.margter,crowns:d.habsp,member of,,,,draft
+crowns:p.charles2s,crowns:d.habsp,member of,,,,draft
+crowns:p.leopold1,crowns:d.habs,member of,,,,draft
+crowns:p.eleonore,crowns:d.habs,member of,,,,draft
+crowns:p.joseph1,crowns:d.habs,member of,,,,draft
+crowns:p.charles6,crowns:d.habs,member of,,,,draft
+crowns:p.marth,crowns:d.habs,member of,,,,draft
+crowns:p.leoplor,crowns:d.habs,member of,,,,draft
+crowns:p.francis1,crowns:d.habs,member of,,,,draft
+crowns:p.joseph2,crowns:d.habs,member of,,,,draft
+crowns:p.leopold2,crowns:d.habs,member of,,,,draft
+crowns:p.marieant,crowns:d.habs,member of,,,,draft
+crowns:p.francis2e,crowns:d.habs,member of,,,,draft
+crowns:p.marielou,crowns:d.habs,member of,,,,draft
+crowns:p.napoleon,crowns:d.napol,member of,,,,draft
+crowns:p.josephine,crowns:d.napol,member of,,,,draft
+crowns:p.napoleon2,crowns:d.napol,member of,,,,draft
+crowns:p.ferdau,crowns:d.habs,member of,,,,draft
+crowns:p.franzk,crowns:d.habs,member of,,,,draft
+crowns:p.max1bav,crowns:d.wittel,member of,,,,draft
+crowns:p.sophiebav,crowns:d.wittel,member of,,,,draft
+crowns:p.ludovika,crowns:d.wittel,member of,,,,draft
+crowns:p.franzjos,crowns:d.habs,member of,,,,draft
+crowns:p.sisi,crowns:d.wittel,member of,,,,draft
+crowns:p.maxmex,crowns:d.habs,member of,,,,draft
+crowns:p.rudolf,crowns:d.habs,member of,,,,draft
+crowns:p.karlludw,crowns:d.habs,member of,,,,draft
+crowns:p.franzferd,crowns:d.habs,member of,,,,draft
+crowns:p.otto,crowns:d.habs,member of,,,,draft
+crowns:p.karl1,crowns:d.habs,member of,,,,draft
+crowns:p.philip5,crowns:d.bourbs,member of,,,,draft
+crowns:p.elisfar,crowns:d.bourbs,member of,,,,draft
+crowns:p.ferd6,crowns:d.bourbs,member of,,,,draft
+crowns:p.charles3s,crowns:d.bourbs,member of,,,,draft
+crowns:p.charles4s,crowns:d.bourbs,member of,,,,draft
+crowns:p.marialp,crowns:d.bourbs,member of,,,,draft
+crowns:p.ferd7,crowns:d.bourbs,member of,,,,draft
+crowns:p.mariacr,crowns:d.bourbn,member of,,,,draft
+crowns:p.franpaula,crowns:d.bourbs,member of,,,,draft
+crowns:p.isab2,crowns:d.bourbs,member of,,,,draft
+crowns:p.franasis,crowns:d.bourbs,member of,,,,draft
+crowns:p.alf12,crowns:d.bourbs,member of,,,,draft
+crowns:p.mariacrau,crowns:d.habs,member of,,,,draft
+crowns:p.mikhail,crowns:d.romanov,member of,,,,draft
+crowns:p.alexis,crowns:d.romanov,member of,,,,draft
+crowns:p.mariamil,crowns:d.romanov,member of,,,,draft
+crowns:p.natalia,crowns:d.romanov,member of,,,,draft
+crowns:p.sophiaa,crowns:d.romanov,member of,,,,draft
+crowns:p.ivan5,crowns:d.romanov,member of,,,,draft
+crowns:p.peter1,crowns:d.romanov,member of,,,,draft
+crowns:p.eudoxial2,crowns:d.romanov,member of,,,,draft
+crowns:p.alexeip,crowns:d.romanov,member of,,,,draft
+crowns:p.cath1,crowns:d.romanov,member of,,,,draft
+crowns:p.annai,crowns:d.romanov,member of,,,,draft
+crowns:p.peter2,crowns:d.romanov,member of,,,,draft
+crowns:p.elizr,crowns:d.romanov,member of,,,,draft
+crowns:p.annapet,crowns:d.romanov,member of,,,,draft
+crowns:p.karlfh,crowns:d.oldenb,member of,,,,draft
+crowns:p.peter3,crowns:d.romanov,member of,,,,draft
+crowns:p.cath2,crowns:d.romanov,member of,,,,draft
+crowns:p.paul1,crowns:d.romanov,member of,,,,draft
+crowns:p.mariaf,crowns:d.romanov,member of,,,,draft
+crowns:p.alex1,crowns:d.romanov,member of,,,,draft
+crowns:p.nich1,crowns:d.romanov,member of,,,,draft
+crowns:p.charpr,crowns:d.hohenz,member of,,,,draft
+crowns:p.alex2,crowns:d.romanov,member of,,,,draft
+crowns:p.marhesse,crowns:d.romanov,member of,,,,draft
+crowns:p.alex3,crowns:d.romanov,member of,,,,draft
+crowns:p.nich2,crowns:d.romanov,member of,,,,draft
+crowns:p.alexein,crowns:d.romanov,member of,,,,draft
+crowns:p.anastasia,crowns:d.romanov,member of,,,,draft
+crowns:p.fwi,crowns:d.hohenz,member of,,,,draft
+crowns:p.fredgr,crowns:d.hohenz,member of,,,,draft
+crowns:p.augwm,crowns:d.hohenz,member of,,,,draft
+crowns:p.fw2,crowns:d.hohenz,member of,,,,draft
+crowns:p.fw3,crowns:d.hohenz,member of,,,,draft
+crowns:p.wilhpr,crowns:d.hohenz,member of,,,,draft
+crowns:p.wm4o,crowns:d.orange,member of,,,,draft
+crowns:p.wm5,crowns:d.orange,member of,,,,draft
+crowns:p.sneferu,crowns:d.oldk,member of,,,,draft
+crowns:p.hetep1,crowns:d.oldk,member of,,,,draft
+crowns:p.khufu,crowns:d.oldk,member of,,,,draft
+crowns:p.ankhhaf,crowns:d.oldk,member of,,,,draft
+crowns:p.meritites,crowns:d.oldk,member of,,,,draft
+crowns:p.henutsen,crowns:d.oldk,member of,,,,draft
+crowns:p.kawab,crowns:d.oldk,member of,,,,draft
+crowns:p.djedefre,crowns:d.oldk,member of,,,,draft
+crowns:p.hetep2,crowns:d.oldk,member of,,,,draft
+crowns:p.khafre,crowns:d.oldk,member of,,,,draft
+crowns:p.meresankh,crowns:d.oldk,member of,,,,draft
+crowns:p.khamer1,crowns:d.oldk,member of,,,,draft
+crowns:p.menkaure,crowns:d.oldk,member of,,,,draft
+crowns:p.shepses,crowns:d.oldk,member of,,,,draft
+crowns:p.senakht,crowns:d.e17,member of,,,,draft
+crowns:p.tetisheri,crowns:d.e17,member of,,,,draft
+crowns:p.tao,crowns:d.e17,member of,,,,draft
+crowns:p.ahhotep,crowns:d.e17,member of,,,,draft
+crowns:p.kamose,crowns:d.e17,member of,,,,draft
+crowns:p.ahmose1,crowns:d.e18,member of,,,,draft
+crowns:p.ahmnef,crowns:d.e18,member of,,,,draft
+crowns:p.amen1,crowns:d.e18,member of,,,,draft
+crowns:p.thut1,crowns:d.e18,member of,,,,draft
+crowns:p.ahmoseq,crowns:d.e18,member of,,,,draft
+crowns:p.mutnof,crowns:d.e18,member of,,,,draft
+crowns:p.thut2,crowns:d.e18,member of,,,,draft
+crowns:p.hatsh,crowns:d.e18,member of,,,,draft
+crowns:p.neferure,crowns:d.e18,member of,,,,draft
+crowns:p.iset,crowns:d.e18,member of,,,,draft
+crowns:p.thut3,crowns:d.e18,member of,,,,draft
+crowns:p.meryt,crowns:d.e18,member of,,,,draft
+crowns:p.amen2,crowns:d.e18,member of,,,,draft
+crowns:p.tiaa,crowns:d.e18,member of,,,,draft
+crowns:p.thut4,crowns:d.e18,member of,,,,draft
+crowns:p.mutem,crowns:d.e18,member of,,,,draft
+crowns:p.amen3,crowns:d.e18,member of,,,,draft
+crowns:p.yuya,crowns:d.e18,member of,,,,draft
+crowns:p.thuya,crowns:d.e18,member of,,,,draft
+crowns:p.tiye,crowns:d.e18,member of,,,,draft
+crowns:p.akhen,crowns:d.e18,member of,,,,draft
+crowns:p.nefert,crowns:d.e18,member of,,,,draft
+crowns:p.younger,crowns:d.e18,member of,,,,draft
+crowns:p.meritat,crowns:d.e18,member of,,,,draft
+crowns:p.ankhes,crowns:d.e18,member of,,,,draft
+crowns:p.tut,crowns:d.e18,member of,,,,draft
+crowns:p.ay,crowns:d.e18,member of,,,,draft
+crowns:p.horem,crowns:d.e18,member of,,,,draft
+crowns:p.rames1,crowns:d.rame,member of,,,,draft
+crowns:p.sitre,crowns:d.rame,member of,,,,draft
+crowns:p.seti1,crowns:d.rame,member of,,,,draft
+crowns:p.tuya,crowns:d.rame,member of,,,,draft
+crowns:p.rames2,crowns:d.rame,member of,,,,draft
+crowns:p.nefertari,crowns:d.rame,member of,,,,draft
+crowns:p.isetnof,crowns:d.rame,member of,,,,draft
+crowns:p.amunher,crowns:d.rame,member of,,,,draft
+crowns:p.meritam,crowns:d.rame,member of,,,,draft
+crowns:p.khaem,crowns:d.rame,member of,,,,draft
+crowns:p.bintan,crowns:d.rame,member of,,,,draft
+crowns:p.merne,crowns:d.rame,member of,,,,draft
+crowns:p.seti2,crowns:d.rame,member of,,,,draft
+crowns:p.twosret,crowns:d.rame,member of,,,,draft
+crowns:p.setnakht,crowns:d.rame,member of,,,,draft
+crowns:p.rames3,crowns:d.rame,member of,,,,draft
+crowns:p.isetta,crowns:d.rame,member of,,,,draft
+crowns:p.tiyep,crowns:d.rame,member of,,,,draft
+crowns:p.pentaw,crowns:d.rame,member of,,,,draft
+crowns:p.rames4,crowns:d.rame,member of,,,,draft
+crowns:p.rames5,crowns:d.rame,member of,,,,draft
+crowns:p.rames6,crowns:d.rame,member of,,,,draft
+crowns:p.lagus,crowns:d.ptol,member of,,,,draft
+crowns:p.ptol1,crowns:d.ptol,member of,,,,draft
+crowns:p.bere1,crowns:d.ptol,member of,,,,draft
+crowns:p.eurydice,crowns:d.ptol,member of,,,,draft
+crowns:p.keraunos,crowns:d.ptol,member of,,,,draft
+crowns:p.magas,crowns:d.ptol,member of,,,,draft
+crowns:p.arsi2,crowns:d.ptol,member of,,,,draft
+crowns:p.ptol2,crowns:d.ptol,member of,,,,draft
+crowns:p.arsi1,crowns:d.ptol,member of,,,,draft
+crowns:p.ptol3,crowns:d.ptol,member of,,,,draft
+crowns:p.bere2,crowns:d.ptol,member of,,,,draft
+crowns:p.ptol4,crowns:d.ptol,member of,,,,draft
+crowns:p.arsi3,crowns:d.ptol,member of,,,,draft
+crowns:p.ptol5,crowns:d.ptol,member of,,,,draft
+crowns:p.antio3,crowns:d.seleu,member of,,,,draft
+crowns:p.laod3,crowns:d.seleu,member of,,,,draft
+crowns:p.cleo1,crowns:d.ptol,member of,,,,draft
+crowns:p.ptol6,crowns:d.ptol,member of,,,,draft
+crowns:p.cleo2,crowns:d.ptol,member of,,,,draft
+crowns:p.ptol8,crowns:d.ptol,member of,,,,draft
+crowns:p.cleo3,crowns:d.ptol,member of,,,,draft
+crowns:p.cleothea,crowns:d.seleu,member of,,,,draft
+crowns:p.ptol9,crowns:d.ptol,member of,,,,draft
+crowns:p.ptol10,crowns:d.ptol,member of,,,,draft
+crowns:p.cleo4,crowns:d.ptol,member of,,,,draft
+crowns:p.cleosel,crowns:d.ptol,member of,,,,draft
+crowns:p.bere3,crowns:d.ptol,member of,,,,draft
+crowns:p.ptol11,crowns:d.ptol,member of,,,,draft
+crowns:p.cleo5,crowns:d.ptol,member of,,,,draft
+crowns:p.bere4,crowns:d.ptol,member of,,,,draft
+crowns:p.arsi4,crowns:d.ptol,member of,,,,draft
+crowns:p.ptol13,crowns:d.ptol,member of,,,,draft
+crowns:p.ptol14,crowns:d.ptol,member of,,,,draft
+crowns:p.ertug,crowns:d.ottom,member of,,,,draft
+crowns:p.osman1,crowns:d.ottom,member of,,,,draft
+crowns:p.orhan,crowns:d.ottom,member of,,,,draft
+crowns:p.nilufer,crowns:d.ottom,member of,,,,draft
+crowns:p.murad1,crowns:d.ottom,member of,,,,draft
+crowns:p.bayezid1,crowns:d.ottom,member of,,,,draft
+crowns:p.mehmed1,crowns:d.ottom,member of,,,,draft
+crowns:p.murad2,crowns:d.ottom,member of,,,,draft
+crowns:p.huma,crowns:d.ottom,member of,,,,draft
+crowns:p.mehmed2,crowns:d.ottom,member of,,,,draft
+crowns:p.bayezid2,crowns:d.ottom,member of,,,,draft
+crowns:p.cem,crowns:d.ottom,member of,,,,draft
+crowns:p.selim1,crowns:d.ottom,member of,,,,draft
+crowns:p.hafsa,crowns:d.ottom,member of,,,,draft
+crowns:p.suleiman,crowns:d.ottom,member of,,,,draft
+crowns:p.hurrem,crowns:d.ottom,member of,,,,draft
+crowns:p.mahid,crowns:d.ottom,member of,,,,draft
+crowns:p.mustafap,crowns:d.ottom,member of,,,,draft
+crowns:p.mihrimah,crowns:d.ottom,member of,,,,draft
+crowns:p.selim2,crowns:d.ottom,member of,,,,draft
+crowns:p.bayezidp,crowns:d.ottom,member of,,,,draft
+crowns:p.cihangir,crowns:d.ottom,member of,,,,draft
+crowns:p.nurbanu,crowns:d.ottom,member of,,,,draft
+crowns:p.murad3,crowns:d.ottom,member of,,,,draft
+crowns:p.safiye,crowns:d.ottom,member of,,,,draft
+crowns:p.mehmed3,crowns:d.ottom,member of,,,,draft
+crowns:p.handan,crowns:d.ottom,member of,,,,draft
+crowns:p.ahmed1,crowns:d.ottom,member of,,,,draft
+crowns:p.mustafa1,crowns:d.ottom,member of,,,,draft
+crowns:p.osman2,crowns:d.ottom,member of,,,,draft
+crowns:p.kosem,crowns:d.ottom,member of,,,,draft
+crowns:p.murad4,crowns:d.ottom,member of,,,,draft
+crowns:p.ibrahim,crowns:d.ottom,member of,,,,draft
+crowns:p.turhan,crowns:d.ottom,member of,,,,draft
+crowns:p.mehmed4,crowns:d.ottom,member of,,,,draft
+crowns:p.suleiman2,crowns:d.ottom,member of,,,,draft
+crowns:p.ahmed2,crowns:d.ottom,member of,,,,draft
+crowns:p.gulnus,crowns:d.ottom,member of,,,,draft
+crowns:p.mustafa2,crowns:d.ottom,member of,,,,draft
+crowns:p.ahmed3,crowns:d.ottom,member of,,,,draft
+crowns:p.mahmud1,crowns:d.ottom,member of,,,,draft
+crowns:p.osman3,crowns:d.ottom,member of,,,,draft
+crowns:p.mustafa3,crowns:d.ottom,member of,,,,draft
+crowns:p.abdulh1,crowns:d.ottom,member of,,,,draft
+crowns:p.selim3,crowns:d.ottom,member of,,,,draft
+crowns:p.mustafa4,crowns:d.ottom,member of,,,,draft
+crowns:p.naksidil,crowns:d.ottom,member of,,,,draft
+crowns:p.mahmud2,crowns:d.ottom,member of,,,,draft
+crowns:p.abdulm1,crowns:d.ottom,member of,,,,draft
+crowns:p.abdulaziz,crowns:d.ottom,member of,,,,draft
+crowns:p.murad5,crowns:d.ottom,member of,,,,draft
+crowns:p.abdulh2,crowns:d.ottom,member of,,,,draft
+crowns:p.mehmed5,crowns:d.ottom,member of,,,,draft
+crowns:p.mehmed6,crowns:d.ottom,member of,,,,draft
+crowns:p.abdulm2,crowns:d.ottom,member of,,,,draft
+crowns:p.durru,crowns:d.ottom,member of,,,,draft
+crowns:p.osmanali,crowns:d.asaf,member of,,,,draft
+crowns:p.azamj,crowns:d.asaf,member of,,,,draft
+crowns:p.mukar,crowns:d.asaf,member of,,,,draft
+crowns:p.yesugei,crowns:d.mongol,member of,,,,draft
+crowns:p.hoelun,crowns:d.mongol,member of,,,,draft
+crowns:p.genghis,crowns:d.mongol,member of,,,,draft
+crowns:p.hasar,crowns:d.mongol,member of,,,,draft
+crowns:p.borte,crowns:d.mongol,member of,,,,draft
+crowns:p.jochi,crowns:d.golden,member of,,,,draft
+crowns:p.chagatai,crowns:d.chagat,member of,,,,draft
+crowns:p.ogedei,crowns:d.mongol,member of,,,,draft
+crowns:p.tolui,crowns:d.mongol,member of,,,,draft
+crowns:p.alaqai,crowns:d.mongol,member of,,,,draft
+crowns:p.torege,crowns:d.mongol,member of,,,,draft
+crowns:p.guyuk,crowns:d.mongol,member of,,,,draft
+crowns:p.kashin,crowns:d.mongol,member of,,,,draft
+crowns:p.kaidu,crowns:d.mongol,member of,,,,draft
+crowns:p.khutulun,crowns:d.mongol,member of,,,,draft
+crowns:p.sorgh,crowns:d.mongol,member of,,,,draft
+crowns:p.mongke,crowns:d.mongol,member of,,,,draft
+crowns:p.kublai,crowns:d.yuan,member of,,,,draft
+crowns:p.hulagu,crowns:d.ilkhan,member of,,,,draft
+crowns:p.ariq,crowns:d.mongol,member of,,,,draft
+crowns:p.chabi,crowns:d.yuan,member of,,,,draft
+crowns:p.zhenjin,crowns:d.yuan,member of,,,,draft
+crowns:p.temur,crowns:d.yuan,member of,,,,draft
+crowns:p.darma,crowns:d.yuan,member of,,,,draft
+crowns:p.khaysh,crowns:d.yuan,member of,,,,draft
+crowns:p.ayur,crowns:d.yuan,member of,,,,draft
+crowns:p.kusala,crowns:d.yuan,member of,,,,draft
+crowns:p.toghon,crowns:d.yuan,member of,,,,draft
+crowns:p.empki,crowns:d.yuan,member of,,,,draft
+crowns:p.ayush,crowns:d.nborj,member of,,,,draft
+crowns:p.orda,crowns:d.golden,member of,,,,draft
+crowns:p.batu,crowns:d.golden,member of,,,,draft
+crowns:p.berke,crowns:d.golden,member of,,,,draft
+crowns:p.toqoq,crowns:d.golden,member of,,,,draft
+crowns:p.mtemur,crowns:d.golden,member of,,,,draft
+crowns:p.toghr,crowns:d.golden,member of,,,,draft
+crowns:p.ozbeg,crowns:d.golden,member of,,,,draft
+crowns:p.janibeg,crowns:d.golden,member of,,,,draft
+crowns:p.doquz,crowns:d.ilkhan,member of,,,,draft
+crowns:p.abaqa,crowns:d.ilkhan,member of,,,,draft
+crowns:p.teguder,crowns:d.ilkhan,member of,,,,draft
+crowns:p.arghun,crowns:d.ilkhan,member of,,,,draft
+crowns:p.gaykh,crowns:d.ilkhan,member of,,,,draft
+crowns:p.ghazan,crowns:d.ilkhan,member of,,,,draft
+crowns:p.kokej,crowns:d.ilkhan,member of,,,,draft
+crowns:p.oljei,crowns:d.ilkhan,member of,,,,draft
+crowns:p.abusaid,crowns:d.ilkhan,member of,,,,draft
+crowns:p.mutukan,crowns:d.chagat,member of,,,,draft
+crowns:p.qarahul,crowns:d.chagat,member of,,,,draft
+crowns:p.orghana,crowns:d.chagat,member of,,,,draft
+crowns:p.yesunto,crowns:d.chagat,member of,,,,draft
+crowns:p.baraq,crowns:d.chagat,member of,,,,draft
+crowns:p.duwa,crowns:d.chagat,member of,,,,draft
+crowns:p.emilk,crowns:d.chagat,member of,,,,draft
+crowns:p.tughl,crowns:d.chagat,member of,,,,draft
+crowns:p.khizr,crowns:d.chagat,member of,,,,draft
+crowns:p.sherali,crowns:d.chagat,member of,,,,draft
+crowns:p.vais,crowns:d.chagat,member of,,,,draft
+crowns:p.yunus,crowns:d.chagat,member of,,,,draft
+crowns:p.qutlugh,crowns:d.chagat,member of,,,,draft
+crowns:p.timur,crowns:d.timur,member of,,,,draft
+crowns:p.jahangt,crowns:d.timur,member of,,,,draft
+crowns:p.umart,crowns:d.timur,member of,,,,draft
+crowns:p.miranshah,crowns:d.timur,member of,,,,draft
+crowns:p.shahrukh,crowns:d.timur,member of,,,,draft
+crowns:p.gawhar,crowns:d.timur,member of,,,,draft
+crowns:p.ulugh,crowns:d.timur,member of,,,,draft
+crowns:p.baysun,crowns:d.timur,member of,,,,draft
+crowns:p.abdlat,crowns:d.timur,member of,,,,draft
+crowns:p.sultmuh,crowns:d.timur,member of,,,,draft
+crowns:p.abusaidt,crowns:d.timur,member of,,,,draft
+crowns:p.umar2,crowns:d.timur,member of,,,,draft
+crowns:p.khanzada,crowns:d.mughal,member of,,,,draft
+crowns:p.babur,crowns:d.mughal,member of,,,,draft
+crowns:p.maham,crowns:d.mughal,member of,,,,draft
+crowns:p.gulrukh,crowns:d.mughal,member of,,,,draft
+crowns:p.dildar,crowns:d.mughal,member of,,,,draft
+crowns:p.humayun,crowns:d.mughal,member of,,,,draft
+crowns:p.kamran,crowns:d.mughal,member of,,,,draft
+crowns:p.hindal,crowns:d.mughal,member of,,,,draft
+crowns:p.gulbadan,crowns:d.mughal,member of,,,,draft
+crowns:p.hamida,crowns:d.mughal,member of,,,,draft
+crowns:p.akbar,crowns:d.mughal,member of,,,,draft
+crowns:p.ruqaiya,crowns:d.mughal,member of,,,,draft
+crowns:p.mariamz,crowns:d.mughal,member of,,,,draft
+crowns:p.jahangir,crowns:d.mughal,member of,,,,draft
+crowns:p.daniyal,crowns:d.mughal,member of,,,,draft
+crowns:p.ghiyas,crowns:d.mughal,member of,,,,draft
+crowns:p.asmat,crowns:d.mughal,member of,,,,draft
+crowns:p.nurjah,crowns:d.mughal,member of,,,,draft
+crowns:p.asafk,crowns:d.mughal,member of,,,,draft
+crowns:p.manbh,crowns:d.mughal,member of,,,,draft
+crowns:p.khusrau,crowns:d.mughal,member of,,,,draft
+crowns:p.jagat,crowns:d.mughal,member of,,,,draft
+crowns:p.shahjah,crowns:d.mughal,member of,,,,draft
+crowns:p.mumtaz,crowns:d.mughal,member of,,,,draft
+crowns:p.jahanara,crowns:d.mughal,member of,,,,draft
+crowns:p.dara,crowns:d.mughal,member of,,,,draft
+crowns:p.shuja,crowns:d.mughal,member of,,,,draft
+crowns:p.roshan,crowns:d.mughal,member of,,,,draft
+crowns:p.aurang,crowns:d.mughal,member of,,,,draft
+crowns:p.muradb,crowns:d.mughal,member of,,,,draft
+crowns:p.dilras,crowns:d.mughal,member of,,,,draft
+crowns:p.nawab,crowns:d.mughal,member of,,,,draft
+crowns:p.zebun,crowns:d.mughal,member of,,,,draft
+crowns:p.azam,crowns:d.mughal,member of,,,,draft
+crowns:p.bahad1,crowns:d.mughal,member of,,,,draft
+crowns:p.jahand,crowns:d.mughal,member of,,,,draft
+crowns:p.azimush,crowns:d.mughal,member of,,,,draft
+crowns:p.farrukh,crowns:d.mughal,member of,,,,draft
+crowns:p.jahans,crowns:d.mughal,member of,,,,draft
+crowns:p.muhshah,crowns:d.mughal,member of,,,,draft
+crowns:p.ahmshah,crowns:d.mughal,member of,,,,draft
+crowns:p.alam2g,crowns:d.mughal,member of,,,,draft
+crowns:p.shalam2,crowns:d.mughal,member of,,,,draft
+crowns:p.akbar2,crowns:d.mughal,member of,,,,draft
+crowns:p.bahad2,crowns:d.mughal,member of,,,,draft
+crowns:p.zinat,crowns:d.mughal,member of,,,,draft
+crowns:p.cjul,crowns:p.caesar,parent of,,,,draft
+crowns:p.aurelia,crowns:p.caesar,parent of,,,,draft
+crowns:p.cjul,crowns:p.aurelia,had children with,,,,draft
+crowns:p.cjul,crowns:p.juliamin,parent of,,,,draft
+crowns:p.aurelia,crowns:p.juliamin,parent of,,,,draft
+crowns:p.atius,crowns:p.atia,parent of,,,,draft
+crowns:p.juliamin,crowns:p.atia,parent of,,,,draft
+crowns:p.atius,crowns:p.juliamin,had children with,,,,draft
+crowns:p.octavius,crowns:p.augustus,parent of,,,,draft
+crowns:p.atia,crowns:p.augustus,parent of,,,,draft
+crowns:p.octavius,crowns:p.atia,had children with,,,,draft
+crowns:p.octavius,crowns:p.octavia,parent of,,,,draft
+crowns:p.atia,crowns:p.octavia,parent of,,,,draft
+crowns:p.ptol12,crowns:p.cleo,parent of,,,,draft
+crowns:p.ptol9,crowns:p.ptol12,parent of,,,,draft
+crowns:p.caesar,crowns:p.caesarion,parent of,,,,draft
+crowns:p.cleo,crowns:p.caesarion,parent of,,,,draft
+crowns:p.caesar,crowns:p.cleo,had children with,,,,draft
+crowns:p.antony,crowns:p.selene,parent of,,,,draft
+crowns:p.cleo,crowns:p.selene,parent of,,,,draft
+crowns:p.antony,crowns:p.cleo,had children with,,,,draft
+crowns:p.juba,crowns:p.ptolm,parent of,,,,draft
+crowns:p.selene,crowns:p.ptolm,parent of,,,,draft
+crowns:p.juba,crowns:p.selene,had children with,,,,draft
+crowns:p.caesar,crowns:p.juliac,parent of,,,,draft
+crowns:p.cornelia,crowns:p.juliac,parent of,,,,draft
+crowns:p.caesar,crowns:p.cornelia,had children with,,,,draft
+crowns:p.pompey,crowns:p.juliac,married,,,,draft
+crowns:p.augustus,crowns:p.livia,married,,,,draft
+crowns:p.tibnero,crowns:p.tiberius,parent of,,,,draft
+crowns:p.livia,crowns:p.tiberius,parent of,,,,draft
+crowns:p.tibnero,crowns:p.livia,had children with,,,,draft
+crowns:p.tibnero,crowns:p.drusus1,parent of,,,,draft
+crowns:p.livia,crowns:p.drusus1,parent of,,,,draft
+crowns:p.augustus,crowns:p.juliae,parent of,,,,draft
+crowns:p.scribonia,crowns:p.juliae,parent of,,,,draft
+crowns:p.augustus,crowns:p.scribonia,had children with,,,,draft
+crowns:p.marc1,crowns:p.marcellus,parent of,,,,draft
+crowns:p.octavia,crowns:p.marcellus,parent of,,,,draft
+crowns:p.marc1,crowns:p.octavia,had children with,,,,draft
+crowns:p.marcellus,crowns:p.juliae,married,,,,draft
+crowns:p.agrippa,crowns:p.gaiusc,parent of,,,,draft
+crowns:p.juliae,crowns:p.gaiusc,parent of,,,,draft
+crowns:p.agrippa,crowns:p.juliae,had children with,,,,draft
+crowns:p.agrippa,crowns:p.luciusc,parent of,,,,draft
+crowns:p.juliae,crowns:p.luciusc,parent of,,,,draft
+crowns:p.agrippa,crowns:p.postumus,parent of,,,,draft
+crowns:p.juliae,crowns:p.postumus,parent of,,,,draft
+crowns:p.agrippa,crowns:p.juliay,parent of,,,,draft
+crowns:p.juliae,crowns:p.juliay,parent of,,,,draft
+crowns:p.agrippa,crowns:p.agripp1,parent of,,,,draft
+crowns:p.juliae,crowns:p.agripp1,parent of,,,,draft
+crowns:p.antony,crowns:p.antoniamin,parent of,,,,draft
+crowns:p.octavia,crowns:p.antoniamin,parent of,,,,draft
+crowns:p.antony,crowns:p.octavia,had children with,,,,draft
+crowns:p.antony,crowns:p.antoniamaj,parent of,,,,draft
+crowns:p.octavia,crowns:p.antoniamaj,parent of,,,,draft
+crowns:p.ahen1,crowns:p.ahen2,parent of,,,,draft
+crowns:p.antoniamaj,crowns:p.ahen2,parent of,,,,draft
+crowns:p.ahen1,crowns:p.antoniamaj,had children with,,,,draft
+crowns:p.drusus1,crowns:p.germanicus,parent of,,,,draft
+crowns:p.antoniamin,crowns:p.germanicus,parent of,,,,draft
+crowns:p.drusus1,crowns:p.antoniamin,had children with,,,,draft
+crowns:p.drusus1,crowns:p.claudius,parent of,,,,draft
+crowns:p.antoniamin,crowns:p.claudius,parent of,,,,draft
+crowns:p.drusus1,crowns:p.livilla,parent of,,,,draft
+crowns:p.antoniamin,crowns:p.livilla,parent of,,,,draft
+crowns:p.agrippa,crowns:p.vipsania,parent of,,,,draft
+crowns:p.tiberius,crowns:p.juliae,married,,,,draft
+crowns:p.tiberius,crowns:p.drusus2,parent of,,,,draft
+crowns:p.vipsania,crowns:p.drusus2,parent of,,,,draft
+crowns:p.tiberius,crowns:p.vipsania,had children with,,,,draft
+crowns:p.drusus2,crowns:p.livilla,married,,,,draft
+crowns:p.germanicus,crowns:p.caligula,parent of,,,,draft
+crowns:p.agripp1,crowns:p.caligula,parent of,,,,draft
+crowns:p.germanicus,crowns:p.agripp1,had children with,,,,draft
+crowns:p.germanicus,crowns:p.drusilla,parent of,,,,draft
+crowns:p.agripp1,crowns:p.drusilla,parent of,,,,draft
+crowns:p.germanicus,crowns:p.agripp2,parent of,,,,draft
+crowns:p.agripp1,crowns:p.agripp2,parent of,,,,draft
+crowns:p.ahen2,crowns:p.nero,parent of,,,,draft
+crowns:p.agripp2,crowns:p.nero,parent of,,,,draft
+crowns:p.ahen2,crowns:p.agripp2,had children with,,,,draft
+crowns:p.claudius,crowns:p.agripp2,married,,,,draft
+crowns:p.claudius,crowns:p.britannicus,parent of,,,,draft
+crowns:p.messalina,crowns:p.britannicus,parent of,,,,draft
+crowns:p.claudius,crowns:p.messalina,had children with,,,,draft
+crowns:p.claudius,crowns:p.octaviac,parent of,,,,draft
+crowns:p.messalina,crowns:p.octaviac,parent of,,,,draft
+crowns:p.nero,crowns:p.octaviac,married,,,,draft
+crowns:p.nero,crowns:p.poppaea,married,,,,draft
+crowns:p.vespasian,crowns:p.titus,parent of,,,,draft
+crowns:p.domitilla,crowns:p.titus,parent of,,,,draft
+crowns:p.vespasian,crowns:p.domitilla,had children with,,,,draft
+crowns:p.vespasian,crowns:p.domitian,parent of,,,,draft
+crowns:p.domitilla,crowns:p.domitian,parent of,,,,draft
+crowns:p.titus,crowns:p.juliaf,parent of,,,,draft
+crowns:p.trsr,crowns:p.trajan,parent of,,,,draft
+crowns:p.trajan,crowns:p.plotina,married,,,,draft
+crowns:p.trsr,crowns:p.marciana,parent of,,,,draft
+crowns:p.marciana,crowns:p.matidia,parent of,,,,draft
+crowns:p.matidia,crowns:p.sabina,parent of,,,,draft
+crowns:p.hadrian,crowns:p.sabina,married,,,,draft
+crowns:p.antpius,crowns:p.faust2,parent of,,,,draft
+crowns:p.faust1,crowns:p.faust2,parent of,,,,draft
+crowns:p.antpius,crowns:p.faust1,had children with,,,,draft
+crowns:p.aelius,crowns:p.verus,parent of,,,,draft
+crowns:p.marcus,crowns:p.lucilla,parent of,,,,draft
+crowns:p.faust2,crowns:p.lucilla,parent of,,,,draft
+crowns:p.marcus,crowns:p.faust2,had children with,,,,draft
+crowns:p.verus,crowns:p.lucilla,married,,,,draft
+crowns:p.marcus,crowns:p.commodus,parent of,,,,draft
+crowns:p.faust2,crowns:p.commodus,parent of,,,,draft
+crowns:p.bassianus,crowns:p.domna,parent of,,,,draft
+crowns:p.bassianus,crowns:p.maesa,parent of,,,,draft
+crowns:p.severus,crowns:p.caracalla,parent of,,,,draft
+crowns:p.domna,crowns:p.caracalla,parent of,,,,draft
+crowns:p.severus,crowns:p.domna,had children with,,,,draft
+crowns:p.severus,crowns:p.geta,parent of,,,,draft
+crowns:p.domna,crowns:p.geta,parent of,,,,draft
+crowns:p.maesa,crowns:p.soaemias,parent of,,,,draft
+crowns:p.maesa,crowns:p.mamaea,parent of,,,,draft
+crowns:p.soaemias,crowns:p.elagabalus,parent of,,,,draft
+crowns:p.mamaea,crowns:p.alexsev,parent of,,,,draft
+crowns:p.chlorus,crowns:p.constantine,parent of,,,,draft
+crowns:p.helena,crowns:p.constantine,parent of,,,,draft
+crowns:p.chlorus,crowns:p.helena,had children with,,,,draft
+crowns:p.constantine,crowns:p.crispus,parent of,,,,draft
+crowns:p.minervina,crowns:p.crispus,parent of,,,,draft
+crowns:p.constantine,crowns:p.minervina,had children with,,,,draft
+crowns:p.maximian,crowns:p.maxentius,parent of,,,,draft
+crowns:p.maximian,crowns:p.fausta,parent of,,,,draft
+crowns:p.constantine,crowns:p.constantine2,parent of,,,,draft
+crowns:p.fausta,crowns:p.constantine2,parent of,,,,draft
+crowns:p.constantine,crowns:p.fausta,had children with,,,,draft
+crowns:p.constantine,crowns:p.constantius2,parent of,,,,draft
+crowns:p.fausta,crowns:p.constantius2,parent of,,,,draft
+crowns:p.constantine,crowns:p.constans,parent of,,,,draft
+crowns:p.fausta,crowns:p.constans,parent of,,,,draft
+crowns:p.constantine,crowns:p.constantina,parent of,,,,draft
+crowns:p.fausta,crowns:p.constantina,parent of,,,,draft
+crowns:p.chlorus,crowns:p.constantia,parent of,,,,draft
+crowns:p.theodora,crowns:p.constantia,parent of,,,,draft
+crowns:p.chlorus,crowns:p.theodora,had children with,,,,draft
+crowns:p.licinius,crowns:p.constantia,married,,,,draft
+crowns:p.chlorus,crowns:p.jconst,parent of,,,,draft
+crowns:p.theodora,crowns:p.jconst,parent of,,,,draft
+crowns:p.jconst,crowns:p.gallus,parent of,,,,draft
+crowns:p.gallus,crowns:p.constantina,married,,,,draft
+crowns:p.jconst,crowns:p.julian,parent of,,,,draft
+crowns:p.basilina,crowns:p.julian,parent of,,,,draft
+crowns:p.jconst,crowns:p.basilina,had children with,,,,draft
+crowns:p.gratsr,crowns:p.val1,parent of,,,,draft
+crowns:p.gratsr,crowns:p.valens,parent of,,,,draft
+crowns:p.val1,crowns:p.gratian,parent of,,,,draft
+crowns:p.marinas,crowns:p.gratian,parent of,,,,draft
+crowns:p.val1,crowns:p.marinas,had children with,,,,draft
+crowns:p.constantius2,crowns:p.constpost,parent of,,,,draft
+crowns:p.gratian,crowns:p.constpost,married,,,,draft
+crowns:p.val1,crowns:p.val2,parent of,,,,draft
+crowns:p.justina,crowns:p.val2,parent of,,,,draft
+crowns:p.val1,crowns:p.justina,had children with,,,,draft
+crowns:p.val1,crowns:p.galla,parent of,,,,draft
+crowns:p.justina,crowns:p.galla,parent of,,,,draft
+crowns:p.theod1,crowns:p.arcadius,parent of,,,,draft
+crowns:p.flaccilla,crowns:p.arcadius,parent of,,,,draft
+crowns:p.theod1,crowns:p.flaccilla,had children with,,,,draft
+crowns:p.theod1,crowns:p.honorius,parent of,,,,draft
+crowns:p.flaccilla,crowns:p.honorius,parent of,,,,draft
+crowns:p.theod1,crowns:p.gallap,parent of,,,,draft
+crowns:p.galla,crowns:p.gallap,parent of,,,,draft
+crowns:p.theod1,crowns:p.galla,had children with,,,,draft
+crowns:p.ataulf,crowns:p.gallap,married,,,,draft
+crowns:p.arcadius,crowns:p.pulcheria,parent of,,,,draft
+crowns:p.eudoxia,crowns:p.pulcheria,parent of,,,,draft
+crowns:p.arcadius,crowns:p.eudoxia,had children with,,,,draft
+crowns:p.marcian,crowns:p.pulcheria,married,,,,draft
+crowns:p.arcadius,crowns:p.theod2,parent of,,,,draft
+crowns:p.eudoxia,crowns:p.theod2,parent of,,,,draft
+crowns:p.theod2,crowns:p.eudoxial,parent of,,,,draft
+crowns:p.eudocia,crowns:p.eudoxial,parent of,,,,draft
+crowns:p.theod2,crowns:p.eudocia,had children with,,,,draft
+crowns:p.constantius3,crowns:p.honoria,parent of,,,,draft
+crowns:p.gallap,crowns:p.honoria,parent of,,,,draft
+crowns:p.constantius3,crowns:p.gallap,had children with,,,,draft
+crowns:p.constantius3,crowns:p.val3,parent of,,,,draft
+crowns:p.gallap,crowns:p.val3,parent of,,,,draft
+crowns:p.val3,crowns:p.eudociay,parent of,,,,draft
+crowns:p.eudoxial,crowns:p.eudociay,parent of,,,,draft
+crowns:p.val3,crowns:p.eudoxial,had children with,,,,draft
+crowns:p.genseric,crowns:p.huneric,parent of,,,,draft
+crowns:p.huneric,crowns:p.hilderic,parent of,,,,draft
+crowns:p.eudociay,crowns:p.hilderic,parent of,,,,draft
+crowns:p.huneric,crowns:p.eudociay,had children with,,,,draft
+crowns:p.alfred,crowns:p.edwardel,parent of,,,,draft
+crowns:p.alfred,crowns:p.aethelfl,parent of,,,,draft
+crowns:p.edwardel,crowns:p.athelstan,parent of,,,,draft
+crowns:p.edwardel,crowns:p.edmund1,parent of,,,,draft
+crowns:p.edmund1,crowns:p.edgar,parent of,,,,draft
+crowns:p.edgar,crowns:p.aethelred,parent of,,,,draft
+crowns:p.cnut,crowns:p.harthacnut,parent of,,,,draft
+crowns:p.emma,crowns:p.harthacnut,parent of,,,,draft
+crowns:p.cnut,crowns:p.emma,had children with,,,,draft
+crowns:p.aethelred,crowns:p.confessor,parent of,,,,draft
+crowns:p.emma,crowns:p.confessor,parent of,,,,draft
+crowns:p.aethelred,crowns:p.emma,had children with,,,,draft
+crowns:p.aethelred,crowns:p.ironside,parent of,,,,draft
+crowns:p.ironside,crowns:p.edwex,parent of,,,,draft
+crowns:p.edwex,crowns:p.margs,parent of,,,,draft
+crowns:p.malcolm3,crowns:p.matildas,parent of,,,,draft
+crowns:p.margs,crowns:p.matildas,parent of,,,,draft
+crowns:p.malcolm3,crowns:p.margs,had children with,,,,draft
+crowns:p.robertn,crowns:p.wm1,parent of,,,,draft
+crowns:p.herleva,crowns:p.wm1,parent of,,,,draft
+crowns:p.robertn,crowns:p.herleva,had children with,,,,draft
+crowns:p.wm1,crowns:p.wm2,parent of,,,,draft
+crowns:p.matildaf,crowns:p.wm2,parent of,,,,draft
+crowns:p.wm1,crowns:p.matildaf,had children with,,,,draft
+crowns:p.wm1,crowns:p.henry1,parent of,,,,draft
+crowns:p.matildaf,crowns:p.henry1,parent of,,,,draft
+crowns:p.wm1,crowns:p.adela,parent of,,,,draft
+crowns:p.matildaf,crowns:p.adela,parent of,,,,draft
+crowns:p.adela,crowns:p.stephen,parent of,,,,draft
+crowns:p.henry1,crowns:p.matilda,parent of,,,,draft
+crowns:p.matildas,crowns:p.matilda,parent of,,,,draft
+crowns:p.henry1,crowns:p.matildas,had children with,,,,draft
+crowns:p.geoffrey,crowns:p.henry2,parent of,,,,draft
+crowns:p.matilda,crowns:p.henry2,parent of,,,,draft
+crowns:p.geoffrey,crowns:p.matilda,had children with,,,,draft
+crowns:p.louis7,crowns:p.eleanora,married,,,,draft
+crowns:p.henry2,crowns:p.richard1,parent of,,,,draft
+crowns:p.eleanora,crowns:p.richard1,parent of,,,,draft
+crowns:p.henry2,crowns:p.eleanora,had children with,,,,draft
+crowns:p.henry2,crowns:p.john,parent of,,,,draft
+crowns:p.eleanora,crowns:p.john,parent of,,,,draft
+crowns:p.henry2,crowns:p.eleanorc,parent of,,,,draft
+crowns:p.eleanora,crowns:p.eleanorc,parent of,,,,draft
+crowns:p.alfonso8,crowns:p.blanche,parent of,,,,draft
+crowns:p.eleanorc,crowns:p.blanche,parent of,,,,draft
+crowns:p.alfonso8,crowns:p.eleanorc,had children with,,,,draft
+crowns:p.john,crowns:p.henry3,parent of,,,,draft
+crowns:p.isabang,crowns:p.henry3,parent of,,,,draft
+crowns:p.john,crowns:p.isabang,had children with,,,,draft
+crowns:p.henry3,crowns:p.edward1,parent of,,,,draft
+crowns:p.eleanorp,crowns:p.edward1,parent of,,,,draft
+crowns:p.henry3,crowns:p.eleanorp,had children with,,,,draft
+crowns:p.edward1,crowns:p.edward2,parent of,,,,draft
+crowns:p.eleanorcs,crowns:p.edward2,parent of,,,,draft
+crowns:p.edward1,crowns:p.eleanorcs,had children with,,,,draft
+crowns:p.philip4f,crowns:p.isabf,parent of,,,,draft
+crowns:p.edward2,crowns:p.edward3,parent of,,,,draft
+crowns:p.isabf,crowns:p.edward3,parent of,,,,draft
+crowns:p.edward2,crowns:p.isabf,had children with,,,,draft
+crowns:p.edward3,crowns:p.blackp,parent of,,,,draft
+crowns:p.philippah,crowns:p.blackp,parent of,,,,draft
+crowns:p.edward3,crowns:p.philippah,had children with,,,,draft
+crowns:p.blackp,crowns:p.richard2,parent of,,,,draft
+crowns:p.joank,crowns:p.richard2,parent of,,,,draft
+crowns:p.blackp,crowns:p.joank,had children with,,,,draft
+crowns:p.edward3,crowns:p.lionel,parent of,,,,draft
+crowns:p.philippah,crowns:p.lionel,parent of,,,,draft
+crowns:p.lionel,crowns:p.philippac,parent of,,,,draft
+crowns:p.philippac,crowns:p.rmort,parent of,,,,draft
+crowns:p.rmort,crowns:p.annem,parent of,,,,draft
+crowns:p.edward3,crowns:p.gaunt,parent of,,,,draft
+crowns:p.philippah,crowns:p.gaunt,parent of,,,,draft
+crowns:p.gaunt,crowns:p.henry4,parent of,,,,draft
+crowns:p.blanchel,crowns:p.henry4,parent of,,,,draft
+crowns:p.gaunt,crowns:p.blanchel,had children with,,,,draft
+crowns:p.henry4,crowns:p.henry5,parent of,,,,draft
+crowns:p.henry5,crowns:p.henry6,parent of,,,,draft
+crowns:p.catherinev,crowns:p.henry6,parent of,,,,draft
+crowns:p.henry5,crowns:p.catherinev,had children with,,,,draft
+crowns:p.henry6,crowns:p.edwlanc,parent of,,,,draft
+crowns:p.margan,crowns:p.edwlanc,parent of,,,,draft
+crowns:p.henry6,crowns:p.margan,had children with,,,,draft
+crowns:p.gaunt,crowns:p.jbeau,parent of,,,,draft
+crowns:p.swynford,crowns:p.jbeau,parent of,,,,draft
+crowns:p.gaunt,crowns:p.swynford,had children with,,,,draft
+crowns:p.jbeau,crowns:p.jbeau2,parent of,,,,draft
+crowns:p.jbeau2,crowns:p.margbeau,parent of,,,,draft
+crowns:p.owent,crowns:p.edmundt,parent of,,,,draft
+crowns:p.catherinev,crowns:p.edmundt,parent of,,,,draft
+crowns:p.owent,crowns:p.catherinev,had children with,,,,draft
+crowns:p.edward3,crowns:p.edmundy,parent of,,,,draft
+crowns:p.philippah,crowns:p.edmundy,parent of,,,,draft
+crowns:p.edmundy,crowns:p.richcam,parent of,,,,draft
+crowns:p.richcam,crowns:p.richyork,parent of,,,,draft
+crowns:p.annem,crowns:p.richyork,parent of,,,,draft
+crowns:p.richcam,crowns:p.annem,had children with,,,,draft
+crowns:p.gaunt,crowns:p.joanb,parent of,,,,draft
+crowns:p.swynford,crowns:p.joanb,parent of,,,,draft
+crowns:p.joanb,crowns:p.cecily,parent of,,,,draft
+crowns:p.richyork,crowns:p.edward4,parent of,,,,draft
+crowns:p.cecily,crowns:p.edward4,parent of,,,,draft
+crowns:p.richyork,crowns:p.cecily,had children with,,,,draft
+crowns:p.richyork,crowns:p.richard3,parent of,,,,draft
+crowns:p.cecily,crowns:p.richard3,parent of,,,,draft
+crowns:p.edward4,crowns:p.edward5,parent of,,,,draft
+crowns:p.elizw,crowns:p.edward5,parent of,,,,draft
+crowns:p.edward4,crowns:p.elizw,had children with,,,,draft
+crowns:p.edward4,crowns:p.elizy,parent of,,,,draft
+crowns:p.elizw,crowns:p.elizy,parent of,,,,draft
+crowns:p.edmundt,crowns:p.henry7,parent of,,,,draft
+crowns:p.margbeau,crowns:p.henry7,parent of,,,,draft
+crowns:p.edmundt,crowns:p.margbeau,had children with,,,,draft
+crowns:p.henry7,crowns:p.arthur,parent of,,,,draft
+crowns:p.elizy,crowns:p.arthur,parent of,,,,draft
+crowns:p.henry7,crowns:p.elizy,had children with,,,,draft
+crowns:p.arthur,crowns:p.catha,married,,,,draft
+crowns:p.henry7,crowns:p.henry8,parent of,,,,draft
+crowns:p.elizy,crowns:p.henry8,parent of,,,,draft
+crowns:p.ferd2,crowns:p.catha,parent of,,,,draft
+crowns:p.isab1,crowns:p.catha,parent of,,,,draft
+crowns:p.ferd2,crowns:p.isab1,had children with,,,,draft
+crowns:p.henry8,crowns:p.mary1,parent of,,,,draft
+crowns:p.catha,crowns:p.mary1,parent of,,,,draft
+crowns:p.henry8,crowns:p.catha,had children with,,,,draft
+crowns:p.henry8,crowns:p.eliz1,parent of,,,,draft
+crowns:p.anneb,crowns:p.eliz1,parent of,,,,draft
+crowns:p.henry8,crowns:p.anneb,had children with,,,,draft
+crowns:p.henry8,crowns:p.edward6,parent of,,,,draft
+crowns:p.janes,crowns:p.edward6,parent of,,,,draft
+crowns:p.henry8,crowns:p.janes,had children with,,,,draft
+crowns:p.henry7,crowns:p.maryft,parent of,,,,draft
+crowns:p.elizy,crowns:p.maryft,parent of,,,,draft
+crowns:p.brandon,crowns:p.frances,parent of,,,,draft
+crowns:p.maryft,crowns:p.frances,parent of,,,,draft
+crowns:p.brandon,crowns:p.maryft,had children with,,,,draft
+crowns:p.frances,crowns:p.jane,parent of,,,,draft
+crowns:p.henry7,crowns:p.margt,parent of,,,,draft
+crowns:p.elizy,crowns:p.margt,parent of,,,,draft
+crowns:p.james4,crowns:p.james5,parent of,,,,draft
+crowns:p.margt,crowns:p.james5,parent of,,,,draft
+crowns:p.james4,crowns:p.margt,had children with,,,,draft
+crowns:p.angus,crowns:p.margd,parent of,,,,draft
+crowns:p.margt,crowns:p.margd,parent of,,,,draft
+crowns:p.angus,crowns:p.margt,had children with,,,,draft
+crowns:p.margd,crowns:p.darnley,parent of,,,,draft
+crowns:p.james5,crowns:p.maryqs,parent of,,,,draft
+crowns:p.maryg,crowns:p.maryqs,parent of,,,,draft
+crowns:p.james5,crowns:p.maryg,had children with,,,,draft
+crowns:p.henri2,crowns:p.francis2,parent of,,,,draft
+crowns:p.cathmed,crowns:p.francis2,parent of,,,,draft
+crowns:p.henri2,crowns:p.cathmed,had children with,,,,draft
+crowns:p.francis2,crowns:p.maryqs,married,,,,draft
+crowns:p.darnley,crowns:p.james6,parent of,,,,draft
+crowns:p.maryqs,crowns:p.james6,parent of,,,,draft
+crowns:p.darnley,crowns:p.maryqs,had children with,,,,draft
+crowns:p.james6,crowns:p.charles1,parent of,,,,draft
+crowns:p.annedk,crowns:p.charles1,parent of,,,,draft
+crowns:p.james6,crowns:p.annedk,had children with,,,,draft
+crowns:p.henry4f,crowns:p.henmar,parent of,,,,draft
+crowns:p.marmed,crowns:p.henmar,parent of,,,,draft
+crowns:p.henry4f,crowns:p.marmed,had children with,,,,draft
+crowns:p.james6,crowns:p.elizb,parent of,,,,draft
+crowns:p.annedk,crowns:p.elizb,parent of,,,,draft
+crowns:p.fredpal,crowns:p.karllud,parent of,,,,draft
+crowns:p.elizb,crowns:p.karllud,parent of,,,,draft
+crowns:p.fredpal,crowns:p.elizb,had children with,,,,draft
+crowns:p.fredpal,crowns:p.sophia,parent of,,,,draft
+crowns:p.elizb,crowns:p.sophia,parent of,,,,draft
+crowns:p.charles1,crowns:p.charles2,parent of,,,,draft
+crowns:p.henmar,crowns:p.charles2,parent of,,,,draft
+crowns:p.charles1,crowns:p.henmar,had children with,,,,draft
+crowns:p.charles2,crowns:p.cathbr,married,,,,draft
+crowns:p.charles1,crowns:p.james7,parent of,,,,draft
+crowns:p.henmar,crowns:p.james7,parent of,,,,draft
+crowns:p.charles1,crowns:p.maryro,parent of,,,,draft
+crowns:p.henmar,crowns:p.maryro,parent of,,,,draft
+crowns:p.wm2o,crowns:p.wm3,parent of,,,,draft
+crowns:p.maryro,crowns:p.wm3,parent of,,,,draft
+crowns:p.wm2o,crowns:p.maryro,had children with,,,,draft
+crowns:p.james7,crowns:p.mary2,parent of,,,,draft
+crowns:p.anneh,crowns:p.mary2,parent of,,,,draft
+crowns:p.james7,crowns:p.anneh,had children with,,,,draft
+crowns:p.wm3,crowns:p.mary2,married,,,,draft
+crowns:p.james7,crowns:p.anne,parent of,,,,draft
+crowns:p.anneh,crowns:p.anne,parent of,,,,draft
+crowns:p.james7,crowns:p.pretender,parent of,,,,draft
+crowns:p.marymod,crowns:p.pretender,parent of,,,,draft
+crowns:p.james7,crowns:p.marymod,had children with,,,,draft
+crowns:p.pretender,crowns:p.bonnie,parent of,,,,draft
+crowns:p.ernsta,crowns:p.george1,parent of,,,,draft
+crowns:p.sophia,crowns:p.george1,parent of,,,,draft
+crowns:p.ernsta,crowns:p.sophia,had children with,,,,draft
+crowns:p.george1,crowns:p.george2,parent of,,,,draft
+crowns:p.sophdor,crowns:p.george2,parent of,,,,draft
+crowns:p.george1,crowns:p.sophdor,had children with,,,,draft
+crowns:p.george1,crowns:p.sophdorp,parent of,,,,draft
+crowns:p.sophdor,crowns:p.sophdorp,parent of,,,,draft
+crowns:p.george2,crowns:p.annehan,parent of,,,,draft
+crowns:p.carolinea,crowns:p.annehan,parent of,,,,draft
+crowns:p.george2,crowns:p.carolinea,had children with,,,,draft
+crowns:p.george2,crowns:p.fredw,parent of,,,,draft
+crowns:p.carolinea,crowns:p.fredw,parent of,,,,draft
+crowns:p.fredw,crowns:p.george3,parent of,,,,draft
+crowns:p.augusta,crowns:p.george3,parent of,,,,draft
+crowns:p.fredw,crowns:p.augusta,had children with,,,,draft
+crowns:p.george3,crowns:p.george4,parent of,,,,draft
+crowns:p.charlotte,crowns:p.george4,parent of,,,,draft
+crowns:p.george3,crowns:p.charlotte,had children with,,,,draft
+crowns:p.george3,crowns:p.wm4,parent of,,,,draft
+crowns:p.charlotte,crowns:p.wm4,parent of,,,,draft
+crowns:p.george3,crowns:p.edwkent,parent of,,,,draft
+crowns:p.charlotte,crowns:p.edwkent,parent of,,,,draft
+crowns:p.francob,crowns:p.ernst1,parent of,,,,draft
+crowns:p.francob,crowns:p.vicsax,parent of,,,,draft
+crowns:p.francob,crowns:p.leopold1b,parent of,,,,draft
+crowns:p.edwkent,crowns:p.victoria,parent of,,,,draft
+crowns:p.vicsax,crowns:p.victoria,parent of,,,,draft
+crowns:p.edwkent,crowns:p.vicsax,had children with,,,,draft
+crowns:p.ernst1,crowns:p.albert,parent of,,,,draft
+crowns:p.albert,crowns:p.vicky,parent of,,,,draft
+crowns:p.victoria,crowns:p.vicky,parent of,,,,draft
+crowns:p.albert,crowns:p.victoria,had children with,,,,draft
+crowns:p.albert,crowns:p.edward7,parent of,,,,draft
+crowns:p.victoria,crowns:p.edward7,parent of,,,,draft
+crowns:p.albert,crowns:p.alice,parent of,,,,draft
+crowns:p.victoria,crowns:p.alice,parent of,,,,draft
+crowns:p.albert,crowns:p.leopalb,parent of,,,,draft
+crowns:p.victoria,crowns:p.leopalb,parent of,,,,draft
+crowns:p.albert,crowns:p.arthurc,parent of,,,,draft
+crowns:p.victoria,crowns:p.arthurc,parent of,,,,draft
+crowns:p.albert,crowns:p.beatrice,parent of,,,,draft
+crowns:p.victoria,crowns:p.beatrice,parent of,,,,draft
+crowns:p.leopalb,crowns:p.charlesed,parent of,,,,draft
+crowns:p.fw3,crowns:p.wm1g,parent of,,,,draft
+crowns:p.wm1g,crowns:p.fred3g,parent of,,,,draft
+crowns:p.fred3g,crowns:p.wm2g,parent of,,,,draft
+crowns:p.vicky,crowns:p.wm2g,parent of,,,,draft
+crowns:p.fred3g,crowns:p.vicky,had children with,,,,draft
+crowns:p.fred3g,crowns:p.sophiagr,parent of,,,,draft
+crowns:p.vicky,crowns:p.sophiagr,parent of,,,,draft
+crowns:p.chr9,crowns:p.fred8,parent of,,,,draft
+crowns:p.louisehk,crowns:p.fred8,parent of,,,,draft
+crowns:p.chr9,crowns:p.louisehk,had children with,,,,draft
+crowns:p.chr9,crowns:p.alexdk,parent of,,,,draft
+crowns:p.louisehk,crowns:p.alexdk,parent of,,,,draft
+crowns:p.chr9,crowns:p.george1gr,parent of,,,,draft
+crowns:p.louisehk,crowns:p.george1gr,parent of,,,,draft
+crowns:p.chr9,crowns:p.dagmar,parent of,,,,draft
+crowns:p.louisehk,crowns:p.dagmar,parent of,,,,draft
+crowns:p.edward7,crowns:p.george5,parent of,,,,draft
+crowns:p.alexdk,crowns:p.george5,parent of,,,,draft
+crowns:p.edward7,crowns:p.alexdk,had children with,,,,draft
+crowns:p.edward7,crowns:p.maud,parent of,,,,draft
+crowns:p.alexdk,crowns:p.maud,parent of,,,,draft
+crowns:p.george5,crowns:p.edward8,parent of,,,,draft
+crowns:p.maryteck,crowns:p.edward8,parent of,,,,draft
+crowns:p.george5,crowns:p.maryteck,had children with,,,,draft
+crowns:p.edward8,crowns:p.wallis,married,,,,draft
+crowns:p.george5,crowns:p.george6,parent of,,,,draft
+crowns:p.maryteck,crowns:p.george6,parent of,,,,draft
+crowns:p.george6,crowns:p.eliz2,parent of,,,,draft
+crowns:p.elizbl,crowns:p.eliz2,parent of,,,,draft
+crowns:p.george6,crowns:p.elizbl,had children with,,,,draft
+crowns:p.george6,crowns:p.margr,parent of,,,,draft
+crowns:p.elizbl,crowns:p.margr,parent of,,,,draft
+crowns:p.ludwig4,crowns:p.vichesse,parent of,,,,draft
+crowns:p.alice,crowns:p.vichesse,parent of,,,,draft
+crowns:p.ludwig4,crowns:p.alice,had children with,,,,draft
+crowns:p.louisbat,crowns:p.alicebat,parent of,,,,draft
+crowns:p.vichesse,crowns:p.alicebat,parent of,,,,draft
+crowns:p.louisbat,crowns:p.vichesse,had children with,,,,draft
+crowns:p.louisbat,crowns:p.mountb,parent of,,,,draft
+crowns:p.vichesse,crowns:p.mountb,parent of,,,,draft
+crowns:p.ludwig4,crowns:p.alixh,parent of,,,,draft
+crowns:p.alice,crowns:p.alixh,parent of,,,,draft
+crowns:p.george1gr,crowns:p.andrewgr,parent of,,,,draft
+crowns:p.olgar,crowns:p.andrewgr,parent of,,,,draft
+crowns:p.george1gr,crowns:p.olgar,had children with,,,,draft
+crowns:p.konst,crowns:p.olgar,parent of,,,,draft
+crowns:p.nich1,crowns:p.konst,parent of,,,,draft
+crowns:p.charpr,crowns:p.konst,parent of,,,,draft
+crowns:p.nich1,crowns:p.charpr,had children with,,,,draft
+crowns:p.andrewgr,crowns:p.philip,parent of,,,,draft
+crowns:p.alicebat,crowns:p.philip,parent of,,,,draft
+crowns:p.andrewgr,crowns:p.alicebat,had children with,,,,draft
+crowns:p.philip,crowns:p.charles3,parent of,,,,draft
+crowns:p.eliz2,crowns:p.charles3,parent of,,,,draft
+crowns:p.philip,crowns:p.eliz2,had children with,,,,draft
+crowns:p.charles3,crowns:p.camilla,married,,,,draft
+crowns:p.philip,crowns:p.annepr,parent of,,,,draft
+crowns:p.eliz2,crowns:p.annepr,parent of,,,,draft
+crowns:p.charles3,crowns:p.william,parent of,,,,draft
+crowns:p.diana,crowns:p.william,parent of,,,,draft
+crowns:p.charles3,crowns:p.diana,had children with,,,,draft
+crowns:p.william,crowns:p.kate,married,,,,draft
+crowns:p.george1gr,crowns:p.george1etc,parent of,,,,draft
+crowns:p.olgar,crowns:p.george1etc,parent of,,,,draft
+crowns:p.george1etc,crowns:p.sophiagr,married,,,,draft
+crowns:p.george1etc,crowns:p.paulgr,parent of,,,,draft
+crowns:p.sophiagr,crowns:p.paulgr,parent of,,,,draft
+crowns:p.george1etc,crowns:p.sophiagr,had children with,,,,draft
+crowns:p.paulgr,crowns:p.const2,parent of,,,,draft
+crowns:p.frederica,crowns:p.const2,parent of,,,,draft
+crowns:p.paulgr,crowns:p.frederica,had children with,,,,draft
+crowns:p.paulgr,crowns:p.sofia,parent of,,,,draft
+crowns:p.frederica,crowns:p.sofia,parent of,,,,draft
+crowns:p.fred8,crowns:p.chr10,parent of,,,,draft
+crowns:p.louisesw,crowns:p.chr10,parent of,,,,draft
+crowns:p.fred8,crowns:p.louisesw,had children with,,,,draft
+crowns:p.fred8,crowns:p.haakon7,parent of,,,,draft
+crowns:p.louisesw,crowns:p.haakon7,parent of,,,,draft
+crowns:p.fred8,crowns:p.ingebsw,parent of,,,,draft
+crowns:p.louisesw,crowns:p.ingebsw,parent of,,,,draft
+crowns:p.charles15,crowns:p.louisesw,parent of,,,,draft
+crowns:p.bernadotte,crowns:p.oscar1,parent of,,,,draft
+crowns:p.josephine,crowns:p.eugene,parent of,,,,draft
+crowns:p.eugene,crowns:p.josephinel,parent of,,,,draft
+crowns:p.oscar1,crowns:p.charles15,parent of,,,,draft
+crowns:p.josephinel,crowns:p.charles15,parent of,,,,draft
+crowns:p.oscar1,crowns:p.josephinel,had children with,,,,draft
+crowns:p.oscar1,crowns:p.oscar2,parent of,,,,draft
+crowns:p.josephinel,crowns:p.oscar2,parent of,,,,draft
+crowns:p.oscar2,crowns:p.gustaf5,parent of,,,,draft
+crowns:p.gustaf5,crowns:p.gustaf6,parent of,,,,draft
+crowns:p.arthurc,crowns:p.margconn,parent of,,,,draft
+crowns:p.gustaf6,crowns:p.gustafad,parent of,,,,draft
+crowns:p.margconn,crowns:p.gustafad,parent of,,,,draft
+crowns:p.gustaf6,crowns:p.margconn,had children with,,,,draft
+crowns:p.charlesed,crowns:p.sibylla,parent of,,,,draft
+crowns:p.gustafad,crowns:p.carl16,parent of,,,,draft
+crowns:p.sibylla,crowns:p.carl16,parent of,,,,draft
+crowns:p.gustafad,crowns:p.sibylla,had children with,,,,draft
+crowns:p.carl16,crowns:p.victoriasw,parent of,,,,draft
+crowns:p.silvia,crowns:p.victoriasw,parent of,,,,draft
+crowns:p.carl16,crowns:p.silvia,had children with,,,,draft
+crowns:p.oscar2,crowns:p.carlsw,parent of,,,,draft
+crowns:p.carlsw,crowns:p.marthasw,parent of,,,,draft
+crowns:p.ingebsw,crowns:p.marthasw,parent of,,,,draft
+crowns:p.carlsw,crowns:p.ingebsw,had children with,,,,draft
+crowns:p.carlsw,crowns:p.astrid,parent of,,,,draft
+crowns:p.ingebsw,crowns:p.astrid,parent of,,,,draft
+crowns:p.gustaf6,crowns:p.ingrid,parent of,,,,draft
+crowns:p.margconn,crowns:p.ingrid,parent of,,,,draft
+crowns:p.haakon7,crowns:p.olav5,parent of,,,,draft
+crowns:p.maud,crowns:p.olav5,parent of,,,,draft
+crowns:p.haakon7,crowns:p.maud,had children with,,,,draft
+crowns:p.olav5,crowns:p.harald5,parent of,,,,draft
+crowns:p.marthasw,crowns:p.harald5,parent of,,,,draft
+crowns:p.olav5,crowns:p.marthasw,had children with,,,,draft
+crowns:p.harald5,crowns:p.haakon8,parent of,,,,draft
+crowns:p.sonja,crowns:p.haakon8,parent of,,,,draft
+crowns:p.harald5,crowns:p.sonja,had children with,,,,draft
+crowns:p.haakon8,crowns:p.ingrida,parent of,,,,draft
+crowns:p.mette,crowns:p.ingrida,parent of,,,,draft
+crowns:p.haakon8,crowns:p.mette,had children with,,,,draft
+crowns:p.chr10,crowns:p.fred9,parent of,,,,draft
+crowns:p.fred9,crowns:p.margr2,parent of,,,,draft
+crowns:p.ingrid,crowns:p.margr2,parent of,,,,draft
+crowns:p.fred9,crowns:p.ingrid,had children with,,,,draft
+crowns:p.fred9,crowns:p.annemar,parent of,,,,draft
+crowns:p.ingrid,crowns:p.annemar,parent of,,,,draft
+crowns:p.const2,crowns:p.annemar,married,,,,draft
+crowns:p.henrikdk,crowns:p.fred10,parent of,,,,draft
+crowns:p.margr2,crowns:p.fred10,parent of,,,,draft
+crowns:p.henrikdk,crowns:p.margr2,had children with,,,,draft
+crowns:p.fred10,crowns:p.christdk,parent of,,,,draft
+crowns:p.maryd,crowns:p.christdk,parent of,,,,draft
+crowns:p.fred10,crowns:p.maryd,had children with,,,,draft
+crowns:p.haakon7,crowns:p.maud,married,,,,draft
+crowns:p.leopold1b,crowns:p.leopold2b,parent of,,,,draft
+crowns:p.leoporl,crowns:p.leopold2b,parent of,,,,draft
+crowns:p.leopold1b,crowns:p.leoporl,had children with,,,,draft
+crowns:p.leopold1b,crowns:p.philfl,parent of,,,,draft
+crowns:p.leoporl,crowns:p.philfl,parent of,,,,draft
+crowns:p.philfl,crowns:p.albert1b,parent of,,,,draft
+crowns:p.albert1b,crowns:p.leopold3,parent of,,,,draft
+crowns:p.elisbav,crowns:p.leopold3,parent of,,,,draft
+crowns:p.albert1b,crowns:p.elisbav,had children with,,,,draft
+crowns:p.leopold3,crowns:p.baudouin,parent of,,,,draft
+crowns:p.astrid,crowns:p.baudouin,parent of,,,,draft
+crowns:p.leopold3,crowns:p.astrid,had children with,,,,draft
+crowns:p.leopold3,crowns:p.albert2b,parent of,,,,draft
+crowns:p.astrid,crowns:p.albert2b,parent of,,,,draft
+crowns:p.albert2b,crowns:p.philippeb,parent of,,,,draft
+crowns:p.paola,crowns:p.philippeb,parent of,,,,draft
+crowns:p.albert2b,crowns:p.paola,had children with,,,,draft
+crowns:p.philippeb,crowns:p.elisabethb,parent of,,,,draft
+crowns:p.mathilde,crowns:p.elisabethb,parent of,,,,draft
+crowns:p.philippeb,crowns:p.mathilde,had children with,,,,draft
+crowns:p.leopold3,crowns:p.joschar,parent of,,,,draft
+crowns:p.astrid,crowns:p.joschar,parent of,,,,draft
+crowns:p.wm4l,crowns:p.charlottel,parent of,,,,draft
+crowns:p.charlottel,crowns:p.jeanl,parent of,,,,draft
+crowns:p.jeanl,crowns:p.henril,parent of,,,,draft
+crowns:p.joschar,crowns:p.henril,parent of,,,,draft
+crowns:p.jeanl,crowns:p.joschar,had children with,,,,draft
+crowns:p.henril,crowns:p.guil5,parent of,,,,draft
+crowns:p.wm5,crowns:p.wm1n,parent of,,,,draft
+crowns:p.wilhpr,crowns:p.wm1n,parent of,,,,draft
+crowns:p.wm5,crowns:p.wilhpr,had children with,,,,draft
+crowns:p.wm1n,crowns:p.wm2n,parent of,,,,draft
+crowns:p.paul1,crowns:p.annap,parent of,,,,draft
+crowns:p.mariaf,crowns:p.annap,parent of,,,,draft
+crowns:p.paul1,crowns:p.mariaf,had children with,,,,draft
+crowns:p.wm2n,crowns:p.wm3n,parent of,,,,draft
+crowns:p.annap,crowns:p.wm3n,parent of,,,,draft
+crowns:p.wm2n,crowns:p.annap,had children with,,,,draft
+crowns:p.wm3n,crowns:p.wilh,parent of,,,,draft
+crowns:p.emmaw,crowns:p.wilh,parent of,,,,draft
+crowns:p.wm3n,crowns:p.emmaw,had children with,,,,draft
+crowns:p.wilh,crowns:p.juliana,parent of,,,,draft
+crowns:p.bernhard,crowns:p.beatrix,parent of,,,,draft
+crowns:p.juliana,crowns:p.beatrix,parent of,,,,draft
+crowns:p.bernhard,crowns:p.juliana,had children with,,,,draft
+crowns:p.claus,crowns:p.willemalex,parent of,,,,draft
+crowns:p.beatrix,crowns:p.willemalex,parent of,,,,draft
+crowns:p.claus,crowns:p.beatrix,had children with,,,,draft
+crowns:p.willemalex,crowns:p.amalia,parent of,,,,draft
+crowns:p.maxima,crowns:p.amalia,parent of,,,,draft
+crowns:p.willemalex,crowns:p.maxima,had children with,,,,draft
+crowns:p.henryb,crowns:p.viceug,parent of,,,,draft
+crowns:p.beatrice,crowns:p.viceug,parent of,,,,draft
+crowns:p.henryb,crowns:p.beatrice,had children with,,,,draft
+crowns:p.alf12,crowns:p.alf13,parent of,,,,draft
+crowns:p.mariacrau,crowns:p.alf13,parent of,,,,draft
+crowns:p.alf12,crowns:p.mariacrau,had children with,,,,draft
+crowns:p.alf13,crowns:p.juanb,parent of,,,,draft
+crowns:p.viceug,crowns:p.juanb,parent of,,,,draft
+crowns:p.alf13,crowns:p.viceug,had children with,,,,draft
+crowns:p.juanb,crowns:p.juanc,parent of,,,,draft
+crowns:p.mariamer,crowns:p.juanc,parent of,,,,draft
+crowns:p.juanb,crowns:p.mariamer,had children with,,,,draft
+crowns:p.juanc,crowns:p.felipe6,parent of,,,,draft
+crowns:p.sofia,crowns:p.felipe6,parent of,,,,draft
+crowns:p.juanc,crowns:p.sofia,had children with,,,,draft
+crowns:p.felipe6,crowns:p.leonor,parent of,,,,draft
+crowns:p.letizia,crowns:p.leonor,parent of,,,,draft
+crowns:p.felipe6,crowns:p.letizia,had children with,,,,draft
+crowns:p.louis7,crowns:p.philip2a,parent of,,,,draft
+crowns:p.philip2a,crowns:p.louis8,parent of,,,,draft
+crowns:p.louis8,crowns:p.louis9,parent of,,,,draft
+crowns:p.blanche,crowns:p.louis9,parent of,,,,draft
+crowns:p.louis8,crowns:p.blanche,had children with,,,,draft
+crowns:p.louis9,crowns:p.philip3f,parent of,,,,draft
+crowns:p.philip3f,crowns:p.philip4f,parent of,,,,draft
+crowns:p.philip3f,crowns:p.charlesv,parent of,,,,draft
+crowns:p.charlesv,crowns:p.philip6,parent of,,,,draft
+crowns:p.philip6,crowns:p.john2,parent of,,,,draft
+crowns:p.john2,crowns:p.charles5f,parent of,,,,draft
+crowns:p.charles5f,crowns:p.charles6f,parent of,,,,draft
+crowns:p.charles6f,crowns:p.catherinev,parent of,,,,draft
+crowns:p.charles6f,crowns:p.charles7,parent of,,,,draft
+crowns:p.charles7,crowns:p.louis11,parent of,,,,draft
+crowns:p.louis11,crowns:p.charles8,parent of,,,,draft
+crowns:p.charles5f,crowns:p.louisorl,parent of,,,,draft
+crowns:p.louisorl,crowns:p.charlesorl,parent of,,,,draft
+crowns:p.charlesorl,crowns:p.louis12,parent of,,,,draft
+crowns:p.louis12,crowns:p.maryft,married,,,,draft
+crowns:p.charles8,crowns:p.annebr,married,,,,draft
+crowns:p.louisorl,crowns:p.johnang,parent of,,,,draft
+crowns:p.johnang,crowns:p.charlesang,parent of,,,,draft
+crowns:p.charlesang,crowns:p.francis1f,parent of,,,,draft
+crowns:p.louisesav,crowns:p.francis1f,parent of,,,,draft
+crowns:p.charlesang,crowns:p.louisesav,had children with,,,,draft
+crowns:p.louis12,crowns:p.claude,parent of,,,,draft
+crowns:p.annebr,crowns:p.claude,parent of,,,,draft
+crowns:p.louis12,crowns:p.annebr,had children with,,,,draft
+crowns:p.charlesang,crowns:p.margnav,parent of,,,,draft
+crowns:p.louisesav,crowns:p.margnav,parent of,,,,draft
+crowns:p.henrinav,crowns:p.jeanne,parent of,,,,draft
+crowns:p.margnav,crowns:p.jeanne,parent of,,,,draft
+crowns:p.henrinav,crowns:p.margnav,had children with,,,,draft
+crowns:p.cosimo,crowns:p.pierog,parent of,,,,draft
+crowns:p.pierog,crowns:p.lorenzo,parent of,,,,draft
+crowns:p.lorenzo,crowns:p.piero2,parent of,,,,draft
+crowns:p.piero2,crowns:p.lorenzo2,parent of,,,,draft
+crowns:p.lorenzo2,crowns:p.cathmed,parent of,,,,draft
+crowns:p.francis1f,crowns:p.henri2,parent of,,,,draft
+crowns:p.claude,crowns:p.henri2,parent of,,,,draft
+crowns:p.francis1f,crowns:p.claude,had children with,,,,draft
+crowns:p.henri2,crowns:p.charles9,parent of,,,,draft
+crowns:p.cathmed,crowns:p.charles9,parent of,,,,draft
+crowns:p.henri2,crowns:p.henry3f,parent of,,,,draft
+crowns:p.cathmed,crowns:p.henry3f,parent of,,,,draft
+crowns:p.henri2,crowns:p.elizval,parent of,,,,draft
+crowns:p.cathmed,crowns:p.elizval,parent of,,,,draft
+crowns:p.henri2,crowns:p.margval,parent of,,,,draft
+crowns:p.cathmed,crowns:p.margval,parent of,,,,draft
+crowns:p.antoine,crowns:p.henry4f,parent of,,,,draft
+crowns:p.jeanne,crowns:p.henry4f,parent of,,,,draft
+crowns:p.antoine,crowns:p.jeanne,had children with,,,,draft
+crowns:p.henry4f,crowns:p.margval,married,,,,draft
+crowns:p.ferd1,crowns:p.joanau,parent of,,,,draft
+crowns:p.annab,crowns:p.joanau,parent of,,,,draft
+crowns:p.ferd1,crowns:p.annab,had children with,,,,draft
+crowns:p.fmed,crowns:p.marmed,parent of,,,,draft
+crowns:p.joanau,crowns:p.marmed,parent of,,,,draft
+crowns:p.fmed,crowns:p.joanau,had children with,,,,draft
+crowns:p.henry4f,crowns:p.louis13,parent of,,,,draft
+crowns:p.marmed,crowns:p.louis13,parent of,,,,draft
+crowns:p.henry4f,crowns:p.isabbou,parent of,,,,draft
+crowns:p.marmed,crowns:p.isabbou,parent of,,,,draft
+crowns:p.louis13,crowns:p.louis14,parent of,,,,draft
+crowns:p.anneau,crowns:p.louis14,parent of,,,,draft
+crowns:p.louis13,crowns:p.anneau,had children with,,,,draft
+crowns:p.louis13,crowns:p.philo,parent of,,,,draft
+crowns:p.anneau,crowns:p.philo,parent of,,,,draft
+crowns:p.karllud,crowns:p.liselotte,parent of,,,,draft
+crowns:p.philo,crowns:p.elischo,parent of,,,,draft
+crowns:p.liselotte,crowns:p.elischo,parent of,,,,draft
+crowns:p.philo,crowns:p.liselotte,had children with,,,,draft
+crowns:p.philo,crowns:p.regent,parent of,,,,draft
+crowns:p.liselotte,crowns:p.regent,parent of,,,,draft
+crowns:p.regent,crowns:p.louiso1,parent of,,,,draft
+crowns:p.louiso1,crowns:p.louiso2,parent of,,,,draft
+crowns:p.louiso2,crowns:p.egalite,parent of,,,,draft
+crowns:p.egalite,crowns:p.louisphil,parent of,,,,draft
+crowns:p.louisphil,crowns:p.leoporl,parent of,,,,draft
+crowns:p.louis14,crowns:p.louisdau,parent of,,,,draft
+crowns:p.mariats,crowns:p.louisdau,parent of,,,,draft
+crowns:p.louis14,crowns:p.mariats,had children with,,,,draft
+crowns:p.louisdau,crowns:p.louisbur,parent of,,,,draft
+crowns:p.louisbur,crowns:p.louis15,parent of,,,,draft
+crowns:p.louis15,crowns:p.louisf,parent of,,,,draft
+crowns:p.louisf,crowns:p.louis16,parent of,,,,draft
+crowns:p.louis16,crowns:p.louis17,parent of,,,,draft
+crowns:p.marieant,crowns:p.louis17,parent of,,,,draft
+crowns:p.louis16,crowns:p.marieant,had children with,,,,draft
+crowns:p.louisf,crowns:p.louis18,parent of,,,,draft
+crowns:p.louisf,crowns:p.charles10,parent of,,,,draft
+crowns:p.gaunt,crowns:p.cathlan,parent of,,,,draft
+crowns:p.constc,crowns:p.cathlan,parent of,,,,draft
+crowns:p.gaunt,crowns:p.constc,had children with,,,,draft
+crowns:p.juan1c,crowns:p.enrique3,parent of,,,,draft
+crowns:p.enrique3,crowns:p.juan2c,parent of,,,,draft
+crowns:p.cathlan,crowns:p.juan2c,parent of,,,,draft
+crowns:p.enrique3,crowns:p.cathlan,had children with,,,,draft
+crowns:p.juan1c,crowns:p.ferd1a,parent of,,,,draft
+crowns:p.ferd1a,crowns:p.juan2a,parent of,,,,draft
+crowns:p.juan2c,crowns:p.isab1,parent of,,,,draft
+crowns:p.juan2a,crowns:p.ferd2,parent of,,,,draft
+crowns:p.ferd2,crowns:p.joanna,parent of,,,,draft
+crowns:p.isab1,crowns:p.joanna,parent of,,,,draft
+crowns:p.ferd2,crowns:p.mariaar,parent of,,,,draft
+crowns:p.isab1,crowns:p.mariaar,parent of,,,,draft
+crowns:p.manuel1,crowns:p.john3p,parent of,,,,draft
+crowns:p.mariaar,crowns:p.john3p,parent of,,,,draft
+crowns:p.manuel1,crowns:p.mariaar,had children with,,,,draft
+crowns:p.fred3,crowns:p.max1,parent of,,,,draft
+crowns:p.charlesb,crowns:p.maryb,parent of,,,,draft
+crowns:p.max1,crowns:p.philiph,parent of,,,,draft
+crowns:p.maryb,crowns:p.philiph,parent of,,,,draft
+crowns:p.max1,crowns:p.maryb,had children with,,,,draft
+crowns:p.philiph,crowns:p.charles5,parent of,,,,draft
+crowns:p.joanna,crowns:p.charles5,parent of,,,,draft
+crowns:p.philiph,crowns:p.joanna,had children with,,,,draft
+crowns:p.manuel1,crowns:p.isabp,parent of,,,,draft
+crowns:p.mariaar,crowns:p.isabp,parent of,,,,draft
+crowns:p.philiph,crowns:p.ferd1,parent of,,,,draft
+crowns:p.joanna,crowns:p.ferd1,parent of,,,,draft
+crowns:p.philiph,crowns:p.cathau,parent of,,,,draft
+crowns:p.joanna,crowns:p.cathau,parent of,,,,draft
+crowns:p.john3p,crowns:p.mariamp,parent of,,,,draft
+crowns:p.cathau,crowns:p.mariamp,parent of,,,,draft
+crowns:p.john3p,crowns:p.cathau,had children with,,,,draft
+crowns:p.charles5,crowns:p.philip2,parent of,,,,draft
+crowns:p.isabp,crowns:p.philip2,parent of,,,,draft
+crowns:p.charles5,crowns:p.isabp,had children with,,,,draft
+crowns:p.philip2,crowns:p.mary1,married,,,,draft
+crowns:p.philip2,crowns:p.doncarlos,parent of,,,,draft
+crowns:p.mariamp,crowns:p.doncarlos,parent of,,,,draft
+crowns:p.philip2,crowns:p.mariamp,had children with,,,,draft
+crowns:p.philip2,crowns:p.elizval,married,,,,draft
+crowns:p.charles5,crowns:p.mariaau,parent of,,,,draft
+crowns:p.isabp,crowns:p.mariaau,parent of,,,,draft
+crowns:p.ferd1,crowns:p.max2,parent of,,,,draft
+crowns:p.annab,crowns:p.max2,parent of,,,,draft
+crowns:p.max2,crowns:p.annaau,parent of,,,,draft
+crowns:p.mariaau,crowns:p.annaau,parent of,,,,draft
+crowns:p.max2,crowns:p.mariaau,had children with,,,,draft
+crowns:p.philip2,crowns:p.philip3,parent of,,,,draft
+crowns:p.annaau,crowns:p.philip3,parent of,,,,draft
+crowns:p.philip2,crowns:p.annaau,had children with,,,,draft
+crowns:p.ferd1,crowns:p.charlesst,parent of,,,,draft
+crowns:p.annab,crowns:p.charlesst,parent of,,,,draft
+crowns:p.ferd1,crowns:p.annabav,parent of,,,,draft
+crowns:p.annab,crowns:p.annabav,parent of,,,,draft
+crowns:p.annabav,crowns:p.mariabav,parent of,,,,draft
+crowns:p.charlesst,crowns:p.margau,parent of,,,,draft
+crowns:p.mariabav,crowns:p.margau,parent of,,,,draft
+crowns:p.charlesst,crowns:p.mariabav,had children with,,,,draft
+crowns:p.charlesst,crowns:p.ferd2e,parent of,,,,draft
+crowns:p.mariabav,crowns:p.ferd2e,parent of,,,,draft
+crowns:p.philip3,crowns:p.anneau,parent of,,,,draft
+crowns:p.margau,crowns:p.anneau,parent of,,,,draft
+crowns:p.philip3,crowns:p.margau,had children with,,,,draft
+crowns:p.philip3,crowns:p.mariaann,parent of,,,,draft
+crowns:p.margau,crowns:p.mariaann,parent of,,,,draft
+crowns:p.philip3,crowns:p.philip4,parent of,,,,draft
+crowns:p.margau,crowns:p.philip4,parent of,,,,draft
+crowns:p.philip4,crowns:p.isabbou,married,,,,draft
+crowns:p.ferd2e,crowns:p.ferd3,parent of,,,,draft
+crowns:p.ferd3,crowns:p.marianaau,parent of,,,,draft
+crowns:p.mariaann,crowns:p.marianaau,parent of,,,,draft
+crowns:p.ferd3,crowns:p.mariaann,had children with,,,,draft
+crowns:p.philip4,crowns:p.mariats,parent of,,,,draft
+crowns:p.isabbou,crowns:p.mariats,parent of,,,,draft
+crowns:p.philip4,crowns:p.isabbou,had children with,,,,draft
+crowns:p.philip4,crowns:p.margter,parent of,,,,draft
+crowns:p.marianaau,crowns:p.margter,parent of,,,,draft
+crowns:p.philip4,crowns:p.marianaau,had children with,,,,draft
+crowns:p.philip4,crowns:p.charles2s,parent of,,,,draft
+crowns:p.marianaau,crowns:p.charles2s,parent of,,,,draft
+crowns:p.ferd3,crowns:p.leopold1,parent of,,,,draft
+crowns:p.mariaann,crowns:p.leopold1,parent of,,,,draft
+crowns:p.leopold1,crowns:p.margter,married,,,,draft
+crowns:p.leopold1,crowns:p.joseph1,parent of,,,,draft
+crowns:p.eleonore,crowns:p.joseph1,parent of,,,,draft
+crowns:p.leopold1,crowns:p.eleonore,had children with,,,,draft
+crowns:p.leopold1,crowns:p.charles6,parent of,,,,draft
+crowns:p.eleonore,crowns:p.charles6,parent of,,,,draft
+crowns:p.charles6,crowns:p.marth,parent of,,,,draft
+crowns:p.leoplor,crowns:p.francis1,parent of,,,,draft
+crowns:p.elischo,crowns:p.francis1,parent of,,,,draft
+crowns:p.leoplor,crowns:p.elischo,had children with,,,,draft
+crowns:p.francis1,crowns:p.joseph2,parent of,,,,draft
+crowns:p.marth,crowns:p.joseph2,parent of,,,,draft
+crowns:p.francis1,crowns:p.marth,had children with,,,,draft
+crowns:p.francis1,crowns:p.leopold2,parent of,,,,draft
+crowns:p.marth,crowns:p.leopold2,parent of,,,,draft
+crowns:p.francis1,crowns:p.marieant,parent of,,,,draft
+crowns:p.marth,crowns:p.marieant,parent of,,,,draft
+crowns:p.louis16,crowns:p.marieant,married,,,,draft
+crowns:p.leopold2,crowns:p.francis2e,parent of,,,,draft
+crowns:p.francis2e,crowns:p.marielou,parent of,,,,draft
+crowns:p.napoleon,crowns:p.josephine,married,,,,draft
+crowns:p.napoleon,crowns:p.napoleon2,parent of,,,,draft
+crowns:p.marielou,crowns:p.napoleon2,parent of,,,,draft
+crowns:p.napoleon,crowns:p.marielou,had children with,,,,draft
+crowns:p.francis2e,crowns:p.ferdau,parent of,,,,draft
+crowns:p.francis2e,crowns:p.franzk,parent of,,,,draft
+crowns:p.max1bav,crowns:p.sophiebav,parent of,,,,draft
+crowns:p.max1bav,crowns:p.ludovika,parent of,,,,draft
+crowns:p.franzk,crowns:p.franzjos,parent of,,,,draft
+crowns:p.sophiebav,crowns:p.franzjos,parent of,,,,draft
+crowns:p.franzk,crowns:p.sophiebav,had children with,,,,draft
+crowns:p.ludovika,crowns:p.sisi,parent of,,,,draft
+crowns:p.franzk,crowns:p.maxmex,parent of,,,,draft
+crowns:p.sophiebav,crowns:p.maxmex,parent of,,,,draft
+crowns:p.franzjos,crowns:p.rudolf,parent of,,,,draft
+crowns:p.sisi,crowns:p.rudolf,parent of,,,,draft
+crowns:p.franzjos,crowns:p.sisi,had children with,,,,draft
+crowns:p.franzk,crowns:p.karlludw,parent of,,,,draft
+crowns:p.sophiebav,crowns:p.karlludw,parent of,,,,draft
+crowns:p.karlludw,crowns:p.franzferd,parent of,,,,draft
+crowns:p.karlludw,crowns:p.otto,parent of,,,,draft
+crowns:p.otto,crowns:p.karl1,parent of,,,,draft
+crowns:p.louisdau,crowns:p.philip5,parent of,,,,draft
+crowns:p.philip5,crowns:p.ferd6,parent of,,,,draft
+crowns:p.philip5,crowns:p.charles3s,parent of,,,,draft
+crowns:p.elisfar,crowns:p.charles3s,parent of,,,,draft
+crowns:p.philip5,crowns:p.elisfar,had children with,,,,draft
+crowns:p.charles3s,crowns:p.charles4s,parent of,,,,draft
+crowns:p.charles4s,crowns:p.ferd7,parent of,,,,draft
+crowns:p.marialp,crowns:p.ferd7,parent of,,,,draft
+crowns:p.charles4s,crowns:p.marialp,had children with,,,,draft
+crowns:p.charles4s,crowns:p.franpaula,parent of,,,,draft
+crowns:p.marialp,crowns:p.franpaula,parent of,,,,draft
+crowns:p.ferd7,crowns:p.isab2,parent of,,,,draft
+crowns:p.mariacr,crowns:p.isab2,parent of,,,,draft
+crowns:p.ferd7,crowns:p.mariacr,had children with,,,,draft
+crowns:p.franpaula,crowns:p.franasis,parent of,,,,draft
+crowns:p.franasis,crowns:p.alf12,parent of,,,,draft
+crowns:p.isab2,crowns:p.alf12,parent of,,,,draft
+crowns:p.franasis,crowns:p.isab2,had children with,,,,draft
+crowns:p.mikhail,crowns:p.alexis,parent of,,,,draft
+crowns:p.alexis,crowns:p.sophiaa,parent of,,,,draft
+crowns:p.mariamil,crowns:p.sophiaa,parent of,,,,draft
+crowns:p.alexis,crowns:p.mariamil,had children with,,,,draft
+crowns:p.alexis,crowns:p.ivan5,parent of,,,,draft
+crowns:p.mariamil,crowns:p.ivan5,parent of,,,,draft
+crowns:p.alexis,crowns:p.peter1,parent of,,,,draft
+crowns:p.natalia,crowns:p.peter1,parent of,,,,draft
+crowns:p.alexis,crowns:p.natalia,had children with,,,,draft
+crowns:p.peter1,crowns:p.alexeip,parent of,,,,draft
+crowns:p.eudoxial2,crowns:p.alexeip,parent of,,,,draft
+crowns:p.peter1,crowns:p.eudoxial2,had children with,,,,draft
+crowns:p.ivan5,crowns:p.annai,parent of,,,,draft
+crowns:p.alexeip,crowns:p.peter2,parent of,,,,draft
+crowns:p.peter1,crowns:p.elizr,parent of,,,,draft
+crowns:p.cath1,crowns:p.elizr,parent of,,,,draft
+crowns:p.peter1,crowns:p.cath1,had children with,,,,draft
+crowns:p.peter1,crowns:p.annapet,parent of,,,,draft
+crowns:p.cath1,crowns:p.annapet,parent of,,,,draft
+crowns:p.karlfh,crowns:p.peter3,parent of,,,,draft
+crowns:p.annapet,crowns:p.peter3,parent of,,,,draft
+crowns:p.karlfh,crowns:p.annapet,had children with,,,,draft
+crowns:p.peter3,crowns:p.paul1,parent of,,,,draft
+crowns:p.cath2,crowns:p.paul1,parent of,,,,draft
+crowns:p.peter3,crowns:p.cath2,had children with,,,,draft
+crowns:p.paul1,crowns:p.alex1,parent of,,,,draft
+crowns:p.mariaf,crowns:p.alex1,parent of,,,,draft
+crowns:p.paul1,crowns:p.nich1,parent of,,,,draft
+crowns:p.mariaf,crowns:p.nich1,parent of,,,,draft
+crowns:p.fw3,crowns:p.charpr,parent of,,,,draft
+crowns:p.nich1,crowns:p.alex2,parent of,,,,draft
+crowns:p.charpr,crowns:p.alex2,parent of,,,,draft
+crowns:p.alex2,crowns:p.alex3,parent of,,,,draft
+crowns:p.marhesse,crowns:p.alex3,parent of,,,,draft
+crowns:p.alex2,crowns:p.marhesse,had children with,,,,draft
+crowns:p.alex3,crowns:p.dagmar,married,,,,draft
+crowns:p.alex3,crowns:p.nich2,parent of,,,,draft
+crowns:p.dagmar,crowns:p.nich2,parent of,,,,draft
+crowns:p.alex3,crowns:p.dagmar,had children with,,,,draft
+crowns:p.nich2,crowns:p.alexein,parent of,,,,draft
+crowns:p.alixh,crowns:p.alexein,parent of,,,,draft
+crowns:p.nich2,crowns:p.alixh,had children with,,,,draft
+crowns:p.nich2,crowns:p.anastasia,parent of,,,,draft
+crowns:p.alixh,crowns:p.anastasia,parent of,,,,draft
+crowns:p.fwi,crowns:p.fredgr,parent of,,,,draft
+crowns:p.sophdorp,crowns:p.fredgr,parent of,,,,draft
+crowns:p.fwi,crowns:p.sophdorp,had children with,,,,draft
+crowns:p.fwi,crowns:p.augwm,parent of,,,,draft
+crowns:p.sophdorp,crowns:p.augwm,parent of,,,,draft
+crowns:p.augwm,crowns:p.fw2,parent of,,,,draft
+crowns:p.fw2,crowns:p.fw3,parent of,,,,draft
+crowns:p.augwm,crowns:p.wilhpr,parent of,,,,draft
+crowns:p.wm4o,crowns:p.wm5,parent of,,,,draft
+crowns:p.annehan,crowns:p.wm5,parent of,,,,draft
+crowns:p.wm4o,crowns:p.annehan,had children with,,,,draft
+crowns:p.sneferu,crowns:p.khufu,parent of,,,,draft
+crowns:p.hetep1,crowns:p.khufu,parent of,,,,draft
+crowns:p.sneferu,crowns:p.hetep1,had children with,,,,draft
+crowns:p.sneferu,crowns:p.ankhhaf,parent of,,,,draft
+crowns:p.khufu,crowns:p.kawab,parent of,,,,draft
+crowns:p.meritites,crowns:p.kawab,parent of,,,,draft
+crowns:p.khufu,crowns:p.meritites,had children with,,,,draft
+crowns:p.khufu,crowns:p.djedefre,parent of,,,,draft
+crowns:p.khufu,crowns:p.hetep2,parent of,,,,draft
+crowns:p.djedefre,crowns:p.hetep2,married,,,,draft
+crowns:p.khufu,crowns:p.khafre,parent of,,,,draft
+crowns:p.henutsen,crowns:p.khafre,parent of,,,,draft
+crowns:p.khufu,crowns:p.henutsen,had children with,,,,draft
+crowns:p.kawab,crowns:p.meresankh,parent of,,,,draft
+crowns:p.hetep2,crowns:p.meresankh,parent of,,,,draft
+crowns:p.kawab,crowns:p.hetep2,had children with,,,,draft
+crowns:p.khafre,crowns:p.meresankh,married,,,,draft
+crowns:p.khafre,crowns:p.menkaure,parent of,,,,draft
+crowns:p.khamer1,crowns:p.menkaure,parent of,,,,draft
+crowns:p.khafre,crowns:p.khamer1,had children with,,,,draft
+crowns:p.menkaure,crowns:p.shepses,parent of,,,,draft
+crowns:p.senakht,crowns:p.tao,parent of,,,,draft
+crowns:p.tetisheri,crowns:p.tao,parent of,,,,draft
+crowns:p.senakht,crowns:p.tetisheri,had children with,,,,draft
+crowns:p.senakht,crowns:p.ahhotep,parent of,,,,draft
+crowns:p.tetisheri,crowns:p.ahhotep,parent of,,,,draft
+crowns:p.tao,crowns:p.ahmose1,parent of,,,,draft
+crowns:p.ahhotep,crowns:p.ahmose1,parent of,,,,draft
+crowns:p.tao,crowns:p.ahhotep,had children with,,,,draft
+crowns:p.tao,crowns:p.ahmnef,parent of,,,,draft
+crowns:p.ahhotep,crowns:p.ahmnef,parent of,,,,draft
+crowns:p.ahmose1,crowns:p.amen1,parent of,,,,draft
+crowns:p.ahmnef,crowns:p.amen1,parent of,,,,draft
+crowns:p.ahmose1,crowns:p.ahmnef,had children with,,,,draft
+crowns:p.thut1,crowns:p.thut2,parent of,,,,draft
+crowns:p.mutnof,crowns:p.thut2,parent of,,,,draft
+crowns:p.thut1,crowns:p.mutnof,had children with,,,,draft
+crowns:p.thut1,crowns:p.hatsh,parent of,,,,draft
+crowns:p.ahmoseq,crowns:p.hatsh,parent of,,,,draft
+crowns:p.thut1,crowns:p.ahmoseq,had children with,,,,draft
+crowns:p.thut2,crowns:p.neferure,parent of,,,,draft
+crowns:p.hatsh,crowns:p.neferure,parent of,,,,draft
+crowns:p.thut2,crowns:p.hatsh,had children with,,,,draft
+crowns:p.thut2,crowns:p.thut3,parent of,,,,draft
+crowns:p.iset,crowns:p.thut3,parent of,,,,draft
+crowns:p.thut2,crowns:p.iset,had children with,,,,draft
+crowns:p.thut3,crowns:p.amen2,parent of,,,,draft
+crowns:p.meryt,crowns:p.amen2,parent of,,,,draft
+crowns:p.thut3,crowns:p.meryt,had children with,,,,draft
+crowns:p.amen2,crowns:p.thut4,parent of,,,,draft
+crowns:p.tiaa,crowns:p.thut4,parent of,,,,draft
+crowns:p.amen2,crowns:p.tiaa,had children with,,,,draft
+crowns:p.thut4,crowns:p.amen3,parent of,,,,draft
+crowns:p.mutem,crowns:p.amen3,parent of,,,,draft
+crowns:p.thut4,crowns:p.mutem,had children with,,,,draft
+crowns:p.yuya,crowns:p.tiye,parent of,,,,draft
+crowns:p.thuya,crowns:p.tiye,parent of,,,,draft
+crowns:p.yuya,crowns:p.thuya,had children with,,,,draft
+crowns:p.amen3,crowns:p.akhen,parent of,,,,draft
+crowns:p.tiye,crowns:p.akhen,parent of,,,,draft
+crowns:p.amen3,crowns:p.tiye,had children with,,,,draft
+crowns:p.amen3,crowns:p.younger,parent of,,,,draft
+crowns:p.tiye,crowns:p.younger,parent of,,,,draft
+crowns:p.akhen,crowns:p.meritat,parent of,,,,draft
+crowns:p.nefert,crowns:p.meritat,parent of,,,,draft
+crowns:p.akhen,crowns:p.nefert,had children with,,,,draft
+crowns:p.akhen,crowns:p.ankhes,parent of,,,,draft
+crowns:p.nefert,crowns:p.ankhes,parent of,,,,draft
+crowns:p.akhen,crowns:p.tut,parent of,,,,draft
+crowns:p.younger,crowns:p.tut,parent of,,,,draft
+crowns:p.akhen,crowns:p.younger,had children with,,,,draft
+crowns:p.tut,crowns:p.ankhes,married,,,,draft
+crowns:p.rames1,crowns:p.seti1,parent of,,,,draft
+crowns:p.sitre,crowns:p.seti1,parent of,,,,draft
+crowns:p.rames1,crowns:p.sitre,had children with,,,,draft
+crowns:p.seti1,crowns:p.rames2,parent of,,,,draft
+crowns:p.tuya,crowns:p.rames2,parent of,,,,draft
+crowns:p.seti1,crowns:p.tuya,had children with,,,,draft
+crowns:p.rames2,crowns:p.amunher,parent of,,,,draft
+crowns:p.nefertari,crowns:p.amunher,parent of,,,,draft
+crowns:p.rames2,crowns:p.nefertari,had children with,,,,draft
+crowns:p.rames2,crowns:p.meritam,parent of,,,,draft
+crowns:p.nefertari,crowns:p.meritam,parent of,,,,draft
+crowns:p.rames2,crowns:p.khaem,parent of,,,,draft
+crowns:p.isetnof,crowns:p.khaem,parent of,,,,draft
+crowns:p.rames2,crowns:p.isetnof,had children with,,,,draft
+crowns:p.rames2,crowns:p.bintan,parent of,,,,draft
+crowns:p.isetnof,crowns:p.bintan,parent of,,,,draft
+crowns:p.rames2,crowns:p.merne,parent of,,,,draft
+crowns:p.isetnof,crowns:p.merne,parent of,,,,draft
+crowns:p.merne,crowns:p.seti2,parent of,,,,draft
+crowns:p.seti2,crowns:p.twosret,married,,,,draft
+crowns:p.setnakht,crowns:p.rames3,parent of,,,,draft
+crowns:p.rames3,crowns:p.pentaw,parent of,,,,draft
+crowns:p.tiyep,crowns:p.pentaw,parent of,,,,draft
+crowns:p.rames3,crowns:p.tiyep,had children with,,,,draft
+crowns:p.rames3,crowns:p.rames4,parent of,,,,draft
+crowns:p.rames4,crowns:p.rames5,parent of,,,,draft
+crowns:p.rames3,crowns:p.rames6,parent of,,,,draft
+crowns:p.isetta,crowns:p.rames6,parent of,,,,draft
+crowns:p.rames3,crowns:p.isetta,had children with,,,,draft
+crowns:p.lagus,crowns:p.ptol1,parent of,,,,draft
+crowns:p.ptol1,crowns:p.keraunos,parent of,,,,draft
+crowns:p.eurydice,crowns:p.keraunos,parent of,,,,draft
+crowns:p.ptol1,crowns:p.eurydice,had children with,,,,draft
+crowns:p.bere1,crowns:p.magas,parent of,,,,draft
+crowns:p.ptol1,crowns:p.arsi2,parent of,,,,draft
+crowns:p.bere1,crowns:p.arsi2,parent of,,,,draft
+crowns:p.ptol1,crowns:p.bere1,had children with,,,,draft
+crowns:p.keraunos,crowns:p.arsi2,married,,,,draft
+crowns:p.ptol1,crowns:p.ptol2,parent of,,,,draft
+crowns:p.bere1,crowns:p.ptol2,parent of,,,,draft
+crowns:p.ptol2,crowns:p.arsi2,married,,,,draft
+crowns:p.ptol2,crowns:p.ptol3,parent of,,,,draft
+crowns:p.arsi1,crowns:p.ptol3,parent of,,,,draft
+crowns:p.ptol2,crowns:p.arsi1,had children with,,,,draft
+crowns:p.magas,crowns:p.bere2,parent of,,,,draft
+crowns:p.ptol3,crowns:p.ptol4,parent of,,,,draft
+crowns:p.bere2,crowns:p.ptol4,parent of,,,,draft
+crowns:p.ptol3,crowns:p.bere2,had children with,,,,draft
+crowns:p.ptol3,crowns:p.arsi3,parent of,,,,draft
+crowns:p.bere2,crowns:p.arsi3,parent of,,,,draft
+crowns:p.ptol4,crowns:p.ptol5,parent of,,,,draft
+crowns:p.arsi3,crowns:p.ptol5,parent of,,,,draft
+crowns:p.ptol4,crowns:p.arsi3,had children with,,,,draft
+crowns:p.antio3,crowns:p.cleo1,parent of,,,,draft
+crowns:p.laod3,crowns:p.cleo1,parent of,,,,draft
+crowns:p.antio3,crowns:p.laod3,had children with,,,,draft
+crowns:p.ptol5,crowns:p.ptol6,parent of,,,,draft
+crowns:p.cleo1,crowns:p.ptol6,parent of,,,,draft
+crowns:p.ptol5,crowns:p.cleo1,had children with,,,,draft
+crowns:p.ptol5,crowns:p.cleo2,parent of,,,,draft
+crowns:p.cleo1,crowns:p.cleo2,parent of,,,,draft
+crowns:p.ptol5,crowns:p.ptol8,parent of,,,,draft
+crowns:p.cleo1,crowns:p.ptol8,parent of,,,,draft
+crowns:p.ptol6,crowns:p.cleo3,parent of,,,,draft
+crowns:p.cleo2,crowns:p.cleo3,parent of,,,,draft
+crowns:p.ptol6,crowns:p.cleo2,had children with,,,,draft
+crowns:p.ptol8,crowns:p.cleo2,married,,,,draft
+crowns:p.ptol6,crowns:p.cleothea,parent of,,,,draft
+crowns:p.cleo2,crowns:p.cleothea,parent of,,,,draft
+crowns:p.ptol8,crowns:p.ptol9,parent of,,,,draft
+crowns:p.cleo3,crowns:p.ptol9,parent of,,,,draft
+crowns:p.ptol8,crowns:p.cleo3,had children with,,,,draft
+crowns:p.ptol8,crowns:p.ptol10,parent of,,,,draft
+crowns:p.cleo3,crowns:p.ptol10,parent of,,,,draft
+crowns:p.ptol8,crowns:p.cleo4,parent of,,,,draft
+crowns:p.cleo3,crowns:p.cleo4,parent of,,,,draft
+crowns:p.ptol9,crowns:p.cleo4,married,,,,draft
+crowns:p.ptol8,crowns:p.cleosel,parent of,,,,draft
+crowns:p.cleo3,crowns:p.cleosel,parent of,,,,draft
+crowns:p.ptol9,crowns:p.bere3,parent of,,,,draft
+crowns:p.cleosel,crowns:p.bere3,parent of,,,,draft
+crowns:p.ptol9,crowns:p.cleosel,had children with,,,,draft
+crowns:p.ptol10,crowns:p.ptol11,parent of,,,,draft
+crowns:p.ptol11,crowns:p.bere3,married,,,,draft
+crowns:p.ptol10,crowns:p.bere3,married,,,,draft
+crowns:p.ptol12,crowns:p.bere4,parent of,,,,draft
+crowns:p.cleo5,crowns:p.bere4,parent of,,,,draft
+crowns:p.ptol12,crowns:p.cleo5,had children with,,,,draft
+crowns:p.ptol12,crowns:p.arsi4,parent of,,,,draft
+crowns:p.ptol12,crowns:p.ptol13,parent of,,,,draft
+crowns:p.ptol12,crowns:p.ptol14,parent of,,,,draft
+crowns:p.ertug,crowns:p.osman1,parent of,,,,draft
+crowns:p.osman1,crowns:p.orhan,parent of,,,,draft
+crowns:p.orhan,crowns:p.murad1,parent of,,,,draft
+crowns:p.nilufer,crowns:p.murad1,parent of,,,,draft
+crowns:p.orhan,crowns:p.nilufer,had children with,,,,draft
+crowns:p.murad1,crowns:p.bayezid1,parent of,,,,draft
+crowns:p.bayezid1,crowns:p.mehmed1,parent of,,,,draft
+crowns:p.mehmed1,crowns:p.murad2,parent of,,,,draft
+crowns:p.murad2,crowns:p.mehmed2,parent of,,,,draft
+crowns:p.huma,crowns:p.mehmed2,parent of,,,,draft
+crowns:p.murad2,crowns:p.huma,had children with,,,,draft
+crowns:p.mehmed2,crowns:p.bayezid2,parent of,,,,draft
+crowns:p.mehmed2,crowns:p.cem,parent of,,,,draft
+crowns:p.bayezid2,crowns:p.selim1,parent of,,,,draft
+crowns:p.selim1,crowns:p.suleiman,parent of,,,,draft
+crowns:p.hafsa,crowns:p.suleiman,parent of,,,,draft
+crowns:p.selim1,crowns:p.hafsa,had children with,,,,draft
+crowns:p.suleiman,crowns:p.mustafap,parent of,,,,draft
+crowns:p.mahid,crowns:p.mustafap,parent of,,,,draft
+crowns:p.suleiman,crowns:p.mahid,had children with,,,,draft
+crowns:p.suleiman,crowns:p.mihrimah,parent of,,,,draft
+crowns:p.hurrem,crowns:p.mihrimah,parent of,,,,draft
+crowns:p.suleiman,crowns:p.hurrem,had children with,,,,draft
+crowns:p.suleiman,crowns:p.selim2,parent of,,,,draft
+crowns:p.hurrem,crowns:p.selim2,parent of,,,,draft
+crowns:p.suleiman,crowns:p.bayezidp,parent of,,,,draft
+crowns:p.hurrem,crowns:p.bayezidp,parent of,,,,draft
+crowns:p.suleiman,crowns:p.cihangir,parent of,,,,draft
+crowns:p.hurrem,crowns:p.cihangir,parent of,,,,draft
+crowns:p.selim2,crowns:p.murad3,parent of,,,,draft
+crowns:p.nurbanu,crowns:p.murad3,parent of,,,,draft
+crowns:p.selim2,crowns:p.nurbanu,had children with,,,,draft
+crowns:p.murad3,crowns:p.mehmed3,parent of,,,,draft
+crowns:p.safiye,crowns:p.mehmed3,parent of,,,,draft
+crowns:p.murad3,crowns:p.safiye,had children with,,,,draft
+crowns:p.mehmed3,crowns:p.ahmed1,parent of,,,,draft
+crowns:p.handan,crowns:p.ahmed1,parent of,,,,draft
+crowns:p.mehmed3,crowns:p.handan,had children with,,,,draft
+crowns:p.mehmed3,crowns:p.mustafa1,parent of,,,,draft
+crowns:p.ahmed1,crowns:p.osman2,parent of,,,,draft
+crowns:p.ahmed1,crowns:p.murad4,parent of,,,,draft
+crowns:p.kosem,crowns:p.murad4,parent of,,,,draft
+crowns:p.ahmed1,crowns:p.kosem,had children with,,,,draft
+crowns:p.ahmed1,crowns:p.ibrahim,parent of,,,,draft
+crowns:p.kosem,crowns:p.ibrahim,parent of,,,,draft
+crowns:p.ibrahim,crowns:p.mehmed4,parent of,,,,draft
+crowns:p.turhan,crowns:p.mehmed4,parent of,,,,draft
+crowns:p.ibrahim,crowns:p.turhan,had children with,,,,draft
+crowns:p.ibrahim,crowns:p.suleiman2,parent of,,,,draft
+crowns:p.ibrahim,crowns:p.ahmed2,parent of,,,,draft
+crowns:p.mehmed4,crowns:p.mustafa2,parent of,,,,draft
+crowns:p.gulnus,crowns:p.mustafa2,parent of,,,,draft
+crowns:p.mehmed4,crowns:p.gulnus,had children with,,,,draft
+crowns:p.mehmed4,crowns:p.ahmed3,parent of,,,,draft
+crowns:p.gulnus,crowns:p.ahmed3,parent of,,,,draft
+crowns:p.mustafa2,crowns:p.mahmud1,parent of,,,,draft
+crowns:p.mustafa2,crowns:p.osman3,parent of,,,,draft
+crowns:p.ahmed3,crowns:p.mustafa3,parent of,,,,draft
+crowns:p.ahmed3,crowns:p.abdulh1,parent of,,,,draft
+crowns:p.mustafa3,crowns:p.selim3,parent of,,,,draft
+crowns:p.abdulh1,crowns:p.mustafa4,parent of,,,,draft
+crowns:p.abdulh1,crowns:p.mahmud2,parent of,,,,draft
+crowns:p.naksidil,crowns:p.mahmud2,parent of,,,,draft
+crowns:p.abdulh1,crowns:p.naksidil,had children with,,,,draft
+crowns:p.mahmud2,crowns:p.abdulm1,parent of,,,,draft
+crowns:p.mahmud2,crowns:p.abdulaziz,parent of,,,,draft
+crowns:p.abdulm1,crowns:p.murad5,parent of,,,,draft
+crowns:p.abdulm1,crowns:p.abdulh2,parent of,,,,draft
+crowns:p.abdulm1,crowns:p.mehmed5,parent of,,,,draft
+crowns:p.abdulm1,crowns:p.mehmed6,parent of,,,,draft
+crowns:p.abdulaziz,crowns:p.abdulm2,parent of,,,,draft
+crowns:p.abdulm2,crowns:p.durru,parent of,,,,draft
+crowns:p.osmanali,crowns:p.azamj,parent of,,,,draft
+crowns:p.azamj,crowns:p.mukar,parent of,,,,draft
+crowns:p.durru,crowns:p.mukar,parent of,,,,draft
+crowns:p.azamj,crowns:p.durru,had children with,,,,draft
+crowns:p.yesugei,crowns:p.genghis,parent of,,,,draft
+crowns:p.hoelun,crowns:p.genghis,parent of,,,,draft
+crowns:p.yesugei,crowns:p.hoelun,had children with,,,,draft
+crowns:p.yesugei,crowns:p.hasar,parent of,,,,draft
+crowns:p.hoelun,crowns:p.hasar,parent of,,,,draft
+crowns:p.genghis,crowns:p.jochi,parent of,,,,draft
+crowns:p.borte,crowns:p.jochi,parent of,,,,draft
+crowns:p.genghis,crowns:p.borte,had children with,,,,draft
+crowns:p.genghis,crowns:p.chagatai,parent of,,,,draft
+crowns:p.borte,crowns:p.chagatai,parent of,,,,draft
+crowns:p.genghis,crowns:p.ogedei,parent of,,,,draft
+crowns:p.borte,crowns:p.ogedei,parent of,,,,draft
+crowns:p.genghis,crowns:p.tolui,parent of,,,,draft
+crowns:p.borte,crowns:p.tolui,parent of,,,,draft
+crowns:p.genghis,crowns:p.alaqai,parent of,,,,draft
+crowns:p.borte,crowns:p.alaqai,parent of,,,,draft
+crowns:p.ogedei,crowns:p.guyuk,parent of,,,,draft
+crowns:p.torege,crowns:p.guyuk,parent of,,,,draft
+crowns:p.ogedei,crowns:p.torege,had children with,,,,draft
+crowns:p.ogedei,crowns:p.kashin,parent of,,,,draft
+crowns:p.kashin,crowns:p.kaidu,parent of,,,,draft
+crowns:p.kaidu,crowns:p.khutulun,parent of,,,,draft
+crowns:p.tolui,crowns:p.mongke,parent of,,,,draft
+crowns:p.sorgh,crowns:p.mongke,parent of,,,,draft
+crowns:p.tolui,crowns:p.sorgh,had children with,,,,draft
+crowns:p.tolui,crowns:p.kublai,parent of,,,,draft
+crowns:p.sorgh,crowns:p.kublai,parent of,,,,draft
+crowns:p.tolui,crowns:p.hulagu,parent of,,,,draft
+crowns:p.sorgh,crowns:p.hulagu,parent of,,,,draft
+crowns:p.tolui,crowns:p.ariq,parent of,,,,draft
+crowns:p.sorgh,crowns:p.ariq,parent of,,,,draft
+crowns:p.kublai,crowns:p.zhenjin,parent of,,,,draft
+crowns:p.chabi,crowns:p.zhenjin,parent of,,,,draft
+crowns:p.kublai,crowns:p.chabi,had children with,,,,draft
+crowns:p.zhenjin,crowns:p.temur,parent of,,,,draft
+crowns:p.zhenjin,crowns:p.darma,parent of,,,,draft
+crowns:p.darma,crowns:p.khaysh,parent of,,,,draft
+crowns:p.darma,crowns:p.ayur,parent of,,,,draft
+crowns:p.khaysh,crowns:p.kusala,parent of,,,,draft
+crowns:p.kusala,crowns:p.toghon,parent of,,,,draft
+crowns:p.toghon,crowns:p.ayush,parent of,,,,draft
+crowns:p.empki,crowns:p.ayush,parent of,,,,draft
+crowns:p.toghon,crowns:p.empki,had children with,,,,draft
+crowns:p.jochi,crowns:p.orda,parent of,,,,draft
+crowns:p.jochi,crowns:p.batu,parent of,,,,draft
+crowns:p.jochi,crowns:p.berke,parent of,,,,draft
+crowns:p.batu,crowns:p.toqoq,parent of,,,,draft
+crowns:p.toqoq,crowns:p.mtemur,parent of,,,,draft
+crowns:p.mtemur,crowns:p.toghr,parent of,,,,draft
+crowns:p.toghr,crowns:p.ozbeg,parent of,,,,draft
+crowns:p.ozbeg,crowns:p.janibeg,parent of,,,,draft
+crowns:p.hulagu,crowns:p.abaqa,parent of,,,,draft
+crowns:p.hulagu,crowns:p.teguder,parent of,,,,draft
+crowns:p.hulagu,crowns:p.doquz,married,,,,draft
+crowns:p.abaqa,crowns:p.arghun,parent of,,,,draft
+crowns:p.abaqa,crowns:p.gaykh,parent of,,,,draft
+crowns:p.arghun,crowns:p.ghazan,parent of,,,,draft
+crowns:p.ghazan,crowns:p.kokej,married,,,,draft
+crowns:p.arghun,crowns:p.oljei,parent of,,,,draft
+crowns:p.oljei,crowns:p.abusaid,parent of,,,,draft
+crowns:p.chagatai,crowns:p.mutukan,parent of,,,,draft
+crowns:p.mutukan,crowns:p.qarahul,parent of,,,,draft
+crowns:p.qarahul,crowns:p.orghana,married,,,,draft
+crowns:p.mutukan,crowns:p.yesunto,parent of,,,,draft
+crowns:p.yesunto,crowns:p.baraq,parent of,,,,draft
+crowns:p.baraq,crowns:p.duwa,parent of,,,,draft
+crowns:p.duwa,crowns:p.emilk,parent of,,,,draft
+crowns:p.emilk,crowns:p.tughl,parent of,,,,draft
+crowns:p.tughl,crowns:p.khizr,parent of,,,,draft
+crowns:p.khizr,crowns:p.sherali,parent of,,,,draft
+crowns:p.sherali,crowns:p.vais,parent of,,,,draft
+crowns:p.vais,crowns:p.yunus,parent of,,,,draft
+crowns:p.yunus,crowns:p.qutlugh,parent of,,,,draft
+crowns:p.timur,crowns:p.jahangt,parent of,,,,draft
+crowns:p.timur,crowns:p.umart,parent of,,,,draft
+crowns:p.timur,crowns:p.miranshah,parent of,,,,draft
+crowns:p.timur,crowns:p.shahrukh,parent of,,,,draft
+crowns:p.shahrukh,crowns:p.ulugh,parent of,,,,draft
+crowns:p.gawhar,crowns:p.ulugh,parent of,,,,draft
+crowns:p.shahrukh,crowns:p.gawhar,had children with,,,,draft
+crowns:p.shahrukh,crowns:p.baysun,parent of,,,,draft
+crowns:p.gawhar,crowns:p.baysun,parent of,,,,draft
+crowns:p.ulugh,crowns:p.abdlat,parent of,,,,draft
+crowns:p.miranshah,crowns:p.sultmuh,parent of,,,,draft
+crowns:p.sultmuh,crowns:p.abusaidt,parent of,,,,draft
+crowns:p.abusaidt,crowns:p.umar2,parent of,,,,draft
+crowns:p.umar2,crowns:p.khanzada,parent of,,,,draft
+crowns:p.qutlugh,crowns:p.khanzada,parent of,,,,draft
+crowns:p.umar2,crowns:p.qutlugh,had children with,,,,draft
+crowns:p.umar2,crowns:p.babur,parent of,,,,draft
+crowns:p.qutlugh,crowns:p.babur,parent of,,,,draft
+crowns:p.babur,crowns:p.humayun,parent of,,,,draft
+crowns:p.maham,crowns:p.humayun,parent of,,,,draft
+crowns:p.babur,crowns:p.maham,had children with,,,,draft
+crowns:p.babur,crowns:p.kamran,parent of,,,,draft
+crowns:p.gulrukh,crowns:p.kamran,parent of,,,,draft
+crowns:p.babur,crowns:p.gulrukh,had children with,,,,draft
+crowns:p.babur,crowns:p.hindal,parent of,,,,draft
+crowns:p.dildar,crowns:p.hindal,parent of,,,,draft
+crowns:p.babur,crowns:p.dildar,had children with,,,,draft
+crowns:p.babur,crowns:p.gulbadan,parent of,,,,draft
+crowns:p.dildar,crowns:p.gulbadan,parent of,,,,draft
+crowns:p.humayun,crowns:p.akbar,parent of,,,,draft
+crowns:p.hamida,crowns:p.akbar,parent of,,,,draft
+crowns:p.humayun,crowns:p.hamida,had children with,,,,draft
+crowns:p.hindal,crowns:p.ruqaiya,parent of,,,,draft
+crowns:p.akbar,crowns:p.ruqaiya,married,,,,draft
+crowns:p.akbar,crowns:p.jahangir,parent of,,,,draft
+crowns:p.mariamz,crowns:p.jahangir,parent of,,,,draft
+crowns:p.akbar,crowns:p.mariamz,had children with,,,,draft
+crowns:p.akbar,crowns:p.daniyal,parent of,,,,draft
+crowns:p.ghiyas,crowns:p.nurjah,parent of,,,,draft
+crowns:p.asmat,crowns:p.nurjah,parent of,,,,draft
+crowns:p.ghiyas,crowns:p.asmat,had children with,,,,draft
+crowns:p.jahangir,crowns:p.nurjah,married,,,,draft
+crowns:p.ghiyas,crowns:p.asafk,parent of,,,,draft
+crowns:p.asmat,crowns:p.asafk,parent of,,,,draft
+crowns:p.jahangir,crowns:p.khusrau,parent of,,,,draft
+crowns:p.manbh,crowns:p.khusrau,parent of,,,,draft
+crowns:p.jahangir,crowns:p.manbh,had children with,,,,draft
+crowns:p.jahangir,crowns:p.shahjah,parent of,,,,draft
+crowns:p.jagat,crowns:p.shahjah,parent of,,,,draft
+crowns:p.jahangir,crowns:p.jagat,had children with,,,,draft
+crowns:p.asafk,crowns:p.mumtaz,parent of,,,,draft
+crowns:p.shahjah,crowns:p.jahanara,parent of,,,,draft
+crowns:p.mumtaz,crowns:p.jahanara,parent of,,,,draft
+crowns:p.shahjah,crowns:p.mumtaz,had children with,,,,draft
+crowns:p.shahjah,crowns:p.dara,parent of,,,,draft
+crowns:p.mumtaz,crowns:p.dara,parent of,,,,draft
+crowns:p.shahjah,crowns:p.shuja,parent of,,,,draft
+crowns:p.mumtaz,crowns:p.shuja,parent of,,,,draft
+crowns:p.shahjah,crowns:p.roshan,parent of,,,,draft
+crowns:p.mumtaz,crowns:p.roshan,parent of,,,,draft
+crowns:p.shahjah,crowns:p.aurang,parent of,,,,draft
+crowns:p.mumtaz,crowns:p.aurang,parent of,,,,draft
+crowns:p.shahjah,crowns:p.muradb,parent of,,,,draft
+crowns:p.mumtaz,crowns:p.muradb,parent of,,,,draft
+crowns:p.aurang,crowns:p.zebun,parent of,,,,draft
+crowns:p.dilras,crowns:p.zebun,parent of,,,,draft
+crowns:p.aurang,crowns:p.dilras,had children with,,,,draft
+crowns:p.aurang,crowns:p.azam,parent of,,,,draft
+crowns:p.dilras,crowns:p.azam,parent of,,,,draft
+crowns:p.aurang,crowns:p.bahad1,parent of,,,,draft
+crowns:p.nawab,crowns:p.bahad1,parent of,,,,draft
+crowns:p.aurang,crowns:p.nawab,had children with,,,,draft
+crowns:p.bahad1,crowns:p.jahand,parent of,,,,draft
+crowns:p.bahad1,crowns:p.azimush,parent of,,,,draft
+crowns:p.azimush,crowns:p.farrukh,parent of,,,,draft
+crowns:p.bahad1,crowns:p.jahans,parent of,,,,draft
+crowns:p.jahans,crowns:p.muhshah,parent of,,,,draft
+crowns:p.muhshah,crowns:p.ahmshah,parent of,,,,draft
+crowns:p.jahand,crowns:p.alam2g,parent of,,,,draft
+crowns:p.alam2g,crowns:p.shalam2,parent of,,,,draft
+crowns:p.shalam2,crowns:p.akbar2,parent of,,,,draft
+crowns:p.akbar2,crowns:p.bahad2,parent of,,,,draft
+crowns:p.bahad2,crowns:p.zinat,married,,,,draft

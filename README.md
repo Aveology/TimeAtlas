@@ -36,12 +36,17 @@ Every place on the London map has a date, so you can watch the city grow from on
 
 There is also **the Lab**, where you can browse and copy the data, see findings worked out from it, and pick up a data science or AI project.
 
-## Run it yourself
+## Get it
 
-Time Atlas is plain HTML, CSS and JavaScript, with no build step and no account.
+| | |
+|:--|:--|
+| **Docker** | `docker run -d --name time-atlas -p 8789:80 ghcr.io/aveology/timeatlas:latest`, then open `http://YOUR-SERVER-IP:8789` |
+| **Android** | Install the APK from [Releases](https://github.com/Aveology/TimeAtlas/releases). It works offline. |
+| **Windows, Mac, Linux** | Desktop apps, also in [Releases](https://github.com/Aveology/TimeAtlas/releases) |
 
-> [!NOTE]
-> The source is on its way to this repository. These steps work once the `site` folder is here.
+**[Install and build instructions](docs/BUILD.md)** cover all of these, Unraid, signing the APK and making a release.
+
+To run it straight from the source, there is no build step and no account:
 
 ```bash
 git clone https://github.com/Aveology/TimeAtlas.git
@@ -51,6 +56,15 @@ python3 -m http.server -d site 8000
 
 Then open <http://localhost:8000>. It works on phones, tablets and computers.
 
+## Data and AI projects
+
+```bash
+pip install pandas networkx
+python notebooks/start.py
+```
+
+The Lab lists nine projects with a brief to copy. Suggestions go into `proposals/`, where a checker and then a person look at them before they join the atlas. `AGENTS.md` holds the rules for AI helpers.
+
 ## How far to trust it
 
 This is a project for curiosity, not a reference work. Most entries were written from general knowledge and are still drafts. So far 27 of the 2,582, the reigning royal families, have been checked against a source. The collection also leans towards Europe.
@@ -58,5 +72,7 @@ This is a project for curiosity, not a reference work. Most entries were written
 **Spotted a mistake, or something missing?** [Open an issue](https://github.com/Aveology/TimeAtlas/issues/new) and include a source if you have one. Corrections are the most useful thing you can send.
 
 ---
+
+<sub>Moving continents: plate model of Merdith and others (2021), CC BY 4.0. Country shapes: Natural Earth, public domain. Fonts: SIL Open Font License, see `site/fonts`.</sub>
 
 <sub>Film titles belong to their owners. This is an unofficial project, and all the artwork in it is original.</sub>

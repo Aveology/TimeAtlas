@@ -1,0 +1,8 @@
+services:
+  time-atlas:
+    build: .
+    image: time-atlas:latest
+    container_name: time-atlas
+    ports:
+      - "${PORT:-8789}:80"
+    restart: unless-stopped

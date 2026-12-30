@@ -1,0 +1,156 @@
+id,topic,kind,name,start,end,lat,lon,place,group,summary,source,status
+life:life,life,living thing,The first living things,-4000000000,,,,,Microbes,Everything alive today descends from them.,,draft
+life:bact,life,living thing,Bacteria,-3900000000,,,,,Microbes,Still the most numerous living things. There are roughly as many in your body as there are cells of your own.,,draft
+life:cyano,life,living thing,Cyanobacteria,-2900000000,,-26,118,,Microbes,"Invented making food from sunlight, and filled the air with oxygen, which poisoned much of what lived then.",,draft
+life:arch,life,living thing,Archaea,-3900000000,,44.5,-110.8,,Microbes,Microbes that look like bacteria and are not. Many love boiling springs and salt.,,draft
+life:euk,life,living thing,Complex cells,-2000000000,,,,,Microbes,"One cell swallowed another and they kept each other alive. Every plant, fungus and animal comes from that.",,draft
+life:plant,life,living thing,Plants and green algae,-1600000000,,,,,Plants,A complex cell took in a cyanobacterium. Its descendants are the green parts of every leaf.,,draft
+life:seaweed,life,living thing,Green algae,-1200000000,,50,-4,,Plants,The closest living relatives of land plants still live in ponds.,,draft
+life:moss,life,living thing,Mosses,-480000000,,64,-20,,Plants,"Among the first plants to stand on dry land, without real roots or veins.",,draft
+life:lepido,life,living thing,Scale tree (Lepidodendron),-360000000,-299000000,38,-85,,Plants,"Forty metres tall, with bark like snakeskin. Buried forests of them became coal.",,draft
+life:fern,life,living thing,Ferns,-390000000,,-35,150,,Plants,"Took over burnt ground after the asteroid, which leaves a “fern spike” in the rock.",,draft
+life:seed,life,living thing,Seed plants,-385000000,,,,,Plants,Packing a baby plant with its own lunch meant that trees no longer needed swamps.,,draft
+life:gink,life,living thing,Ginkgo,-270000000,,30,119,,Plants,One species is left of a whole group. Six trees survived about a kilometre from the Hiroshima bomb.,,draft
+life:conif,life,living thing,Conifers,-310000000,,41,-124,,Plants,"Includes the tallest, the heaviest and some of the oldest trees alive.",,draft
+life:flower,life,living thing,Flowering plants,-200000000,,,,,Plants,Paid insects in nectar and took over the world. Fossils become common about 130 million years ago.,,draft
+life:magn,life,living thing,Magnolias,-125000000,,25,110,,Plants,So old a design that beetles pollinate them: they were here before most bees.,,draft
+life:grass,life,living thing,Grasses,-70000000,,0,35,,Plants,"Wheat, rice, maize, sugar and most of the world’s grazing.",,draft
+life:oak,life,living thing,Oaks,-60000000,,52,-1,,Plants,One mature tree can feed hundreds of kinds of insects.,,draft
+life:fungi,life,living thing,Fungi,-1200000000,,,,,Fungi,Closer relatives of ours than of any plant.,,draft
+life:mushroom,life,living thing,Mushrooms,-400000000,,47,14,,Fungi,The mushroom is only the fruit. The body is a web of threads that can spread for kilometres.,,draft
+life:yeast,life,living thing,Yeast,-500000000,,33,44,,Fungi,"Bread, beer and a great deal of modern biology.",,draft
+life:anim,life,living thing,Animals,-1200000000,,,,,Animals without backbones,"Bodies made of many cells that move, eat and cooperate. Fungi split from the same branch.",,draft
+life:sponge,life,living thing,Sponges,-700000000,,21,-157,,Animals without backbones,"No brain, nerves or stomach, and 600 million years of success.",,draft
+life:jelly,life,living thing,Jellyfish and corals,-650000000,,-16,145,,Animals without backbones,"Nerves, but no brain. Corals build the largest structures made by living things.",,draft
+life:bilat,life,living thing,Animals with a front and a back,-600000000,,,,,Animals without backbones,"A head that meets the world first, a tail that leaves last, and a left and a right.",,draft
+life:proto,life,living thing,"The line of insects, snails and worms",-570000000,,,,,Animals without backbones,Most animals that have ever lived are on this side.,,draft
+life:mollusc,life,living thing,Molluscs,-550000000,,,,,Animals without backbones,"Snails, clams, squid and octopuses.",,draft
+life:ammon,life,living thing,Ammonites,-409000000,-66000000,50.7,-2.9,,Animals without backbones,Coiled shells so common and quick to change that geologists use them to date rocks.,,draft
+life:octo,life,living thing,Octopuses,-330000000,,48,-123,,Animals without backbones,"Three hearts, blue blood and arms that can taste. Intelligence, built separately from ours.",,draft
+life:snail,life,living thing,Snails,-500000000,,47,2,,Animals without backbones,Among the few animals to leave the sea many separate times.,,draft
+life:worm,life,living thing,Earthworms,-540000000,,50,10,,Animals without backbones,Darwin spent forty years on them and thought few animals had mattered more.,,draft
+life:arthro,life,living thing,Arthropods,-550000000,,,,,Animals without backbones,Jointed legs and armour. More than four in five known animal species.,,draft
+life:anom,life,living thing,Anomalocaris,-520000000,-499000000,51.4,-116.4,,Animals without backbones,An early top predator with a mouth like a pineapple ring. Its parts were first described as three different animals.,,draft
+life:trilo,life,living thing,Trilobites,-521000000,-252000000,31,-4,,Animals without backbones,"Over 20000 species in 270 million years, some with eyes of crystal.",,draft
+life:crab,life,living thing,Crabs and lobsters,-450000000,,43,-70,,Animals without backbones,Evolution has made something crab-shaped at least five separate times.,,draft
+life:spider,life,living thing,Spiders,-480000000,,-20,133,,Animals without backbones,"Silk stronger, weight for weight, than steel.",,draft
+life:insect,life,living thing,Insects,-480000000,,,,,Animals without backbones,"The first animals to fly, 150 million years before anything else.",,draft
+life:mega,life,living thing,Giant dragonfly (Meganeura),-305000000,-299000000,46.3,2.8,,Animals without backbones,A wingspan like a seagull’s. High oxygen in the air may have made it possible.,,draft
+life:beetle,life,living thing,Beetles,-300000000,,-3,-60,,Animals without backbones,About one in four named animal species is a beetle.,,draft
+life:butter,life,living thing,Butterflies,-100000000,,19,-100,,Animals without backbones,Moths that took up the day shift.,,draft
+life:bee,life,living thing,Bees,-125000000,,32,35,,Animals without backbones,Wasps that turned vegetarian when flowers arrived.,,draft
+life:ant,life,living thing,Ants,-140000000,,-10,-65,,Animals without backbones,Farmed fungus tens of millions of years before we farmed wheat.,,draft
+life:deut,life,living thing,The line of starfish and backbones,-570000000,,,,,Fish,A starfish is a closer cousin of yours than any insect.,,draft
+life:star,life,living thing,Starfish and sea urchins,-540000000,,49,-125,,Animals without backbones,"Begin life with a left and a right, and then rebuild themselves in fives.",,draft
+life:vert,life,living thing,Animals with backbones,-540000000,,,,,Fish,"A stiff rod down the back, and later a skull.",,draft
+life:lamp,life,living thing,Lampreys,-500000000,,45,-84,,Fish,Never got jaws. They have managed with a sucker full of teeth.,,draft
+life:jaw,life,living thing,Animals with jaws,-460000000,,,,,Fish,The front gill supports swung forward and became a mouth that could bite.,,draft
+life:dunk,life,living thing,Dunkleosteus,-382000000,-358000000,41.4,-81.8,,Fish,Armour plates sharpened into blades in place of teeth.,,draft
+life:shark,life,living thing,Sharks and rays,-450000000,,,,,Fish,"Older than trees, and have lived through all five mass extinctions.",,draft
+life:megal,life,living thing,Megalodon,-23000000,-3600000,32.8,-80,,Fish,The largest shark ever. Its teeth were as big as your hand.,,draft
+life:gwhite,life,living thing,Great white shark,-10000000,,-34.5,18.5,,Fish,Can sense the electric field of a beating heart.,,draft
+life:bony,life,living thing,Bony fish,-430000000,,,,,Fish,"Includes nearly every fish you can name, and, by strict accounting, you.",,draft
+life:ray,life,living thing,Ray-finned fish,-420000000,,,,,Fish,Half of all animals with backbones.,,draft
+life:salmon,life,living thing,Salmon,-90000000,,50,-123,,Fish,Crosses an ocean and finds its home stream by smell.,,draft
+life:horsef,life,living thing,Seahorse,-50000000,,10,120,,Fish,The father carries the eggs and gives birth.,,draft
+life:coel,life,living thing,Coelacanth,-410000000,,-11.7,43.3,,Fish,Known only as a fossil until one was landed in a South African fishing port in 1938.,,draft
+life:tik,life,living thing,Tiktaalik,-376000000,-374000000,77.5,-86,,Fish,"A fish with a neck, elbows and wrists. Its finders worked out where to look, and went there.",,draft
+life:tetra,life,living thing,Four-limbed animals,-390000000,,,,,Amphibians,"Wrists, fingers and lungs. Snakes and whales are included: they simply lost some of it.",,draft
+life:frog,life,living thing,Frogs,-340000000,,5,-61,,Amphibians,"Breathe partly through the skin, which is why pollution hits them first.",,draft
+life:axol,life,living thing,Salamanders and the axolotl,-270000000,,19.3,-99.1,,Amphibians,"Can regrow a leg, part of its heart and part of its brain.",,draft
+life:amnio,life,living thing,Animals with a waterproof egg,-340000000,,,,,Reptiles,A private pond in a shell meant that the whole land was open.,,draft
+life:synap,life,living thing,The mammal line,-320000000,,,,,Mammals,Our side of the family split from the reptiles’ long before the dinosaurs.,,draft
+life:dimet,life,living thing,Dimetrodon,-295000000,-272000000,33.6,-99,,Mammals,"Sold in dinosaur sets, but it is nearer to you than to any dinosaur.",,draft
+life:gorgo,life,living thing,Gorgonopsids,-265000000,-252000000,-32,22,,Mammals,"Sabre teeth, 200 million years before the famous cats.",,draft
+life:lystro,life,living thing,Lystrosaurus,-255000000,-248000000,-30,26,,Mammals,"Survived the worst extinction of all, and for a while was most of the large animals on Earth.",,draft
+life:mamm,life,living thing,Mammals,-225000000,,,,,Mammals,"Spent two thirds of their history small and nocturnal, under the dinosaurs’ feet.",,draft
+life:platy,life,living thing,Platypus,-187000000,,-36,148,,Mammals,"Lays eggs, sweats milk, senses electricity and glows under ultraviolet light.",,draft
+life:marsu,life,living thing,Marsupials,-160000000,,,,,Mammals,Born tiny and finished in a pouch.,,draft
+life:kang,life,living thing,Kangaroos,-20000000,,-28,140,,Mammals,The largest animals that get around by hopping.,,draft
+life:thyl,life,living thing,Thylacine,-35000000,1936,-42,146.5,,Mammals,A pouched predator shaped like a dog. The last known one died in Hobart zoo in 1936.,,draft
+life:diprot,life,living thing,Diprotodon,-1600000,-37974,-31,138,,Mammals,A wombat the size of a rhinoceros.,,draft
+life:plac,life,living thing,Mammals with a placenta,-160000000,,,,,Mammals,The baby is fed inside for longer. Nine in ten living mammals do it this way.,,draft
+life:afro,life,living thing,Elephants and their cousins,-100000000,,,,,Mammals,From Africa when it was an island continent.,,draft
+life:eleph,life,living thing,African elephant,-7000000,,-2.5,37,,Mammals,Recognise themselves in a mirror and visit the bones of their dead.,,draft
+life:mammoth,life,living thing,Woolly mammoth,-700000,-1974,71.2,180,,Mammals,The last ones lived on Wrangel Island while the pyramids were already old.,,draft
+life:manatee,life,living thing,Manatees,-60000000,,28,-82,,Mammals,"The elephant’s sea-going relatives, and the likely source of some mermaids.",,draft
+life:sloth,life,living thing,Giant ground sloth (Megatherium),-5000000,-7974,-36,-60,,Mammals,"As heavy as an elephant, and still walked partly on its hind legs.",,draft
+life:bat,life,living thing,Bats,-65000000,,42,-109,,Mammals,One in five mammal species. Many see by shouting.,,draft
+life:carni,life,living thing,Carnivores,-78000000,,,,,Mammals,Cats and dogs share a weasel-like grandparent.,,draft
+life:smilo,life,living thing,Sabre-toothed cat (Smilodon),-2500000,-7974,34.1,-118.4,,Mammals,Hundreds have been dug out of the tar in Los Angeles.,,draft
+life:cat,life,living thing,Domestic cat,-10000000,,35,38,,Mammals,"Moved in with the first farmers to eat the mice, and has not changed much since.",,draft
+life:dog,life,living thing,Dog,-45000000,,55,90,,Mammals,A wolf that chose us at least 15000 years ago.,,draft
+life:seal,life,living thing,Seals and walruses,-50000000,,78,-20,,Mammals,"Went back to the sea, and still come ashore to argue.",,draft
+life:hoof,life,living thing,Whales and hoofed animals,-78000000,,,,,Mammals,Whales sit inside this group: a hippo is closer to a whale than to a horse.,,draft
+life:eohip,life,living thing,Dawn horse (Eohippus),-56000000,-45000000,44,-108,,Mammals,"As small as a fox, with four toes on each front foot.",,draft
+life:horse,life,living thing,Horse,-55000000,,50,45,,Mammals,Runs on one toenail per leg.,,draft
+life:para,life,living thing,Paraceratherium,-34000000,-23000000,29,68,,Mammals,"A hornless rhinoceros as tall as a giraffe, and among the largest land mammals ever.",,draft
+life:hippo,life,living thing,Hippopotamus,-55000000,,-14,31,,Mammals,Cannot really swim. It walks along the bottom.,,draft
+life:paki,life,living thing,Pakicetus,-49000000,-48000000,33.5,72.5,,Mammals,"A whale with legs, about the size of a wolf.",,draft
+life:whale,life,living thing,Blue whale,-53000000,,-62,-150,,Mammals,"The largest animal known to have lived, unless a fossil surprises us. Its heart weighs about as much as a piano.",,draft
+life:giraffe,life,living thing,Giraffe,-20000000,,-3,35,,Mammals,"Has seven neck bones, exactly like you.",,draft
+life:rodrab,life,living thing,Rodents and primates,-90000000,,,,,Mammals,Mice are closer relatives of ours than dogs are.,,draft
+life:mouse,life,living thing,Mouse,-75000000,,30,70,,Mammals,Shares about 85 per cent of our protein-coding DNA.,,draft
+life:capy,life,living thing,Capybara,-40000000,,-17,-57,,Mammals,"The largest rodent alive, and friends with everybody.",,draft
+life:prim,life,living thing,Primates,-75000000,,,,,Mammals,"Grasping hands, forward eyes and nails in place of claws.",,draft
+life:lemur,life,living thing,Lemurs,-60000000,,-19,47,,Mammals,Probably reached Madagascar on floating trees.,,draft
+life:monkey,life,living thing,Monkeys,-43000000,,5,30,,Mammals,Apes split from the African monkeys about 25 million years ago.,,draft
+life:orang,life,living thing,Orangutans,-14000000,,0,113,,Humans and apes,Mothers and young stay together for around eight years.,,draft
+life:gorilla,life,living thing,Gorillas,-9000000,,-1.5,29.5,,Humans and apes,"Gentle, vegetarian and able to bend iron bars.",,draft
+life:giganto,life,living thing,Gigantopithecus,-2000000,-300000,22.5,107,,Humans and apes,"The largest ape ever is known from jaws and teeth, many bought as “dragon bones”.",,draft
+life:hom,life,living thing,African apes and people,-14000000,,,,,Humans and apes,"The branch that stayed in Africa’s forests, and then partly left them.",,draft
+life:chimp,life,living thing,Chimpanzees and bonobos,-7000000,,1,18,,Humans and apes,Our closest living relatives. Neither of us descends from the other.,,draft
+life:homi,life,living thing,The human and chimpanzee line,-9000000,,,,,Humans and apes,Here the question of who counts as a person starts to blur.,,draft
+life:lucy,life,living thing,Lucy (Australopithecus),-3900000,-2900000,11.2,40.6,,Humans and apes,Walked upright a million years before big brains. She was named after a Beatles song.,,draft
+life:erect,life,living thing,Homo erectus,-1900000,-110000,-7.4,111.2,,Humans and apes,The longest-lasting human species. It used fire and reached Java.,,draft
+life:neand,life,living thing,Neanderthals,-600000,-37974,51.2,7,,Humans and apes,"Buried their dead and wore jewellery. If your family is from outside Africa, you probably carry a little of their DNA.",,draft
+life:flores,life,living thing,The “hobbit” (Homo floresiensis),-700000,-47974,-8.5,120.4,,Humans and apes,"A metre tall, on an island with small elephants and giant rats.",,draft
+life:human,life,living thing,People (Homo sapiens),-600000,,5,36,,Humans and apes,About 300000 years old. All of written history is the last fiftieth of that.,,draft
+life:sauro,life,living thing,The reptile and bird line,-320000000,,,,,Reptiles,"Lizards, crocodiles, dinosaurs and sparrows.",,draft
+life:turtle,life,living thing,Turtles,-260000000,,18,-77,,Reptiles,"The shell is their own ribs, grown outside the shoulders.",,draft
+life:lizard,life,living thing,Lizards and snakes,-280000000,,,,,Reptiles,Over 11000 species.,,draft
+life:komodo,life,living thing,Komodo dragon,-100000000,,-8.6,119.5,,Reptiles,Females can have young without a male.,,draft
+life:snake,life,living thing,Snakes,-150000000,,-5,-70,,Reptiles,Pythons still have the stumps of hips.,,draft
+life:titano,life,living thing,Titanoboa,-60000000,-58000000,11.1,-72.6,,Reptiles,"A snake as long as a bus, from the hot world after the dinosaurs.",,draft
+life:mosa,life,living thing,Mosasaurs,-94000000,-66000000,50.8,5.7,,Reptiles,Giant sea lizards. One found in 1764 helped to prove that extinction happens.,,draft
+life:ichthy,life,living thing,Ichthyosaurs,-249000000,-90000000,50.7,-2.9,,Reptiles,Reptiles shaped like dolphins. Mary Anning and her brother found the first famous one in 1811.,,draft
+life:plesi,life,living thing,Plesiosaurs,-203000000,-66000000,54.5,-0.6,,Reptiles,"Four flippers and, in some, a neck longer than all the rest.",,draft
+life:archo,life,living thing,Ruling reptiles,-255000000,,,,,Reptiles,"Crocodiles on one side, dinosaurs and birds on the other.",,draft
+life:croc,life,living thing,Crocodiles,-250000000,,-13,131,,Reptiles,Closer to birds than to lizards. They guard their nests and carry their young.,,draft
+life:deino,life,living thing,Deinosuchus,-82000000,-73000000,29.3,-103,,Reptiles,A crocodile relative that ate dinosaurs.,,draft
+life:ptero,life,living thing,Pterosaurs,-245000000,-66000000,,,,Reptiles,"The first animals with backbones to fly. Not dinosaurs, but close.",,draft
+life:pteran,life,living thing,Pteranodon,-88000000,-80000000,39,-100,,Reptiles,"No teeth, a huge crest, and wings six metres across.",,draft
+life:quetz,life,living thing,Quetzalcoatlus,-68000000,-66000000,29.4,-103.3,,Reptiles,"As tall as a giraffe, and able to fly.",,draft
+life:dino,life,living thing,Dinosaurs,-245000000,,,,,Dinosaurs,Ruled the land for over 130 million years. One branch still visits your garden.,,draft
+life:orni,life,living thing,The plant-eaters’ branch,-233000000,-66000000,,,,Dinosaurs,"Horns, plates, crests and beaks.",,draft
+life:stego,life,living thing,Stegosaurus,-155000000,-145000000,39.7,-105.2,,Dinosaurs,Further from T. rex in time than T. rex is from us.,,draft
+life:ankyl,life,living thing,Ankylosaurus,-68000000,-66000000,47.6,-107,,Dinosaurs,"Armoured even on its eyelids, with a club for a tail.",,draft
+life:iguan,life,living thing,Iguanodon,-126000000,-122000000,51,-0.2,,Dinosaurs,One of the first three dinosaurs ever named. Its thumb spike was first put on its nose.,,draft
+life:trice,life,living thing,Triceratops,-68000000,-66000000,46.9,-105,,Dinosaurs,"Among the last dinosaurs, with a skull longer than you are tall.",,draft
+life:parasa,life,living thing,Parasaurolophus,-77000000,-73000000,50.7,-111.5,,Dinosaurs,Its hollow crest worked like a trombone.,,draft
+life:sauri,life,living thing,The giants’ and hunters’ branch,-233000000,,,,,Dinosaurs,"Long necks on one side, sharp teeth on the other. Birds come from the second.",,draft
+life:plateo,life,living thing,Plateosaurus,-214000000,-204000000,48.5,9,,Dinosaurs,One of the first big plant-eaters.,,draft
+life:diplo,life,living thing,Diplodocus,-154000000,-152000000,40.4,-109.3,,Dinosaurs,Mostly neck and tail. The tail tip may have cracked like a whip.,,draft
+life:brachi,life,living thing,Brachiosaurus,-154000000,-150000000,39.1,-108.6,,Dinosaurs,"Built like a giraffe, with front legs longer than the back.",,draft
+life:patago,life,living thing,Patagotitan,-102000000,-100000000,-43.7,-68,,Dinosaurs,As heavy as about ten elephants. A farm worker found the first bone.,,draft
+life:thero,life,living thing,The hunters,-231000000,,,,,Dinosaurs,"Walked on two legs, most of them with feathers somewhere.",,draft
+life:allo,life,living thing,Allosaurus,-155000000,-145000000,39.3,-110.7,,Dinosaurs,The lion of the Jurassic.,,draft
+life:spino,life,living thing,Spinosaurus,-99000000,-93000000,31.3,-4.3,,Dinosaurs,"Longer than T. rex, with a sail, a crocodile’s jaw and a paddle for a tail.",,draft
+life:trex,life,living thing,Tyrannosaurus rex,-68000000,-66000000,47.6,-106.9,,Dinosaurs,The strongest bite of any land animal known. Its closest living relatives include chickens.,,draft
+life:veloc,life,living thing,Velociraptor,-75000000,-71000000,44.1,103.7,,Dinosaurs,"The size of a turkey, and feathered.",,draft
+life:bird,life,living thing,Birds,-160000000,,,,,Birds,The dinosaurs that made it.,,draft
+life:archaeo,life,living thing,Archaeopteryx,-150000000,-148000000,48.9,11,,Birds,"Teeth, claws and a bony tail, but also flight feathers. Found two years after Darwin published.",,draft
+life:ostrich,life,living thing,Ostrich,-100000000,,-24,24,,Birds,The fastest thing on two legs.,,draft
+life:moa,life,living thing,Giant moa,-58000000,1426,-44,170.5,,Birds,Up to three metres when reaching up. Gone within about 150 years of people arriving in New Zealand.,,draft
+life:terror,life,living thing,Terror birds,-62000000,-1800000,-47,-70,,Birds,Flightless hunters that ruled South America.,,draft
+life:chick,life,living thing,Chicken,-95000000,,17,101,,Birds,"The commonest bird on Earth, at over 20 billion.",,draft
+life:penguin,life,living thing,Penguins,-66000000,,-77,166,,Birds,"Fly beautifully, but only under water. Some early ones were as tall as a person.",,draft
+life:dodo,life,living thing,Dodo,-20000000,1676,-20.3,57.5,,Birds,A giant pigeon. Gone less than a century after sailors landed on Mauritius.,,draft
+life:eagle,life,living thing,Eagles and hawks,-60000000,,60,-150,,Birds,See roughly four times as sharply as we do.,,draft
+life:parrot,life,living thing,Parrots,-55000000,,-8,-60,,Birds,"Some use tools, and a few seem to use names.",,draft
+life:hummer,life,living thing,Hummingbirds,-42000000,,0,-78,,Birds,The only birds that can fly backwards.,,draft
+life:x0,life,mass extinction,End of the Ordovician,-444000000,-444000000,,,,Extinctions,"Ice spread, the sea dropped, and then it all melted again.",,draft
+life:x1,life,mass extinction,Late Devonian,-372000000,-372000000,,,,Extinctions,"Oceans lost their oxygen, perhaps partly because the first forests fed them too well.",,draft
+life:x2,life,mass extinction,The Great Dying,-252000000,-252000000,,,,Extinctions,Volcanoes in Siberia cooked the air and the sea. The closest that life has come to ending.,,draft
+life:x3,life,mass extinction,End of the Triassic,-201000000,-201000000,,,,Extinctions,"More volcanoes, as Pangaea split. The dinosaurs came out on top.",,draft
+life:x4,life,mass extinction,The asteroid,-66000000,-66000000,,,,Extinctions,A rock about ten kilometres wide hit Mexico on what is thought to have been a spring day in the north.,,draft

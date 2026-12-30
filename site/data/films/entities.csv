@@ -1,0 +1,458 @@
+id,topic,kind,name,start,end,lat,lon,place,group,summary,source,status
+films:bsg,films,series,Battlestar Galactica,2003,2012,,,,Battlestar Galactica,"The last episode jumps “150,000 years later” to modern New York, so the story happened that long ago. This is the 2003 to 2009 version. The 1978 original is a separate story with its own timeline.",,draft
+films:bsg.ada,films,character,William Adama,,,,,,Battlestar Galactica,,,draft
+films:bsg.ros,films,character,Laura Roslin,,,,,,Battlestar Galactica,,,draft
+films:bsg.sta,films,character,Starbuck,,,,,,Battlestar Galactica,,,draft
+films:bsg.lee,films,character,Lee Adama,,,,,,Battlestar Galactica,,,draft
+films:bsg.tig,films,character,Saul Tigh,,,,,,Battlestar Galactica,,,draft
+films:bsg.bal,films,character,Gaius Baltar,,,,,,Battlestar Galactica,,,draft
+films:bsg.six,films,character,Number Six,,,,,,Battlestar Galactica,,,draft
+films:bsg.boo,films,character,Boomer,,,,,,Battlestar Galactica,,,draft
+films:bsg.ath,films,character,Athena,,,,,,Battlestar Galactica,,,draft
+films:bsg.hel,films,character,Helo,,,,,,Battlestar Galactica,,,draft
+films:bsg.her,films,character,Hera,,,,,,Battlestar Galactica,,,draft
+films:bsg.tyr,films,character,Chief Tyrol,,,,,,Battlestar Galactica,,,draft
+films:bsg.gae,films,character,Gaeta,,,,,,Battlestar Galactica,,,draft
+films:bsg.cav,films,character,Cavil,,,,,,Battlestar Galactica,,,draft
+films:bsg.cai,films,character,Admiral Cain,,,,,,Battlestar Galactica,,,draft
+films:bsg.dan,films,character,Daniel Graystone,,,,,,Battlestar Galactica,,,draft
+films:bsg.zoe,films,character,Zoe,,,,,,Battlestar Galactica,,,draft
+films:bsg/g0,films,series or show,The Miniseries,2003,2003,,,story year -147994,Battlestar Galactica,Robots built by humans went away for forty years. They come back in a single afternoon.,,draft
+films:bsg/g1,films,series or show,"Battlestar Galactica, Season 1",2004,2004,,,story year -147994,Battlestar Galactica,"Fifty thousand people run, sleepless, with enemies who look exactly like them on board.",,draft
+films:bsg/g2,films,series or show,"Battlestar Galactica, Season 2",2005,2005,,,story year -147993,Battlestar Galactica,"The fleet splits, finds another warship, and votes for the wrong man.",,draft
+films:bsg/g3,films,series or show,"Battlestar Galactica, Season 3",2006,2006,,,story year -147992,Battlestar Galactica,"Occupied, rescued, and no longer sure who is who.",,draft
+films:bsg/g4,films,series or show,"Battlestar Galactica, Season 4",2008,2008,,,story year -147991,Battlestar Galactica,They find Earth. Then they find Earth.,,draft
+films:bsg/cap,films,series or show,Caprica,2010,2010,,,story year -148052,Battlestar Galactica,"Two fathers lose their daughters, and one of them builds a robot.",,draft
+films:bsg/bac,films,film,Blood & Chrome,2012,2012,,,story year -148036,Battlestar Galactica,"A young William Adama arrives at his first battlestar, ten years into the first war.",,draft
+films:bsg/raz,films,film,Razor,2007,2007,,,story year -147993,Battlestar Galactica,What happened aboard the Pegasus before she found Galactica.,,draft
+films:bsg/pla,films,film,The Plan,2009,2009,,,story year -147994,Battlestar Galactica,"The first two seasons again, from the Cylons’ side.",,draft
+films:bsg.sci.w1,films,real science,Mitochondrial Eve,1987,,,,,Battlestar Galactica,"Three scientists traced DNA that passes only from mothers and found that everyone alive shares one female ancestor, probably in Africa roughly 200,000 years ago. She was not the only woman alive, just the one whose line of daughters never broke.",,draft
+films:bsg.sci.w2,films,real science,The first big internet worm,1988,,,,,Battlestar Galactica,"The Morris worm spread by itself through thousands of connected computers in a day. Keeping vital systems off the network, as Adama insists, is standard practice in real defence.",,draft
+films:starwars,films,series,Star Wars,1977,2026,,,,Star Wars,"The films only say “a long time ago”, and Lucasfilm has never given a date. Published guesses run from a few centuries to billions of years.",,draft
+films:starwars.ana,films,character,Anakin / Vader,,,,,,Star Wars,,,draft
+films:starwars.obi,films,character,Obi-Wan,,,,,,Star Wars,,,draft
+films:starwars.qui,films,character,Qui-Gon,,,,,,Star Wars,,,draft
+films:starwars.pad,films,character,Padmé,,,,,,Star Wars,,,draft
+films:starwars.pal,films,character,Palpatine,,,,,,Star Wars,,,draft
+films:starwars.yoda,films,character,Yoda,,,,,,Star Wars,,,draft
+films:starwars.maul,films,character,Maul,,,,,,Star Wars,,,draft
+films:starwars.doo,films,character,Dooku,,,,,,Star Wars,,,draft
+films:starwars.luke,films,character,Luke,,,,,,Star Wars,,,draft
+films:starwars.leia,films,character,Leia,,,,,,Star Wars,,,draft
+films:starwars.han,films,character,Han,,,,,,Star Wars,,,draft
+films:starwars.lando,films,character,Lando,,,,,,Star Wars,,,draft
+films:starwars.rey,films,character,Rey,,,,,,Star Wars,,,draft
+films:starwars.ben,films,character,Ben / Kylo Ren,,,,,,Star Wars,,,draft
+films:starwars.finn,films,character,Finn,,,,,,Star Wars,,,draft
+films:starwars.poe,films,character,Poe,,,,,,Star Wars,,,draft
+films:starwars.ahs,films,character,Ahsoka,,,,,,Star Wars,,,draft
+films:starwars.din,films,character,Din Djarin,,,,,,Star Wars,,,draft
+films:starwars.gro,films,character,Grogu,,,,,,Star Wars,,,draft
+films:starwars.cas,films,character,Cassian,,,,,,Star Wars,,,draft
+films:starwars.jyn,films,character,Jyn,,,,,,Star Wars,,,draft
+films:starwars.boba,films,character,Boba Fett,,,,,,Star Wars,,,draft
+films:starwars.ezr,films,character,Ezra,,,,,,Star Wars,,,draft
+films:starwars.thr,films,character,Thrawn,,,,,,Star Wars,,,draft
+films:starwars.mon,films,character,Mon Mothma,,,,,,Star Wars,,,draft
+films:starwars.ome,films,character,Omega,,,,,,Star Wars,,,draft
+films:starwars.hun,films,character,Hunter,,,,,,Star Wars,,,draft
+films:starwars.osh,films,character,Osha,,,,,,Star Wars,,,draft
+films:starwars.qim,films,character,The Stranger,,,,,,Star Wars,,,draft
+films:starwars.wim,films,character,Wim,,,,,,Star Wars,,,draft
+films:starwars/e1,films,film,The Phantom Menace,1999,1999,,,,Star Wars,"A small trade dispute hides the first move of a very long plan. The Jedi find a gifted boy, and a quiet senator becomes the most powerful man in the galaxy.",,draft
+films:starwars/e2,films,film,Attack of the Clones,2002,2002,,,,Star Wars,"An assassin leads Obi-Wan to an army nobody admits ordering, while Anakin breaks two Jedi rules: he falls in love, and he kills in anger.",,draft
+films:starwars/e3,films,film,Revenge of the Sith,2005,2005,,,,Star Wars,"The hinge of the whole saga. Every thread planted in the first two films is pulled at once, and the Republic becomes the Empire in a matter of days.",,draft
+films:starwars/e4,films,film,A New Hope,1977,1977,,,,Star Wars,"Nineteen years of silence, then a message reaches a farm. The film that started it all is built on a lie it does not tell you about.",,draft
+films:starwars/e5,films,film,The Empire Strikes Back,1980,1980,,,,Star Wars,"The heroes are split up, hunted and beaten. The whole film is a trap built to deliver one piece of news.",,draft
+films:starwars/e6,films,film,Return of the Jedi,1983,1983,,,,Star Wars,Everyone tells Luke his father is beyond saving. The end of the saga’s first six films rests on him being right.,,draft
+films:starwars/e7,films,film,The Force Awakens,2015,2015,,,,Star Wars,"Thirty years on, the peace has failed and Luke has vanished. A new generation picks up a story they thought was a myth.",,draft
+films:starwars/e8,films,film,The Last Jedi,2017,2017,,,,Star Wars,"It starts moments after Episode VII ends. A film about legends, and how badly they fit the people inside them.",,draft
+films:starwars/e9,films,film,The Rise of Skywalker,2019,2019,,,,Star Wars,"The oldest villain returns, and the nine films end where they began: with Palpatine, a gifted child and a choice.",,draft
+films:starwars/aco,films,series or show,The Acolyte,2024,2024,,,,Star Wars,"Set about a century before Episode I, when the Jedi were at their height and could not imagine a Sith.",,draft
+films:starwars/tcw,films,series or show,The Clone Wars,2008,2008,,,,Star Wars,The three years of war that the films skip between Episodes II and III.,,draft
+films:starwars/tbb,films,series or show,The Bad Batch,2021,2021,,,,Star Wars,"A squad of mutant clones whose chips fail, on the run as the Empire takes shape.",,draft
+films:starwars/maul,films,series or show,Maul: Shadow Lord,2026,2026,,,,Star Wars,Animated series set just after The Clone Wars. Maul rebuilds a criminal empire under the new Galactic one.,,draft
+films:starwars/solo,films,film,Solo,2018,2018,,,,Star Wars,"How Han met Chewbacca, won the Falcon and learned to expect betrayal.",,draft
+films:starwars/obi,films,series or show,Obi-Wan Kenobi,2022,2022,,,,Star Wars,"Ten years into hiding, Obi-Wan is dragged back out by a kidnapped princess.",,draft
+films:starwars/and,films,series or show,Andor,2022,2022,,,,Star Wars,"A thief becomes a revolutionary. The most grounded story in the timeline, with no Jedi at all.",,draft
+films:starwars/reb,films,series or show,Rebels,2014,2014,,,,Star Wars,"One small crew, one stubborn planet, and the early days of the Rebel Alliance.",,draft
+films:starwars/rog,films,film,Rogue One,2016,2016,,,,Star Wars,The mission that stole the plans. It ends minutes before Episode IV begins.,,draft
+films:starwars/man,films,series or show,The Mandalorian,2019,2019,,,,Star Wars,A lone bounty hunter keeps the target he was paid to deliver.,,draft
+films:starwars/bob,films,series or show,The Book of Boba Fett,2021,2021,,,,Star Wars,The bounty hunter who fell into a pit in Episode VI climbs out and tries to run the town.,,draft
+films:starwars/ahso,films,series or show,Ahsoka,2023,2023,,,,Star Wars,Ahsoka and the crew of Rebels race to find Ezra before Thrawn can come home.,,draft
+films:starwars/ske,films,series or show,Skeleton Crew,2024,2024,,,,Star Wars,"Four children find a buried ship and get lost in space, with a pirate for a guide.",,draft
+films:starwars/mag,films,film,The Mandalorian and Grogu,2026,2026,,,,Star Wars,The first Star Wars film in cinemas since Episode IX. Set shortly after the third season of The Mandalorian.,,draft
+films:starwars.sci.s1,films,real science,Holography,1948,,,,,Star Wars,Dennis Gabor described a way to record a whole wavefront of light and won the 1971 Nobel Prize for it. By 1977 the word was familiar enough for audiences to accept a “hologram” at once.,,draft
+films:starwars.sci.s2,films,real science,The laser,1960,,,,,Star Wars,"Theodore Maiman fired the first working laser in May 1960. Seventeen years later, beams of coloured light were cinema’s default idea of a future weapon. Real lasers are silent and invisible from the side.",,draft
+films:starwars.sci.s3,films,real science,Ion engine in space,1964,,,,,Star Wars,"NASA’s SERT-1 was the first craft to run an ion engine in space, for about half an hour. Real ion engines sip fuel and push very gently, so they suit long voyages and would lose every dogfight.",,draft
+films:starwars.sci.s4,films,real science,Cells within cells,1967,,,,,Star Wars,Lynn Margulis argued that mitochondria were once free-living bacteria that moved into our cells. George Lucas called midi-chlorians a loose depiction of mitochondria.,,draft
+films:starwars.sci.s5,films,real science,Mimas and its crater,1980,,,,,Star Wars,"Voyager 1 sent back the first detailed pictures of Saturn’s moon Mimas, with one enormous round crater. It looks uncannily like the film’s station, but the film came out three years earlier. Pure coincidence.",,draft
+films:starwars.sci.s6,films,real science,Optical tweezers,1986,,,,,Star Wars,"Arthur Ashkin showed that a single focused laser can hold and move tiny particles, which won a share of the 2018 Nobel Prize. It is a real tractor beam, for things the size of a cell.",,draft
+films:starwars.sci.s7,films,real science,Dolly the sheep,1996,,,,,Star Wars,"The first mammal cloned from an adult cell was born in Scotland. Six years later, cloning filled the news and the plot. A real clone is born as a baby and grows at the normal rate.",,draft
+films:starwars.sci.s8,films,real science,SPHERES robots,1999,,,,,Star Wars,MIT professor David Miller showed his class the training scene and asked them to build him some of those. The free-flying robots reached the International Space Station in 2006.,,draft
+films:starwars.sci.s9,films,real science,A frozen super-Earth,2005,,,,,Star Wars,Astronomers found the icy planet OGLE-2005-BLG-390Lb by watching its gravity bend starlight. NASA notes that it is nicknamed Hoth.,,draft
+films:starwars.sci.s10,films,real science,Midichloria bacteria,2006,,,,,Star Wars,"Researchers in Milan studying a bacterium that lives inside the mitochondria of ticks named its genus Midichloria, after the film. Science inspired the idea, and then borrowed the name back.",,draft
+films:starwars.sci.s11,films,real science,A planet with two suns,2011,,,,,Star Wars,"NASA’s Kepler telescope found Kepler-16b circling a pair of stars, and scientists nicknamed it Tatooine. It is a cold gas giant, so no farms.",,draft
+films:starwars.sci.s12,films,real science,Light that pushes back,2013,,,,,Star Wars,A Harvard and MIT team made photons bind together and deflect each other inside a cold cloud of atoms. The lead physicist said the lightsaber comparison was fair.,,draft
+films:starwars.sci.s13,films,real science,The LUKE arm,2014,,,,,Star Wars,US regulators approved a prosthetic arm that turns muscle signals into several movements at once. Its makers nicknamed it after Luke Skywalker.,,draft
+films:starwars.sci.s14,films,real science,The Princess Leia project,2018,,,,,Star Wars,"A team at Brigham Young University steered a glowing speck with lasers fast enough to draw 3D pictures in mid-air. They called it the Princess Leia project. Strictly, it is a volumetric image, not a hologram.",,draft
+films:bttf,films,series,Back to the Future,1985,1990,,,,Back to the Future,"Exact, down to the minute. Each film is placed in the main year it visits. The story opens on release order here, because story order runs from Part III to Part I to Part II.",,draft
+films:bttf.mart,films,character,Marty,,,,,,Back to the Future,,,draft
+films:bttf.doc,films,character,Doc Brown,,,,,,Back to the Future,,,draft
+films:bttf.geo,films,character,George,,,,,,Back to the Future,,,draft
+films:bttf.lor,films,character,Lorraine,,,,,,Back to the Future,,,draft
+films:bttf.bif,films,character,Biff,,,,,,Back to the Future,,,draft
+films:bttf.cla,films,character,Clara,,,,,,Back to the Future,,,draft
+films:bttf.tan,films,character,Mad Dog Tannen,,,,,,Back to the Future,,,draft
+films:bttf/f1,films,film,Back to the Future,1985,1985,,,story year 1955,Back to the Future,A teenager is thrown back thirty years and gets in the way of his parents meeting.,,draft
+films:bttf/f2,films,film,Back to the Future Part II,1989,1989,,,story year 2015,Back to the Future,They fix the future and break the present.,,draft
+films:bttf/f3,films,film,Back to the Future Part III,1990,1990,,,story year 1885,Back to the Future,Marty goes to the Wild West to stop Doc being shot in the back.,,draft
+films:bttf.sci.q1,films,real science,A real hoverboard,2014,,,,,Back to the Future,"The Hendo board really floats, using magnets, but only over a sheet of metal. It cost about $10,000, and the skateboarder Tony Hawk was one of the first to try it.",,draft
+films:bttf.sci.q2,films,real science,Shoes that lace themselves,2016,,,,,Back to the Future,"Nike, which designed the film prop, made a working pair with motors in 2016, and then sold a sports version called HyperAdapt. It was one year late.",,draft
+films:term,films,series,Terminator,1984,2024,,,,Terminator,"Set in our calendar, but the films disagree with each other. Time travel keeps moving the day the machines attack, so there are at least four versions of history. Each film’s label says which one it is in.",,draft
+films:term.sar,films,character,Sarah Connor,,,,,,Terminator,,,draft
+films:term.kyl,films,character,Kyle Reese,,,,,,Terminator,,,draft
+films:term.joh,films,character,John Connor,,,,,,Terminator,,,draft
+films:term.t8,films,character,The T-800,,,,,,Terminator,,,draft
+films:term.t1,films,character,The T-1000,,,,,,Terminator,,,draft
+films:term.sky,films,character,Skynet,,,,,,Terminator,,,draft
+films:term.dys,films,character,Miles Dyson,,,,,,Terminator,,,draft
+films:term.kat,films,character,Kate,,,,,,Terminator,,,draft
+films:term.mar,films,character,Marcus,,,,,,Terminator,,,draft
+films:term.gra,films,character,Grace,,,,,,Terminator,,,draft
+films:term.dni,films,character,Dani,,,,,,Terminator,,,draft
+films:term.rev,films,character,The Rev-9,,,,,,Terminator,,,draft
+films:term.cam,films,character,Cameron,,,,,,Terminator,,,draft
+films:term.mal,films,character,Malcolm Lee,,,,,,Terminator,,,draft
+films:term/t1,films,film,The Terminator,1984,1984,,,story year 1984,Terminator,A waitress learns that the future wants her dead.,,draft
+films:term/t2,films,film,Terminator 2: Judgment Day,1991,1991,,,story year 1995,Terminator,"The same machine comes back, and this time it is on our side.",,draft
+films:term/t3,films,film,Terminator 3: Rise of the Machines,2003,2003,,,story year 2004,Terminator,The war was only postponed.,,draft
+films:term/t4,films,film,Terminator Salvation,2009,2009,,,story year 2018,Terminator,"The war itself, eleven years before the time machine.",,draft
+films:term/t5,films,film,Terminator Genisys,2015,2015,,,story year 2017,Terminator,"Kyle arrives in 1984, and it is not the 1984 he was told about.",,draft
+films:term/t6,films,film,Terminator: Dark Fate,2019,2019,,,story year 2020,Terminator,Skynet never came. Something else did.,,draft
+films:term/tsc,films,series or show,The Sarah Connor Chronicles,2008,2008,,,story year 2007,Terminator,A TV series that jumps Sarah and John forward from 1999 to 2007.,,draft
+films:term/tzr,films,series or show,Terminator Zero,2024,2024,,,story year 1997,Terminator,Animated series set in Tokyo on the eve of the war.,,draft
+films:term.sci.k1,films,real science,The real Skynet,1969,,,,,Terminator,"Britain launched a military satellite network called Skynet in 1969, fifteen years before the film. It is still in service and has not shown any ambition.",,draft
+films:term.sci.k2,films,real science,A robot that melts,2023,,,,,Terminator,"Researchers made a tiny gallium figure that melts, flows through the bars of a cage and is cast again. The video was a deliberate nod to the film. It needs strong magnets, and somebody else to reshape it.",,draft
+films:mcu,films,series,Marvel (MCU),2008,2026,,,,Marvel (MCU),"Set in our own calendar, usually a year or two ahead of release. Marvel publishes an official order, but guides differ by a year on some films, and Avengers: Doomsday gives no date.",,draft
+films:mcu.ton,films,character,Tony Stark,,,,,,Marvel (MCU),,,draft
+films:mcu.ste,films,character,Steve Rogers,,,,,,Marvel (MCU),,,draft
+films:mcu.pgy,films,character,Peggy Carter,,,,,,Marvel (MCU),,,draft
+films:mcu.buc,films,character,Bucky,,,,,,Marvel (MCU),,,draft
+films:mcu.sam,films,character,Sam Wilson,,,,,,Marvel (MCU),,,draft
+films:mcu.nat,films,character,Natasha,,,,,,Marvel (MCU),,,draft
+films:mcu.cli,films,character,Clint,,,,,,Marvel (MCU),,,draft
+films:mcu.bru,films,character,Bruce Banner,,,,,,Marvel (MCU),,,draft
+films:mcu.thr,films,character,Thor,,,,,,Marvel (MCU),,,draft
+films:mcu.lok,films,character,Loki,,,,,,Marvel (MCU),,,draft
+films:mcu.fur,films,character,Nick Fury,,,,,,Marvel (MCU),,,draft
+films:mcu.wan,films,character,Wanda,,,,,,Marvel (MCU),,,draft
+films:mcu.vis,films,character,Vision,,,,,,Marvel (MCU),,,draft
+films:mcu.pet,films,character,Peter Parker,,,,,,Marvel (MCU),,,draft
+films:mcu.mj,films,character,MJ,,,,,,Marvel (MCU),,,draft
+films:mcu.str,films,character,Doctor Strange,,,,,,Marvel (MCU),,,draft
+films:mcu.scl,films,character,Scott Lang,,,,,,Marvel (MCU),,,draft
+films:mcu.hop,films,character,Hope,,,,,,Marvel (MCU),,,draft
+films:mcu.tch,films,character,T’Challa,,,,,,Marvel (MCU),,,draft
+films:mcu.shu,films,character,Shuri,,,,,,Marvel (MCU),,,draft
+films:mcu.car,films,character,Carol Danvers,,,,,,Marvel (MCU),,,draft
+films:mcu.kam,films,character,Kamala Khan,,,,,,Marvel (MCU),,,draft
+films:mcu.mon,films,character,Monica,,,,,,Marvel (MCU),,,draft
+films:mcu.qui,films,character,Peter Quill,,,,,,Marvel (MCU),,,draft
+films:mcu.gam,films,character,Gamora,,,,,,Marvel (MCU),,,draft
+films:mcu.neb,films,character,Nebula,,,,,,Marvel (MCU),,,draft
+films:mcu.roc,films,character,Rocket,,,,,,Marvel (MCU),,,draft
+films:mcu.tha,films,character,Thanos,,,,,,Marvel (MCU),,,draft
+films:mcu.yel,films,character,Yelena,,,,,,Marvel (MCU),,,draft
+films:mcu.sha,films,character,Shang-Chi,,,,,,Marvel (MCU),,,draft
+films:mcu.ser,films,character,Sersi,,,,,,Marvel (MCU),,,draft
+films:mcu.kan,films,character,Kang,,,,,,Marvel (MCU),,,draft
+films:mcu.aga,films,character,Agatha,,,,,,Marvel (MCU),,,draft
+films:mcu.wad,films,character,Deadpool,,,,,,Marvel (MCU),,,draft
+films:mcu.log,films,character,Logan,,,,,,Marvel (MCU),,,draft
+films:mcu.ree,films,character,Reed Richards,,,,,,Marvel (MCU),,,draft
+films:mcu.sue,films,character,Sue Storm,,,,,,Marvel (MCU),,,draft
+films:mcu.doo,films,character,Doctor Doom,,,,,,Marvel (MCU),,,draft
+films:mcu.jea,films,character,Jean Grey,,,,,,Marvel (MCU),,,draft
+films:mcu.mat,films,character,Matt Murdock,,,,,,Marvel (MCU),,,draft
+films:mcu/m5,films,film,Captain America: The First Avenger,2011,2011,,,story year 1942,Marvel (MCU),"A sickly young man is turned into a super soldier, and ends the war by giving up his own time.",,draft
+films:mcu/m21,films,film,Captain Marvel,2019,2019,,,story year 1995,Marvel (MCU),A soldier with no memory finds out she has been fighting for the wrong side.,,draft
+films:mcu/m1,films,film,Iron Man,2008,2008,,,story year 2010,Marvel (MCU),An arms dealer is captured with his own weapons and builds a way out.,,draft
+films:mcu/m3,films,film,Iron Man 2,2010,2010,,,story year 2011,Marvel (MCU),"Tony’s fame catches up with him, and the reactor keeping him alive is poisoning him.",,draft
+films:mcu/m2,films,film,The Incredible Hulk,2008,2008,,,story year 2011,Marvel (MCU),A scientist on the run tries to cure himself of the monster he becomes.,,draft
+films:mcu/m4,films,film,Thor,2011,2011,,,story year 2011,Marvel (MCU),An arrogant prince is thrown out of heaven until he learns humility.,,draft
+films:mcu/m6,films,film,The Avengers,2012,2012,,,story year 2012,Marvel (MCU),Six people who cannot stand each other have to save New York.,,draft
+films:mcu/m7,films,film,Iron Man 3,2013,2013,,,story year 2013,Marvel (MCU),Tony cannot sleep. A terrorist blows up his house.,,draft
+films:mcu/m8,films,film,Thor: The Dark World,2013,2013,,,story year 2013,Marvel (MCU),An old enemy wants to put out the lights of the whole universe.,,draft
+films:mcu/m9,films,film,Captain America: The Winter Soldier,2014,2014,,,story year 2014,Marvel (MCU),A spy thriller in which the agency Steve works for turns out to be the enemy.,,draft
+films:mcu/m10,films,film,Guardians of the Galaxy,2014,2014,,,story year 2014,Marvel (MCU),Five criminals accidentally become a family.,,draft
+films:mcu/m15,films,film,Guardians of the Galaxy Vol. 2,2017,2017,,,story year 2014,Marvel (MCU),"Quill finds his real father, who is a planet.",,draft
+films:mcu/m11,films,film,Avengers: Age of Ultron,2015,2015,,,story year 2015,Marvel (MCU),"Tony tries to build peace, and builds the opposite.",,draft
+films:mcu/m12,films,film,Ant-Man,2015,2015,,,story year 2015,Marvel (MCU),A burglar is hired to steal a suit that shrinks him.,,draft
+films:mcu/m13,films,film,Captain America: Civil War,2016,2016,,,story year 2016,Marvel (MCU),"The world wants the Avengers under control. They disagree about it, violently.",,draft
+films:mcu/m24,films,film,Black Widow,2021,2021,,,story year 2016,Marvel (MCU),"On the run after Civil War, Natasha goes back for the sister she left behind.",,draft
+films:mcu/m18,films,film,Black Panther,2018,2018,,,story year 2016,Marvel (MCU),A new king learns what his hidden country did to stay hidden.,,draft
+films:mcu/m16,films,film,Spider-Man: Homecoming,2017,2017,,,story year 2017,Marvel (MCU),A fifteen-year-old wants to be an Avenger by next Friday.,,draft
+films:mcu/m14,films,film,Doctor Strange,2016,2016,,,story year 2017,Marvel (MCU),An arrogant surgeon ruins his hands and goes looking for a miracle.,,draft
+films:mcu/m17,films,film,Thor: Ragnarok,2017,2017,,,story year 2017,Marvel (MCU),"Thor loses his hammer, his hair and his planet.",,draft
+films:mcu/m20,films,film,Ant-Man and the Wasp,2018,2018,,,story year 2018,Marvel (MCU),A rescue from the smallest place there is.,,draft
+films:mcu/m19,films,film,Avengers: Infinity War,2018,2018,,,story year 2018,Marvel (MCU),"The villain is the main character, and he wins.",,draft
+films:mcu/m22,films,film,Avengers: Endgame,2019,2019,,,story year 2023,Marvel (MCU),"Five years later, the ones who are left try to undo it.",,draft
+films:mcu/m23,films,film,Spider-Man: Far From Home,2019,2019,,,story year 2024,Marvel (MCU),Peter wants a holiday. Everyone wants the next Iron Man.,,draft
+films:mcu/m25,films,film,Shang-Chi and the Legend of the Ten Rings,2021,2021,,,story year 2024,Marvel (MCU),A parking attendant is the son of a thousand-year-old warlord.,,draft
+films:mcu/m26,films,film,Eternals,2021,2021,,,story year 2024,Marvel (MCU),"Immortals have watched over humans for 7,000 years. They have been lied to about why.",,draft
+films:mcu/m27,films,film,Spider-Man: No Way Home,2021,2021,,,story year 2025,Marvel (MCU),"One spell goes wrong, and villains and heroes from older films fall through.",,draft
+films:mcu/m28,films,film,Doctor Strange in the Multiverse of Madness,2022,2022,,,story year 2025,Marvel (MCU),A girl who can cross universes is hunted by someone who used to be a hero.,,draft
+films:mcu/m29,films,film,Thor: Love and Thunder,2022,2022,,,story year 2025,Marvel (MCU),A grieving father sets out to kill every god.,,draft
+films:mcu/m30,films,film,Black Panther: Wakanda Forever,2022,2022,,,story year 2025,Marvel (MCU),A country and a cast mourn their king.,,draft
+films:mcu/m32,films,film,Guardians of the Galaxy Vol. 3,2023,2023,,,story year 2026,Marvel (MCU),"Rocket is dying, and his friends must break into his past to save him.",,draft
+films:mcu/m31,films,film,Ant-Man and the Wasp: Quantumania,2023,2023,,,story year 2026,Marvel (MCU),"A family is dragged into the Quantum Realm, where someone has been waiting.",,draft
+films:mcu/m33,films,film,The Marvels,2023,2023,,,story year 2026,Marvel (MCU),Three women swap places every time they use their powers.,,draft
+films:mcu/m34,films,film,Deadpool & Wolverine,2024,2024,,,story year 2024,Marvel (MCU),A loudmouth from the old X-Men films tries to stop his universe being switched off.,,draft
+films:mcu/m35,films,film,Captain America: Brave New World,2025,2025,,,story year 2027,Marvel (MCU),Sam’s first film with the shield. The president has a secret.,,draft
+films:mcu/m36,films,film,Thunderbolts*,2025,2025,,,story year 2027,Marvel (MCU),A group of assassins sent to kill each other decide not to.,,draft
+films:mcu/m37,films,film,The Fantastic Four: First Steps,2025,2025,,,story year 1964,Marvel (MCU),"A family of explorers protects a bright, retro 1960s Earth that is not ours.",,draft
+films:mcu/m38,films,film,Spider-Man: Brand New Day,2026,2026,,,story year 2028,Marvel (MCU),"Four years on, everyone loves Spider-Man and nobody knows Peter Parker.",,draft
+films:mcu/m39,films,film,Avengers: Doomsday,2026,2026,,,story year 2028,Marvel (MCU),"Three universes are left, and they are falling into each other.",,draft
+films:mcu/wv,films,series or show,WandaVision,2021,2021,,,story year 2023,Marvel (MCU),Wanda and a living Vision are the stars of a sitcom. Something is very wrong.,,draft
+films:mcu/fws,films,series or show,The Falcon and the Winter Soldier,2021,2021,,,story year 2024,Marvel (MCU),Sam gave the shield away. The government gave it to someone else.,,draft
+films:mcu/lok,films,series or show,Loki,2021,2021,,,story year 2023,Marvel (MCU),The Loki who escaped during Endgame is arrested by the people who manage time.,,draft
+films:mcu/msm,films,series or show,Ms. Marvel,2022,2022,,,story year 2025,Marvel (MCU),A Jersey City teenager who loves the Avengers gets powers of her own.,,draft
+films:mcu/agb,films,series or show,Agatha All Along,2024,2024,,,story year 2026,Marvel (MCU),Agatha escapes Wanda’s spell and walks the Witches’ Road.,,draft
+films:mcu/dba,films,series or show,Daredevil: Born Again,2025,2025,,,story year 2027,Marvel (MCU),"Matt Murdock gives up the mask, and his worst enemy becomes mayor.",,draft
+films:mcu.sci.v1,films,real science,Einstein-Rosen bridge,1935,,,,,Marvel (MCU),"Albert Einstein and Nathan Rosen described a mathematical bridge joining two parts of space, now called a wormhole. The film uses their name for how Thor arrives. Nobody has ever found one.",,draft
+films:mcu.sci.v2,films,real science,Many worlds,1957,,,,,Marvel (MCU),"Hugh Everett proposed that every quantum event really has all its outcomes, each in its own branch. It is a serious idea in physics. Travelling between branches is not.",,draft
+films:mcu.sci.v3,films,real science,The army’s Iron Man suit,2013,,,,,Marvel (MCU),"US Special Operations Command began work on a powered armoured suit and openly nicknamed it the Iron Man suit. In 2019 it said the full suit was not feasible. Power was one of the hard parts, as Tony would tell you.",,draft
+films:bladerunner,films,series,Blade Runner,1982,2026,,,,Blade Runner,"Set in our own calendar, so these dates are exact. The first film’s future is already our past.",,draft
+films:bladerunner.dec,films,character,Deckard,,,,,,Blade Runner,,,draft
+films:bladerunner.rac,films,character,Rachael,,,,,,Blade Runner,,,draft
+films:bladerunner.roy,films,character,Roy Batty,,,,,,Blade Runner,,,draft
+films:bladerunner.pri,films,character,Pris,,,,,,Blade Runner,,,draft
+films:bladerunner.tyr,films,character,Tyrell,,,,,,Blade Runner,,,draft
+films:bladerunner.gaf,films,character,Gaff,,,,,,Blade Runner,,,draft
+films:bladerunner.k,films,character,K,,,,,,Blade Runner,,,draft
+films:bladerunner.joi,films,character,Joi,,,,,,Blade Runner,,,draft
+films:bladerunner.luv,films,character,Luv,,,,,,Blade Runner,,,draft
+films:bladerunner.wal,films,character,Niander Wallace,,,,,,Blade Runner,,,draft
+films:bladerunner.sap,films,character,Sapper Morton,,,,,,Blade Runner,,,draft
+films:bladerunner.fre,films,character,Freysa,,,,,,Blade Runner,,,draft
+films:bladerunner.ste,films,character,Ana Stelline,,,,,,Blade Runner,,,draft
+films:bladerunner.jos,films,character,Lt Joshi,,,,,,Blade Runner,,,draft
+films:bladerunner.igg,films,character,Iggy,,,,,,Blade Runner,,,draft
+films:bladerunner.tri,films,character,Trixie,,,,,,Blade Runner,,,draft
+films:bladerunner.ell,films,character,Elle,,,,,,Blade Runner,,,draft
+films:bladerunner.olw,films,character,Olwen,,,,,,Blade Runner,,,draft
+films:bladerunner.cor,films,character,Cora,,,,,,Blade Runner,,,draft
+films:bladerunner.mar,films,character,Marek,,,,,,Blade Runner,,,draft
+films:bladerunner/b1,films,film,Blade Runner,1982,1982,,,story year 2019,Blade Runner,"In a rain-soaked Los Angeles, a tired policeman hunts four artificial humans who have come home to ask their maker for more time.",,draft
+films:bladerunner/b2,films,film,Blade Runner 2049,2017,2017,,,story year 2049,Blade Runner,"Thirty years later a replicant policeman finds a secret that could start a war, and starts to hope it is about him.",,draft
+films:bladerunner/bbo,films,film,Black Out 2022,2017,2017,,,story year 2022,Blade Runner,"Animated short, three years after the first film.",,draft
+films:bladerunner/bbl,films,series or show,Black Lotus,2021,2021,,,story year 2032,Blade Runner,Animated series set ten years after the blackout.,,draft
+films:bladerunner/bnd,films,film,2036: Nexus Dawn,2017,2017,,,story year 2036,Blade Runner,Short film. Wallace asks the lawmakers for permission.,,draft
+films:bladerunner/bnr,films,film,2048: Nowhere to Run,2017,2017,,,story year 2048,Blade Runner,"Short film, set a year before 2049.",,draft
+films:bladerunner/b99,films,series or show,Blade Runner 2099,2026,2026,,,story year 2099,Blade Runner,"Eight-part series, fifty years after the second film. Replicants now run the world, and humans hide among them.",,draft
+films:bladerunner.sci.r1,films,real science,The Turing test,1950,,,,,Blade Runner,Alan Turing asked whether a machine could pass for a person in conversation. The film’s interview turns that round: it looks for the feelings a machine would lack.,,draft
+films:bladerunner.sci.r2,films,real science,Splicing genes,1973,,,,,Blade Runner,Herbert Boyer and Stanley Cohen showed that DNA from one organism could be cut out and copied inside another. Nine years later the film imagined whole people made to order.,,draft
+films:bladerunner.sci.r3,films,real science,A cell with a made genome,2010,,,,,Blade Runner,"Craig Venter’s team put a genome built from chemicals into a bacterium, and it lived and multiplied. It is designed life, at the scale of one cell.",,draft
+films:bladerunner.sci.r4,films,real science,AI you can chat to,2022,,,,,Blade Runner,"ChatGPT opened to the public in November 2022, five years after the film and twenty-seven years before its story. Whether Joi feels anything is the question people now ask about real ones.",,draft
+films:apes,films,series,Planet of the Apes,1968,2024,,,,Planet of the Apes,Two separate histories on our calendar. The original films loop from 3978 back to 1973. The newer ones start again with a virus and never quite join up. Kingdom is about 300 years after War.,,draft
+films:apes.tay,films,character,Taylor,,,,,,Planet of the Apes,,,draft
+films:apes.zir,films,character,Zira,,,,,,Planet of the Apes,,,draft
+films:apes.cor,films,character,Cornelius,,,,,,Planet of the Apes,,,draft
+films:apes.zai,films,character,Dr Zaius,,,,,,Planet of the Apes,,,draft
+films:apes.cao,films,character,Caesar (original),,,,,,Planet of the Apes,,,draft
+films:apes.cae,films,character,Caesar,,,,,,Planet of the Apes,,,draft
+films:apes.wil,films,character,Will,,,,,,Planet of the Apes,,,draft
+films:apes.kob,films,character,Koba,,,,,,Planet of the Apes,,,draft
+films:apes.mau,films,character,Maurice,,,,,,Planet of the Apes,,,draft
+films:apes.col,films,character,The Colonel,,,,,,Planet of the Apes,,,draft
+films:apes.noa,films,character,Noa,,,,,,Planet of the Apes,,,draft
+films:apes.mae,films,character,Mae,,,,,,Planet of the Apes,,,draft
+films:apes.pro,films,character,Proximus,,,,,,Planet of the Apes,,,draft
+films:apes/z1,films,film,Planet of the Apes,1968,1968,,,story year 3978,Planet of the Apes,An astronaut lands on a world where apes talk and humans do not.,,draft
+films:apes/z2,films,film,Beneath the Planet of the Apes,1970,1970,,,story year 3978,Planet of the Apes,Mutated humans under New York worship a bomb.,,draft
+films:apes/z3,films,film,Escape from the Planet of the Apes,1971,1971,,,story year 1973,Planet of the Apes,"Three apes in space suits land in the ocean, in our time.",,draft
+films:apes/z4,films,film,Conquest of the Planet of the Apes,1972,1972,,,story year 1991,Planet of the Apes,"Apes are slaves, until Zira’s son grows up.",,draft
+films:apes/z5,films,film,Battle for the Planet of the Apes,1973,1973,,,story year 2003,Planet of the Apes,"After the bombs, can the two sides live together?",,draft
+films:apes/z6,films,film,Rise of the Planet of the Apes,2011,2011,,,story year 2016,Planet of the Apes,A cure for Alzheimer’s makes apes clever and people ill.,,draft
+films:apes/z7,films,film,Dawn of the Planet of the Apes,2014,2014,,,story year 2026,Planet of the Apes,"Ten winters later, two peoples who could share a city do not.",,draft
+films:apes/z8,films,film,War for the Planet of the Apes,2017,2017,,,story year 2028,Planet of the Apes,Caesar goes looking for revenge.,,draft
+films:apes/z9,films,film,Kingdom of the Planet of the Apes,2024,2024,,,story year 2328,Planet of the Apes,Caesar’s name is now used to justify the opposite of what he said.,,draft
+films:apes.sci.j1,films,real science,Washoe learns to sign,1966,,,,,Planet of the Apes,"A young chimpanzee called Washoe began learning American Sign Language from two researchers in Nevada, and picked up more than a hundred signs. The film came out two years later. Scientists still argue about how much of it was language.",,draft
+films:alien,films,series,Alien,1979,2025,,,,Alien,"Set in our calendar. The studio’s material gives the years. Predator: Badlands does not state its date, so it is placed roughly.",,draft
+films:alien.rip,films,character,Ripley,,,,,,Alien,,,draft
+films:alien.xen,films,character,The alien,,,,,,Alien,,,draft
+films:alien.wey,films,character,The Company,,,,,,Alien,,,draft
+films:alien.dav,films,character,David,,,,,,Alien,,,draft
+films:alien.shw,films,character,Elizabeth Shaw,,,,,,Alien,,,draft
+films:alien.dan,films,character,Daniels,,,,,,Alien,,,draft
+films:alien.ash,films,character,Ash,,,,,,Alien,,,draft
+films:alien.rai,films,character,Rain,,,,,,Alien,,,draft
+films:alien.and,films,character,Andy,,,,,,Alien,,,draft
+films:alien.newt,films,character,Newt,,,,,,Alien,,,draft
+films:alien.hic,films,character,Hicks,,,,,,Alien,,,draft
+films:alien.bis,films,character,Bishop,,,,,,Alien,,,draft
+films:alien.cal,films,character,Call,,,,,,Alien,,,draft
+films:alien.wen,films,character,Wendy,,,,,,Alien,,,draft
+films:alien.boy,films,character,Boy Kavalier,,,,,,Alien,,,draft
+films:alien.nar,films,character,Naru,,,,,,Alien,,,draft
+films:alien.dut,films,character,Dutch,,,,,,Alien,,,draft
+films:alien.pre,films,character,The Predator,,,,,,Alien,,,draft
+films:alien.lex,films,character,Lex,,,,,,Alien,,,draft
+films:alien.dek,films,character,Dek,,,,,,Alien,,,draft
+films:alien.thi,films,character,Thia,,,,,,Alien,,,draft
+films:alien/a1,films,film,Prometheus,2012,2012,,,story year 2093,Alien,Scientists follow a star map to meet the beings who made us. They made something else as well.,,draft
+films:alien/a2,films,film,Alien: Covenant,2017,2017,,,story year 2104,Alien,"A colony ship answers a signal and finds David, ten years on.",,draft
+films:alien/a3,films,film,Alien,1979,1979,,,story year 2122,Alien,Seven tired workers wake up early. Somebody at head office wanted them to.,,draft
+films:alien/a4,films,film,Alien: Romulus,2024,2024,,,story year 2142,Alien,Young miners break into an abandoned station to steal a way out. It was abandoned for a reason.,,draft
+films:alien/a5,films,film,Aliens,1986,1986,,,story year 2179,Alien,"Ripley goes back, with soldiers. There are many more of them now.",,draft
+films:alien/a6,films,film,Alien 3,1992,1992,,,story year 2179,Alien,The escape pod crashes on a prison planet. Only Ripley survives.,,draft
+films:alien/a7,films,film,Alien Resurrection,1997,1997,,,story year 2381,Alien,"Two hundred years later, the army clones Ripley to get at what was inside her.",,draft
+films:alien/aea,films,series or show,Alien: Earth,2025,2025,,,story year 2120,Alien,"A ship full of specimens crashes into a city, two years before Alien.",,draft
+films:alien/pry,films,film,Prey,2022,2022,,,story year 1719,Alien,A young Comanche woman hunts something that is hunting her people.,,draft
+films:alien/prd,films,film,Predator,1987,1987,,,story year 1987,Alien,A squad of the toughest men alive is picked off in the jungle.,,draft
+films:alien/avp,films,film,Alien vs. Predator,2004,2004,,,story year 2004,Alien,A pyramid under the ice turns out to be a hunting ground.,,draft
+films:alien/bad,films,film,Predator: Badlands,2025,2025,,,story year 2400,Alien,A young outcast Predator is the hero for once.,,draft
+films:alien/kok,films,film,Predator: Killer of Killers,2025,2025,,,story year 841,Alien,"A Viking, a ninja and a fighter pilot each beat a hunter, and win a terrible prize.",,draft
+films:alien/pr2,films,film,Predator 2,1990,1990,,,story year 1997,Alien,"The hunter comes to a boiling, violent Los Angeles.",,draft
+films:alien/avr,films,film,Aliens vs. Predator: Requiem,2007,2007,,,story year 2004,Alien,A creature that is half alien and half Predator lands in small-town America.,,draft
+films:alien/prs,films,film,Predators,2010,2010,,,story year 2010,Alien,Eight dangerous strangers wake up in free fall over a jungle.,,draft
+films:alien/tpr,films,film,The Predator,2018,2018,,,story year 2018,Alien,Predators have started improving themselves.,,draft
+films:alien.sci.x1,films,real science,A lifting exoskeleton,1965,,,,,Alien,"General Electric began work on Hardiman, a powered suit meant to let one person lift 680 kg. It never worked properly, because it moved too violently to be worn. Working lifting suits are now used in some factories.",,draft
+films:avatar,films,series,Avatar,2009,2025,,,,Avatar,"Set in our calendar. The first film’s year is on screen, and the next two take place about sixteen years later.",,draft
+films:avatar.jak,films,character,Jake Sully,,,,,,Avatar,,,draft
+films:avatar.ney,films,character,Neytiri,,,,,,Avatar,,,draft
+films:avatar.qua,films,character,Quaritch,,,,,,Avatar,,,draft
+films:avatar.grc,films,character,Grace,,,,,,Avatar,,,draft
+films:avatar.loa,films,character,Lo’ak,,,,,,Avatar,,,draft
+films:avatar.kri,films,character,Kiri,,,,,,Avatar,,,draft
+films:avatar.spi,films,character,Spider,,,,,,Avatar,,,draft
+films:avatar.nte,films,character,Neteyam,,,,,,Avatar,,,draft
+films:avatar.var,films,character,Varang,,,,,,Avatar,,,draft
+films:avatar/p1,films,film,Avatar,2009,2009,,,story year 2154,Avatar,"A soldier who cannot walk is given a new body, on a world his employers want to dig up.",,draft
+films:avatar/p2,films,film,Avatar: The Way of Water,2022,2022,,,story year 2170,Avatar,"The humans are back, and so is a copy of Quaritch.",,draft
+films:avatar/p3,films,film,Avatar: Fire and Ash,2025,2025,,,story year 2170,Avatar,For the first time the enemy is Na’vi too.,,draft
+films:avatar.sci.o1,films,real science,Moving things by thought,2004,,,,,Avatar,"In the first BrainGate trial, a paralysed man moved a cursor using a sensor in his brain. Later volunteers have controlled robot arms. A whole second body is still far off.",,draft
+films:jurassic,films,series,Jurassic Park,1993,2025,,,,Jurassic Park,"Set in our calendar, each film roughly in its release year. Rebirth takes place five years after Dominion, in 2027.",,draft
+films:jurassic.gra,films,character,Alan Grant,,,,,,Jurassic Park,,,draft
+films:jurassic.ell,films,character,Ellie Sattler,,,,,,Jurassic Park,,,draft
+films:jurassic.mal,films,character,Ian Malcolm,,,,,,Jurassic Park,,,draft
+films:jurassic.ham,films,character,John Hammond,,,,,,Jurassic Park,,,draft
+films:jurassic.ned,films,character,Dennis Nedry,,,,,,Jurassic Park,,,draft
+films:jurassic.wu,films,character,Dr Wu,,,,,,Jurassic Park,,,draft
+films:jurassic.rex,films,character,The T. rex,,,,,,Jurassic Park,,,draft
+films:jurassic.owe,films,character,Owen,,,,,,Jurassic Park,,,draft
+films:jurassic.cla,films,character,Claire,,,,,,Jurassic Park,,,draft
+films:jurassic.blu,films,character,Blue,,,,,,Jurassic Park,,,draft
+films:jurassic.mai,films,character,Maisie,,,,,,Jurassic Park,,,draft
+films:jurassic.dod,films,character,Lewis Dodgson,,,,,,Jurassic Park,,,draft
+films:jurassic.zor,films,character,Zora,,,,,,Jurassic Park,,,draft
+films:jurassic.loo,films,character,Henry Loomis,,,,,,Jurassic Park,,,draft
+films:jurassic.lud,films,character,Peter Ludlow,,,,,,Jurassic Park,,,draft
+films:jurassic/jp1,films,film,Jurassic Park,1993,1993,,,story year 1993,Jurassic Park,A rich man brings back dinosaurs and invites a few experts to approve. It takes one weekend.,,draft
+films:jurassic/jp2,films,film,The Lost World,1997,1997,,,story year 1997,Jurassic Park,There was a second island all along.,,draft
+films:jurassic/jp3,films,film,Jurassic Park III,2001,2001,,,story year 2001,Jurassic Park,Grant is tricked into going back.,,draft
+films:jurassic/jp4,films,film,Jurassic World,2015,2015,,,story year 2015,Jurassic Park,"The park finally opened, and visitors got bored. So they made something new.",,draft
+films:jurassic/jp5,films,film,Jurassic World: Fallen Kingdom,2018,2018,,,story year 2018,Jurassic Park,The island is about to explode. Are they worth saving?,,draft
+films:jurassic/jp6,films,film,Jurassic World: Dominion,2022,2022,,,story year 2022,Jurassic Park,"Dinosaurs live everywhere now, and the locusts are worse.",,draft
+films:jurassic/jp7,films,film,Jurassic World Rebirth,2025,2025,,,story year 2027,Jurassic Park,"The dinosaurs are dying out again, except near the equator. A drug company needs three of them.",,draft
+films:jurassic.sci.y1,films,real science,DNA from an extinct animal,1984,,,,,Jurassic Park,"Scientists read a scrap of DNA from a museum skin of a quagga, a kind of zebra that died out in 1883. It showed that old DNA can survive. The oldest found so far is about two million years old, and dinosaurs died out 66 million years ago.",,draft
+films:jurassic.sci.y2,films,real science,The “dire wolf” pups,2025,,,,,Jurassic Park,"A company announced three wolf pups with a handful of genes edited to match the extinct dire wolf. Many scientists point out that they are altered grey wolves, which is close to what Dr Wu says about his dinosaurs.",,draft
+films:tron,films,series,Tron,1982,2025,,,,Tron,"Set in our calendar, each film in its release year. Time runs much faster inside the Grid, so twenty years outside feels like centuries to Kevin Flynn.",,draft
+films:tron.fly,films,character,Kevin Flynn,,,,,,Tron,,,draft
+films:tron.trn,films,character,Tron,,,,,,Tron,,,draft
+films:tron.mcp,films,character,Master Control,,,,,,Tron,,,draft
+films:tron.sam,films,character,Sam Flynn,,,,,,Tron,,,draft
+films:tron.quo,films,character,Quorra,,,,,,Tron,,,draft
+films:tron.clu,films,character,Clu,,,,,,Tron,,,draft
+films:tron.are,films,character,Ares,,,,,,Tron,,,draft
+films:tron.eve,films,character,Eve Kim,,,,,,Tron,,,draft
+films:tron.jul,films,character,Julian Dillinger,,,,,,Tron,,,draft
+films:tron.ath,films,character,Athena,,,,,,Tron,,,draft
+films:tron/tr1,films,film,Tron,1982,1982,,,story year 1982,Tron,"A programmer is pulled inside the computer, where his programs look like people.",,draft
+films:tron/tr2,films,film,Tron: Legacy,2010,2010,,,story year 2010,Tron,"Flynn’s son goes looking for him, twenty-one years after he vanished.",,draft
+films:tron/tr3,films,film,Tron: Ares,2025,2025,,,story year 2025,Tron,Programs can be printed into the real world. They last for twenty-nine minutes.,,draft
+films:tron.sci.l1,films,real science,The first 3D printer,1984,,,,,Tron,"Chuck Hull filed his patent for building solid objects layer by layer with light, two years after Tron showed a laser taking an object apart into data. Printers now make house walls and body parts, though not soldiers.",,draft
+films:trek,films,series,Star Trek,1966,2016,,,,Star Trek,"Uses our calendar. Years follow the official chronology, which was partly worked out after the fact. The 2009 film starts a second timeline when a ship arrives in 2233.",,draft
+films:trek.kir,films,character,Kirk,,,,,,Star Trek,,,draft
+films:trek.spo,films,character,Spock,,,,,,Star Trek,,,draft
+films:trek.mcc,films,character,McCoy,,,,,,Star Trek,,,draft
+films:trek.kha,films,character,Khan,,,,,,Star Trek,,,draft
+films:trek.pic,films,character,Picard,,,,,,Star Trek,,,draft
+films:trek.dat,films,character,Data,,,,,,Star Trek,,,draft
+films:trek.rik,films,character,Riker,,,,,,Star Trek,,,draft
+films:trek.wor,films,character,Worf,,,,,,Star Trek,,,draft
+films:trek.bor,films,character,The Borg,,,,,,Star Trek,,,draft
+films:trek.coc,films,character,Zefram Cochrane,,,,,,Star Trek,,,draft
+films:trek.kk,films,character,Kirk (new),,,,,,Star Trek,,,draft
+films:trek.ks,films,character,Spock (new),,,,,,Star Trek,,,draft
+films:trek.uhu,films,character,Uhura (new),,,,,,Star Trek,,,draft
+films:trek.ner,films,character,Nero,,,,,,Star Trek,,,draft
+films:trek.sis,films,character,Sisko,,,,,,Star Trek,,,draft
+films:trek.arc,films,character,Archer,,,,,,Star Trek,,,draft
+films:trek.q,films,character,Q,,,,,,Star Trek,,,draft
+films:trek.shi,films,character,Shinzon,,,,,,Star Trek,,,draft
+films:trek/s1,films,film,Star Trek: The Motion Picture,1979,1979,,,story year 2273,Star Trek,"Something vast is coming to Earth, looking for its maker.",,draft
+films:trek/s2,films,film,Star Trek II: The Wrath of Khan,1982,1982,,,story year 2285,Star Trek,An old enemy has had fifteen years to think about Kirk.,,draft
+films:trek/s3,films,film,Star Trek III: The Search for Spock,1984,1984,,,story year 2285,Star Trek,They steal their own ship to bring him home.,,draft
+films:trek/s4,films,film,Star Trek IV: The Voyage Home,1986,1986,,,story year 2286,Star Trek,"To save the future they need two whales, and those died out long ago.",,draft
+films:trek/s5,films,film,Star Trek V: The Final Frontier,1989,1989,,,story year 2287,Star Trek,A Vulcan mystic hijacks the ship to go and meet God.,,draft
+films:trek/s6,films,film,Star Trek VI: The Undiscovered Country,1991,1991,,,story year 2293,Star Trek,"Peace with the Klingons is possible, and some people cannot bear it.",,draft
+films:trek/s7,films,film,Star Trek Generations,1994,1994,,,story year 2371,Star Trek,Two captains meet in a place outside time.,,draft
+films:trek/s8,films,film,Star Trek: First Contact,1996,1996,,,story year 2373,Star Trek,The Borg go back to stop humanity’s best day.,,draft
+films:trek/s9,films,film,Star Trek: Insurrection,1998,1998,,,story year 2375,Star Trek,Starfleet wants to move 600 people off a planet that keeps them young.,,draft
+films:trek/s10,films,film,Star Trek: Nemesis,2002,2002,,,story year 2379,Star Trek,Picard’s younger clone wants his blood.,,draft
+films:trek/s11,films,film,Star Trek,2009,2009,,,story year 2258,Star Trek,A ship from the future rewrites Kirk’s life on the day he is born.,,draft
+films:trek/s12,films,film,Star Trek Into Darkness,2013,2013,,,story year 2259,Star Trek,A terrorist is not who he says he is.,,draft
+films:trek/s13,films,film,Star Trek Beyond,2016,2016,,,story year 2263,Star Trek,The crew is split up on an unknown planet.,,draft
+films:trek/to,films,series or show,The Original Series,1966,1966,,,story year 2266,Star Trek,Three years of a five-year mission.,,draft
+films:trek/tn,films,series or show,The Next Generation,1987,1987,,,story year 2364,Star Trek,Seven years with Captain Picard.,,draft
+films:trek/ds,films,series or show,Deep Space Nine,1993,1993,,,story year 2369,Star Trek,"A station beside a wormhole, and then a war.",,draft
+films:trek/en,films,series or show,Enterprise,2001,2001,,,story year 2151,Star Trek,"The first deep-space crew, a century before Kirk.",,draft
+films:trek.sci.h1,films,real science,A shuttle named Enterprise,1976,,,,,Star Trek,NASA’s first space shuttle was going to be called Constitution. After a huge letter-writing campaign by fans it was named Enterprise. It was a test craft and never reached space.,,draft
+films:trek.sci.h2,films,real science,Warp drive on paper,1994,,,,,Star Trek,Physicist and Star Trek fan Miguel Alcubierre showed that Einstein’s equations allow a ship to ride a bubble of squeezed space. It would need a form of energy nobody has found.,,draft
+films:trek.sci.h3,films,real science,The StarTAC flip phone,1996,,,,,Star Trek,"Motorola’s first clamshell phone took cues from the show’s flip-open communicators, and its name does little to hide it. The popular claim that Star Trek inspired the very first mobile phone is shakier: its inventor later took that back.",,draft
+films:trek.sci.h4,films,real science,The Tricorder prize,2017,,,,,Star Trek,A competition named after the show’s hand-held scanner paid millions for a home kit that can diagnose a range of conditions. The winning team was led by an emergency doctor and his family.,,draft
+films:matrix,films,series,The Matrix,1999,2021,,,,The Matrix,"An estimate from inside the film. People think it is 1999, and Morpheus says that it is closer to 2199. The second film reveals that the cycle has already run five times, so some fans put it near 2699.",,draft
+films:matrix.neo,films,character,Neo,,,,,,The Matrix,,,draft
+films:matrix.tri,films,character,Trinity,,,,,,The Matrix,,,draft
+films:matrix.mor,films,character,Morpheus,,,,,,The Matrix,,,draft
+films:matrix.smi,films,character,Agent Smith,,,,,,The Matrix,,,draft
+films:matrix.ora,films,character,The Oracle,,,,,,The Matrix,,,draft
+films:matrix.arch,films,character,The Architect,,,,,,The Matrix,,,draft
+films:matrix.cyp,films,character,Cypher,,,,,,The Matrix,,,draft
+films:matrix.nio,films,character,Niobe,,,,,,The Matrix,,,draft
+films:matrix.ana,films,character,The Analyst,,,,,,The Matrix,,,draft
+films:matrix.bug,films,character,Bugs,,,,,,The Matrix,,,draft
+films:matrix.mach,films,character,The machines,,,,,,The Matrix,,,draft
+films:matrix/x1,films,film,The Matrix,1999,1999,,,story year 2199,The Matrix,"An office worker is offered the truth, and it is not good news.",,draft
+films:matrix/x2,films,film,The Matrix Reloaded,2003,2003,,,story year 2199,The Matrix,The prophecy has fine print.,,draft
+films:matrix/x3,films,film,The Matrix Revolutions,2003,2003,,,story year 2199,The Matrix,The machines are at the gates of the last human city.,,draft
+films:matrix/x4,films,film,The Matrix Resurrections,2021,2021,,,story year 2260,The Matrix,Neo is a famous game designer. His best-known game is called The Matrix.,,draft
+films:matrix/ani,films,film,The Second Renaissance,2003,2003,,,story year 2090,The Matrix,"Two animated shorts, from The Animatrix, on how the war began.",,draft
+films:matrix.sci.n1,films,real science,The simulation argument,2003,,,,,The Matrix,"Philosopher Nick Bostrom argued that if advanced civilisations ever run many realistic simulations of people, then we are probably in one. It is a serious piece of reasoning, and nobody knows how to test it.",,draft
+films:dune,films,series,Dune,2021,2026,,,,Dune,"An estimate. Dune counts from the founding of the Spacing Guild (AG). Fans who date the start of space travel to about 1960, some 11,200 years before the Guild, get a year near 23,350 AD. Other sums differ by thousands of years.",,draft
+films:dune.pau,films,character,Paul,,,,,,Dune,,,draft
+films:dune.jes,films,character,Jessica,,,,,,Dune,,,draft
+films:dune.let,films,character,Duke Leto,,,,,,Dune,,,draft
+films:dune.dun,films,character,Duncan,,,,,,Dune,,,draft
+films:dune.cha,films,character,Chani,,,,,,Dune,,,draft
+films:dune.sti,films,character,Stilgar,,,,,,Dune,,,draft
+films:dune.bar,films,character,The Baron,,,,,,Dune,,,draft
+films:dune.fey,films,character,Feyd-Rautha,,,,,,Dune,,,draft
+films:dune.emp,films,character,The Emperor,,,,,,Dune,,,draft
+films:dune.moh,films,character,Mother Mohiam,,,,,,Dune,,,draft
+films:dune.iru,films,character,Irulan,,,,,,Dune,,,draft
+films:dune.ali,films,character,Alia,,,,,,Dune,,,draft
+films:dune.scy,films,character,Scytale,,,,,,Dune,,,draft
+films:dune.twi,films,character,The twins,,,,,,Dune,,,draft
+films:dune.val,films,character,Valya,,,,,,Dune,,,draft
+films:dune.tul,films,character,Tula,,,,,,Dune,,,draft
+films:dune.des,films,character,Desmond Hart,,,,,,Dune,,,draft
+films:dune/d1,films,film,Dune: Part One,2021,2021,,,story year 23351,Dune,"A noble family is handed the most valuable planet in the universe. It is a trap, and only a boy and his mother walk out.",,draft
+films:dune/d2,films,film,Dune: Part Two,2024,2024,,,story year 23351,Dune,"Paul tries to win without becoming the messiah he has been set up to be. He wins, and becomes it.",,draft
+films:dune/d3,films,film,Dune: Part Three,2026,2026,,,story year 23370,Dune,"Nineteen years into his reign, Paul is worshipped by billions and trusted by almost no one he loves. (The director has said seventeen years; most accounts of the film say nineteen.)",,draft
+films:dune/dp,films,series or show,Dune: Prophecy,2024,2024,,,story year 13188,Dune,"Two Harkonnen sisters build the Sisterhood that will one day breed Paul. Set 10,148 years before his birth.",,draft
+films:dune.sci.u1,films,real science,Oregon’s moving dunes,1957,,,,,Dune,Frank Herbert went to report on a US government project that planted grass to stop sand dunes swallowing roads in Oregon. It grew into the novel Dune.,,draft
+films:dune.sci.u2,films,real science,Arrakis on Titan,2010,,,,,Dune,The body that names features in space called a plain on Saturn’s moon Titan “Arrakis Planitia”. Titan’s plains are all named after planets in the Dune books.,,draft
+films:dune.sci.u3,films,real science,A working stillsuit idea,2024,,,,,Dune,"Cornell University researchers built a prototype that turns urine into drinking water inside a spacesuit, and credited the Fremen suits as the inspiration.",,draft

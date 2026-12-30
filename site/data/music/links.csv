@@ -1,0 +1,495 @@
+from,to,kind,year,note,source,status
+music:classical,music:opera,grew out of,,,,draft
+music:tango,music:flamenco,grew out of,,,,draft
+music:ragtime,music:spirit,grew out of,,,,draft
+music:ragtime,music:classical,grew out of,,,,draft
+music:blues,music:spirit,grew out of,,,,draft
+music:jazz,music:ragtime,grew out of,,,,draft
+music:jazz,music:blues,grew out of,,,,draft
+music:highlife,music:jazz,grew out of,,,,draft
+music:highlife,music:calypso,grew out of,,,,draft
+music:country,music:blues,grew out of,,,,draft
+music:gospel,music:spirit,grew out of,,,,draft
+music:gospel,music:blues,grew out of,,,,draft
+music:swing,music:jazz,grew out of,,,,draft
+music:filmi,music:hindust,grew out of,,,,draft
+music:mambo,music:son,grew out of,,,,draft
+music:mambo,music:swing,grew out of,,,,draft
+music:bebop,music:swing,grew out of,,,,draft
+music:rnb,music:blues,grew out of,,,,draft
+music:rnb,music:swing,grew out of,,,,draft
+music:rnb,music:gospel,grew out of,,,,draft
+music:chicago,music:blues,grew out of,,,,draft
+music:soukous,music:son,grew out of,,,,draft
+music:soukous,music:highlife,grew out of,,,,draft
+music:rocknroll,music:rnb,grew out of,,,,draft
+music:rocknroll,music:country,grew out of,,,,draft
+music:rocknroll,music:chicago,grew out of,,,,draft
+music:skiffle,music:blues,grew out of,,,,draft
+music:skiffle,music:country,grew out of,,,,draft
+music:soul,music:gospel,grew out of,,,,draft
+music:soul,music:rnb,grew out of,,,,draft
+music:bossa,music:samba,grew out of,,,,draft
+music:bossa,music:jazz,grew out of,,,,draft
+music:motown,music:soul,grew out of,,,,draft
+music:ska,music:calypso,grew out of,,,,draft
+music:ska,music:rnb,grew out of,,,,draft
+music:ska,music:jazz,grew out of,,,,draft
+music:folkrev,music:country,grew out of,,,,draft
+music:folkrev,music:blues,grew out of,,,,draft
+music:beat,music:rocknroll,grew out of,,,,draft
+music:beat,music:skiffle,grew out of,,,,draft
+music:beat,music:motown,grew out of,,,,draft
+music:funk,music:soul,grew out of,,,,draft
+music:funk,music:jazz,grew out of,,,,draft
+music:rocksteady,music:ska,grew out of,,,,draft
+music:rocksteady,music:soul,grew out of,,,,draft
+music:psych,music:beat,grew out of,,,,draft
+music:psych,music:folkrev,grew out of,,,,draft
+music:salsa,music:mambo,grew out of,,,,draft
+music:salsa,music:son,grew out of,,,,draft
+music:tropic,music:bossa,grew out of,,,,draft
+music:tropic,music:psych,grew out of,,,,draft
+music:reggae,music:rocksteady,grew out of,,,,draft
+music:metal,music:psych,grew out of,,,,draft
+music:metal,music:chicago,grew out of,,,,draft
+music:prog,music:psych,grew out of,,,,draft
+music:prog,music:classical,grew out of,,,,draft
+music:kraut,music:psych,grew out of,,,,draft
+music:afrobeat,music:highlife,grew out of,,,,draft
+music:afrobeat,music:funk,grew out of,,,,draft
+music:afrobeat,music:jazz,grew out of,,,,draft
+music:glam,music:beat,grew out of,,,,draft
+music:glam,music:rocknroll,grew out of,,,,draft
+music:dub,music:reggae,grew out of,,,,draft
+music:disco,music:soul,grew out of,,,,draft
+music:disco,music:funk,grew out of,,,,draft
+music:hiphop,music:funk,grew out of,,,,draft
+music:hiphop,music:dub,grew out of,,,,draft
+music:hiphop,music:disco,grew out of,,,,draft
+music:punk,music:glam,grew out of,,,,draft
+music:punk,music:beat,grew out of,,,,draft
+music:mbalax,music:son,grew out of,,,,draft
+music:citypop,music:disco,grew out of,,,,draft
+music:citypop,music:motown,grew out of,,,,draft
+music:postpunk,music:punk,grew out of,,,,draft
+music:postpunk,music:dub,grew out of,,,,draft
+music:postpunk,music:kraut,grew out of,,,,draft
+music:synth,music:kraut,grew out of,,,,draft
+music:synth,music:disco,grew out of,,,,draft
+music:bhangra,music:disco,grew out of,,,,draft
+music:bhangra,music:reggae,grew out of,,,,draft
+music:zouk,music:calypso,grew out of,,,,draft
+music:zouk,music:funk,grew out of,,,,draft
+music:dancehall,music:reggae,grew out of,,,,draft
+music:dancehall,music:dub,grew out of,,,,draft
+music:electro,music:hiphop,grew out of,,,,draft
+music:electro,music:kraut,grew out of,,,,draft
+music:house,music:disco,grew out of,,,,draft
+music:house,music:synth,grew out of,,,,draft
+music:indie,music:postpunk,grew out of,,,,draft
+music:techno,music:house,grew out of,,,,draft
+music:techno,music:electro,grew out of,,,,draft
+music:techno,music:kraut,grew out of,,,,draft
+music:techno,music:funk,grew out of,,,,draft
+music:gangsta,music:hiphop,grew out of,,,,draft
+music:gangsta,music:funk,grew out of,,,,draft
+music:grunge,music:punk,grew out of,,,,draft
+music:grunge,music:metal,grew out of,,,,draft
+music:grunge,music:indie,grew out of,,,,draft
+music:kwaito,music:house,grew out of,,,,draft
+music:kwaito,music:hiphop,grew out of,,,,draft
+music:triphop,music:hiphop,grew out of,,,,draft
+music:triphop,music:dub,grew out of,,,,draft
+music:kpop,music:hiphop,grew out of,,,,draft
+music:kpop,music:rnb2,grew out of,,,,draft
+music:kpop,music:synth,grew out of,,,,draft
+music:rnb2,music:soul,grew out of,,,,draft
+music:rnb2,music:hiphop,grew out of,,,,draft
+music:jungle,music:hiphop,grew out of,,,,draft
+music:jungle,music:dub,grew out of,,,,draft
+music:jungle,music:techno,grew out of,,,,draft
+music:trance,music:techno,grew out of,,,,draft
+music:trance,music:house,grew out of,,,,draft
+music:reggaeton,music:dancehall,grew out of,,,,draft
+music:reggaeton,music:hiphop,grew out of,,,,draft
+music:garage,music:house,grew out of,,,,draft
+music:garage,music:jungle,grew out of,,,,draft
+music:garage,music:rnb2,grew out of,,,,draft
+music:grime,music:garage,grew out of,,,,draft
+music:grime,music:dancehall,grew out of,,,,draft
+music:dubstep,music:garage,grew out of,,,,draft
+music:dubstep,music:dub,grew out of,,,,draft
+music:trap,music:gangsta,grew out of,,,,draft
+music:afropop,music:afrobeat,grew out of,,,,draft
+music:afropop,music:highlife,grew out of,,,,draft
+music:afropop,music:dancehall,grew out of,,,,draft
+music:afropop,music:hiphop,grew out of,,,,draft
+music:drill,music:trap,grew out of,,,,draft
+music:hyper,music:garage,grew out of,,,,draft
+music:hyper,music:synth,grew out of,,,,draft
+music:hyper,music:trance,grew out of,,,,draft
+music:amapiano,music:kwaito,grew out of,,,,draft
+music:amapiano,music:house,grew out of,,,,draft
+music:amapiano,music:jazz,grew out of,,,,draft
+music:bach,music:classical,played,,,,draft
+music:beethoven,music:classical,played,,,,draft
+music:debussy,music:classical,played,,,,draft
+music:tansen,music:hindust,played,,,,draft
+music:shankar,music:hindust,played,,,,draft
+music:nusrat,music:qawwali,played,,,,draft
+music:gardel,music:tango,played,,,,draft
+music:piazz,music:tango,played,,,,draft
+music:joplin,music:ragtime,played,,,,draft
+music:rjohnson,music:blues,played,,,,draft
+music:bessie,music:blues,played,,,,draft
+music:tharpe,music:gospel,played,,,,draft
+music:mahalia,music:gospel,played,,,,draft
+music:armstrong,music:jazz,played,,,,draft
+music:ellington,music:swing,played,,,,draft
+music:holiday,music:swing,played,,,,draft
+music:parker,music:bebop,played,,,,draft
+music:miles,music:bebop,played,,,,draft
+music:coltrane,music:bebop,played,,,,draft
+music:rodgers,music:country,played,,,,draft
+music:carter,music:country,played,,,,draft
+music:hank,music:country,played,,,,draft
+music:cash,music:country,played,,,,draft
+music:dolly,music:country,played,,,,draft
+music:muddy,music:chicago,played,,,,draft
+music:wolf,music:chicago,played,,,,draft
+music:guthrie,music:folkrev,played,,,,draft
+music:dylan,music:folkrev,played,,,,draft
+music:mitchell,music:folkrev,played,,,,draft
+music:makeba,music:highlife,played,,,,draft
+music:arsenio,music:son,played,,,,draft
+music:prado,music:mambo,played,,,,draft
+music:celia,music:salsa,played,,,,draft
+music:puente,music:salsa,played,,,,draft
+music:shakira,music:cumbia,played,,,,draft
+music:jobim,music:bossa,played,,,,draft
+music:gilgil,music:tropic,played,,,,draft
+music:veloso,music:tropic,played,,,,draft
+music:little,music:rocknroll,played,,,,draft
+music:berry,music:rocknroll,played,,,,draft
+music:elvis,music:rocknroll,played,,,,draft
+music:donegan,music:skiffle,played,,,,draft
+music:charles,music:soul,played,,,,draft
+music:aretha,music:soul,played,,,,draft
+music:cooke,music:soul,played,,,,draft
+music:jb,music:funk,played,,,,draft
+music:sly,music:funk,played,,,,draft
+music:pfunk,music:funk,played,,,,draft
+music:stevie,music:motown,played,,,,draft
+music:marvin,music:motown,played,,,,draft
+music:supremes,music:motown,played,,,,draft
+music:jackson,music:motown,played,,,,draft
+music:beatles,music:beat,played,,,,draft
+music:stones,music:beat,played,,,,draft
+music:bowie,music:glam,played,,,,draft
+music:hendrix,music:psych,played,,,,draft
+music:velvet,music:psych,played,,,,draft
+music:floyd,music:prog,played,,,,draft
+music:sabbath,music:metal,played,,,,draft
+music:zeppelin,music:metal,played,,,,draft
+music:metallica,music:metal,played,,,,draft
+music:bush,music:prog,played,,,,draft
+music:kraft,music:kraut,played,,,,draft
+music:can,music:kraut,played,,,,draft
+music:eno,music:glam,played,,,,draft
+music:moroder,music:disco,played,,,,draft
+music:donna,music:disco,played,,,,draft
+music:chic,music:disco,played,,,,draft
+music:toots,music:ska,played,,,,draft
+music:marley,music:reggae,played,,,,draft
+music:perry,music:dub,played,,,,draft
+music:tubby,music:dub,played,,,,draft
+music:sleng,music:dancehall,played,,,,draft
+music:fela,music:afrobeat,played,,,,draft
+music:youssou,music:mbalax,played,,,,draft
+music:franco,music:soukous,played,,,,draft
+music:khaled,music:rai,played,,,,draft
+music:ramones,music:punk,played,,,,draft
+music:patti,music:punk,played,,,,draft
+music:pistols,music:punk,played,,,,draft
+music:clash,music:punk,played,,,,draft
+music:joyd,music:postpunk,played,,,,draft
+music:neworder,music:synth,played,,,,draft
+music:heads,music:postpunk,played,,,,draft
+music:depeche,music:synth,played,,,,draft
+music:smiths,music:indie,played,,,,draft
+music:radiohead,music:indie,played,,,,draft
+music:prince,music:funk,played,,,,draft
+music:madonna,music:disco,played,,,,draft
+music:herc,music:hiphop,played,,,,draft
+music:flash,music:hiphop,played,,,,draft
+music:bam,music:electro,played,,,,draft
+music:rundmc,music:hiphop,played,,,,draft
+music:penemy,music:hiphop,played,,,,draft
+music:nwa,music:gangsta,played,,,,draft
+music:dre,music:gangsta,played,,,,draft
+music:tupac,music:gangsta,played,,,,draft
+music:kendrick,music:gangsta,played,,,,draft
+music:lauryn,music:rnb2,played,,,,draft
+music:beyonce,music:rnb2,played,,,,draft
+music:missy,music:rnb2,played,,,,draft
+music:knuckles,music:house,played,,,,draft
+music:atkins,music:techno,played,,,,draft
+music:daft,music:house,played,,,,draft
+music:aphex,music:techno,played,,,,draft
+music:massive,music:triphop,played,,,,draft
+music:portis,music:triphop,played,,,,draft
+music:goldie,music:jungle,played,,,,draft
+music:nirvana,music:grunge,played,,,,draft
+music:bjork,music:triphop,played,,,,draft
+music:yellow,music:citypop,played,,,,draft
+music:taeji,music:kpop,played,,,,draft
+music:bts,music:kpop,played,,,,draft
+music:blackpink,music:kpop,played,,,,draft
+music:lata,music:filmi,played,,,,draft
+music:rahman,music:filmi,played,,,,draft
+music:asha,music:filmi,played,,,,draft
+music:panjabi,music:bhangra,played,,,,draft
+music:yankee,music:reggaeton,played,,,,draft
+music:badb,music:reggaeton,played,,,,draft
+music:dizzee,music:grime,played,,,,draft
+music:skepta,music:grime,played,,,,draft
+music:burial,music:dubstep,played,,,,draft
+music:outkast,music:trap,played,,,,draft
+music:sophie,music:hyper,played,,,,draft
+music:charli,music:hyper,played,,,,draft
+music:burna,music:afropop,played,,,,draft
+music:wizkid,music:afropop,played,,,,draft
+music:kabza,music:amapiano,played,,,,draft
+music:winehouse,music:soul,played,,,,draft
+music:gaga,music:disco,played,,,,draft
+music:queen,music:glam,played,,,,draft
+music:simone,music:jazz,played,,,,draft
+music:bach,music:simone,influenced,,She studied to be a classical pianist and wove Bach into her solos.,,draft
+music:bach,music:jobim,influenced,,,,draft
+music:beethoven,music:debussy,influenced,,He was reacting against him.,,draft
+music:debussy,music:jobim,influenced,,Jobim loved French harmony.,,draft
+music:debussy,music:miles,influenced,,French harmony runs through “cool” jazz.,,draft
+music:tansen,music:shankar,influenced,,Shankar’s teacher traced his school back to Tansen.,,draft
+music:shankar,music:beatles,influenced,,Taught George Harrison the sitar.,,draft
+music:shankar,music:coltrane,influenced,,Coltrane studied his records and named his son Ravi.,,draft
+music:nusrat,music:rahman,influenced,,They recorded together in the 1990s.,,draft
+music:nusrat,music:massive,influenced,,Massive Attack remixed him in 1990.,,draft
+music:gardel,music:piazz,influenced,,"As a boy, Piazzolla played for Gardel in New York.",,draft
+music:bach,music:piazz,influenced,,He put fugues into tango.,,draft
+music:joplin,music:armstrong,influenced,,,,draft
+music:bessie,music:holiday,influenced,,,,draft
+music:bessie,music:mahalia,influenced,,,,draft
+music:bessie,music:aretha,influenced,,,,draft
+music:rjohnson,music:muddy,influenced,,,,draft
+music:rjohnson,music:stones,influenced,,They recorded two of his songs.,,draft
+music:rjohnson,music:zeppelin,influenced,,,,draft
+music:rjohnson,music:dylan,influenced,,Dylan wrote that hearing him was a shock.,,draft
+music:tharpe,music:little,influenced,,She invited him on stage when he was 14.,,draft
+music:tharpe,music:berry,influenced,,,,draft
+music:tharpe,music:elvis,influenced,,,,draft
+music:tharpe,music:cash,influenced,,He named her as his favourite singer as a child.,,draft
+music:mahalia,music:aretha,influenced,,A family friend.,,draft
+music:armstrong,music:holiday,influenced,,,,draft
+music:armstrong,music:ellington,influenced,,,,draft
+music:ellington,music:miles,influenced,,Miles recorded a long tribute when he died.,,draft
+music:ellington,music:stevie,influenced,,His song “Sir Duke” is about him.,,draft
+music:holiday,music:simone,influenced,,,,draft
+music:parker,music:miles,influenced,,Miles joined his band at 19.,,draft
+music:miles,music:coltrane,influenced,,Hired him in 1955.,,draft
+music:coltrane,music:hendrix,influenced,,,,draft
+music:miles,music:fela,influenced,,,,draft
+music:armstrong,music:fela,influenced,,,,draft
+music:jb,music:fela,influenced,,Fela heard funk in America in 1969. Brown’s band later came to hear him in Lagos.,,draft
+music:fela,music:heads,influenced,,,,draft
+music:fela,music:burna,influenced,,Burna Boy’s grandfather was once Fela’s manager.,,draft
+music:fela,music:beyonce,influenced,,,,draft
+music:fela,music:eno,influenced,,,,draft
+music:rodgers,music:hank,influenced,,,,draft
+music:carter,music:cash,influenced,,He married into the family.,,draft
+music:carter,music:guthrie,influenced,,He borrowed their tunes.,,draft
+music:hank,music:dylan,influenced,,,,draft
+music:hank,music:cash,influenced,,,,draft
+music:guthrie,music:dylan,influenced,,Dylan went to New York to visit him in hospital.,,draft
+music:cash,music:dylan,influenced,,Friends who recorded together.,,draft
+music:dylan,music:beatles,influenced,,,,draft
+music:dylan,music:hendrix,influenced,,Hendrix made one Dylan song his own.,,draft
+music:dylan,music:patti,influenced,,,,draft
+music:dylan,music:bowie,influenced,,,,draft
+music:mitchell,music:prince,influenced,,He wrote her fan letters as a teenager.,,draft
+music:mitchell,music:bjork,influenced,,,,draft
+music:dolly,music:beyonce,influenced,,She covered “Jolene” in 2024.,,draft
+music:muddy,music:stones,influenced,,The band is named after one of his songs.,,draft
+music:muddy,music:hendrix,influenced,,,,draft
+music:wolf,music:zeppelin,influenced,,,,draft
+music:wolf,music:stones,influenced,,They insisted that he appear with them on American television.,,draft
+music:muddy,music:berry,influenced,,Sent him to Chess Records.,,draft
+music:arsenio,music:puente,influenced,,,,draft
+music:arsenio,music:franco,influenced,,Cuban records were loved in Congo.,,draft
+music:prado,music:puente,influenced,,,,draft
+music:puente,music:celia,influenced,,,,draft
+music:celia,music:shakira,influenced,,,,draft
+music:jobim,music:gilgil,influenced,,,,draft
+music:veloso,music:gilgil,influenced,,"Friends, and arrested together.",,draft
+music:beatles,music:veloso,influenced,,,,draft
+music:beatles,music:gilgil,influenced,,,,draft
+music:gilgil,music:heads,influenced,,,,draft
+music:marley,music:gilgil,influenced,,Gil recorded his songs in Portuguese.,,draft
+music:little,music:beatles,influenced,,Toured with them in 1962.,,draft
+music:little,music:jb,influenced,,Brown filled in for him on tour in the 1950s.,,draft
+music:little,music:prince,influenced,,,,draft
+music:little,music:bowie,influenced,,Bowie said that hearing him was like hearing God.,,draft
+music:berry,music:beatles,influenced,,,,draft
+music:berry,music:stones,influenced,,,,draft
+music:elvis,music:beatles,influenced,,,,draft
+music:elvis,music:bowie,influenced,,They share a birthday.,,draft
+music:donegan,music:beatles,influenced,,Lennon started with a skiffle group.,,draft
+music:donegan,music:zeppelin,influenced,,Jimmy Page first played on television in a skiffle group.,,draft
+music:charles,music:stevie,influenced,,An early album was a tribute to him.,,draft
+music:charles,music:aretha,influenced,,,,draft
+music:cooke,music:aretha,influenced,,,,draft
+music:cooke,music:marvin,influenced,,,,draft
+music:charles,music:beatles,influenced,,,,draft
+music:jb,music:jackson,influenced,,Jackson studied his footwork.,,draft
+music:jb,music:prince,influenced,,,,draft
+music:jb,music:sly,influenced,,,,draft
+music:jb,music:herc,influenced,,Herc looped his drum breaks.,,draft
+music:jb,music:penemy,influenced,,Sampled again and again.,,draft
+music:sly,music:prince,influenced,,,,draft
+music:sly,music:miles,influenced,,,,draft
+music:sly,music:pfunk,influenced,,,,draft
+music:pfunk,music:dre,influenced,,The base of his early 1990s sound.,,draft
+music:pfunk,music:outkast,influenced,,,,draft
+music:pfunk,music:atkins,influenced,,,,draft
+music:pfunk,music:kendrick,influenced,,George Clinton is on his album.,,draft
+music:hendrix,music:prince,influenced,,,,draft
+music:hendrix,music:pfunk,influenced,,,,draft
+music:hendrix,music:miles,influenced,,They planned to record together.,,draft
+music:stevie,music:jackson,influenced,,,,draft
+music:marvin,music:lauryn,influenced,,,,draft
+music:supremes,music:beyonce,influenced,,,,draft
+music:jackson,music:beyonce,influenced,,,,draft
+music:jackson,music:bts,influenced,,,,draft
+music:prince,music:beyonce,influenced,,They performed together in 2004.,,draft
+music:stevie,music:prince,influenced,,,,draft
+music:beatles,music:floyd,influenced,,Recorded next door to each other in 1967.,,draft
+music:beatles,music:bowie,influenced,,John Lennon co-wrote “Fame”.,,draft
+music:beatles,music:queen,influenced,,,,draft
+music:beatles,music:yellow,influenced,,,,draft
+music:stones,music:ramones,influenced,,,,draft
+music:hendrix,music:queen,influenced,,,,draft
+music:velvet,music:bowie,influenced,,He produced Lou Reed.,,draft
+music:velvet,music:patti,influenced,,One of them produced her first album.,,draft
+music:velvet,music:joyd,influenced,,,,draft
+music:velvet,music:eno,influenced,,,,draft
+music:velvet,music:can,influenced,,,,draft
+music:bowie,music:joyd,influenced,,"Their first name, Warsaw, came from a Bowie track.",,draft
+music:bowie,music:madonna,influenced,,Her first concert.,,draft
+music:bowie,music:gaga,influenced,,,,draft
+music:bowie,music:smiths,influenced,,,,draft
+music:bowie,music:bush,influenced,,,,draft
+music:bowie,music:depeche,influenced,,Their singer was hired after they heard him sing “Heroes”.,,draft
+music:queen,music:gaga,influenced,,Her name comes from “Radio Ga Ga”.,,draft
+music:queen,music:metallica,influenced,,,,draft
+music:eno,music:bowie,influenced,,Worked together in Berlin.,,draft
+music:eno,music:heads,influenced,,Produced three of their albums.,,draft
+music:bush,music:bjork,influenced,,,,draft
+music:floyd,music:radiohead,influenced,,,,draft
+music:sabbath,music:metallica,influenced,,,,draft
+music:sabbath,music:nirvana,influenced,,,,draft
+music:zeppelin,music:nirvana,influenced,,,,draft
+music:kraft,music:bowie,influenced,,,,draft
+music:kraft,music:bam,influenced,,“Planet Rock” is built on two of their tunes.,,draft
+music:kraft,music:moroder,influenced,,,,draft
+music:kraft,music:depeche,influenced,,,,draft
+music:kraft,music:neworder,influenced,,,,draft
+music:kraft,music:atkins,influenced,,,,draft
+music:kraft,music:yellow,influenced,,,,draft
+music:kraft,music:daft,influenced,,,,draft
+music:kraft,music:joyd,influenced,,,,draft
+music:can,music:radiohead,influenced,,,,draft
+music:can,music:portis,influenced,,,,draft
+music:moroder,music:donna,influenced,,He produced her.,,draft
+music:moroder,music:neworder,influenced,,,,draft
+music:moroder,music:daft,influenced,,He tells his life story on their last album.,,draft
+music:donna,music:madonna,influenced,,,,draft
+music:donna,music:beyonce,influenced,,,,draft
+music:chic,music:flash,influenced,,,,draft
+music:chic,music:daft,influenced,,Nile Rodgers plays on “Get Lucky”.,,draft
+music:chic,music:madonna,influenced,,Nile Rodgers produced “Like a Virgin”.,,draft
+music:chic,music:bowie,influenced,,And “Let’s Dance”.,,draft
+music:toots,music:clash,influenced,,They covered “Pressure Drop”.,,draft
+music:perry,music:marley,influenced,,Produced some of his best early work.,,draft
+music:perry,music:clash,influenced,,Produced one of their singles.,,draft
+music:tubby,music:perry,influenced,,,,draft
+music:tubby,music:sleng,influenced,,Jammy was his apprentice.,,draft
+music:tubby,music:massive,influenced,,,,draft
+music:marley,music:lauryn,influenced,,,,draft
+music:marley,music:clash,influenced,,He answered with a song called “Punky Reggae Party”.,,draft
+music:marley,music:youssou,influenced,,,,draft
+music:marley,music:burna,influenced,,,,draft
+music:sleng,music:yankee,influenced,,Reggaeton’s beat comes from Jamaican dancehall.,,draft
+music:sleng,music:dizzee,influenced,,,,draft
+music:ramones,music:pistols,influenced,,,,draft
+music:ramones,music:clash,influenced,,,,draft
+music:ramones,music:nirvana,influenced,,,,draft
+music:pistols,music:joyd,influenced,,Members met at a Sex Pistols concert in Manchester in 1976.,,draft
+music:pistols,music:smiths,influenced,,Their singer was at the same small concert.,,draft
+music:patti,music:smiths,influenced,,The two songwriters first met at a concert of hers.,,draft
+music:clash,music:massive,influenced,,,,draft
+music:joyd,music:neworder,influenced,,"The same band, after 1980.",,draft
+music:neworder,music:daft,influenced,,,,draft
+music:smiths,music:radiohead,influenced,,,,draft
+music:heads,music:radiohead,influenced,,The band took its name from a Talking Heads song.,,draft
+music:depeche,music:atkins,influenced,,,,draft
+music:herc,music:flash,influenced,,,,draft
+music:herc,music:bam,influenced,,,,draft
+music:flash,music:rundmc,influenced,,,,draft
+music:bam,music:missy,influenced,,,,draft
+music:rundmc,music:penemy,influenced,,,,draft
+music:rundmc,music:nwa,influenced,,,,draft
+music:penemy,music:nirvana,influenced,,,,draft
+music:nwa,music:dre,influenced,,A founding member.,,draft
+music:dre,music:kendrick,influenced,,Signed him.,,draft
+music:dre,music:tupac,influenced,,Produced “California Love”.,,draft
+music:tupac,music:kendrick,influenced,,,,draft
+music:lauryn,music:beyonce,influenced,,,,draft
+music:lauryn,music:winehouse,influenced,,,,draft
+music:holiday,music:winehouse,influenced,,,,draft
+music:missy,music:beyonce,influenced,,,,draft
+music:missy,music:charli,influenced,,,,draft
+music:atkins,music:knuckles,influenced,,Chicago and Detroit swapped machines and records.,,draft
+music:knuckles,music:daft,influenced,,,,draft
+music:atkins,music:aphex,influenced,,,,draft
+music:atkins,music:daft,influenced,,,,draft
+music:massive,music:portis,influenced,,One of Portishead was a tape operator on their first album.,,draft
+music:massive,music:burial,influenced,,,,draft
+music:bjork,music:sophie,influenced,,,,draft
+music:goldie,music:burial,influenced,,,,draft
+music:bjork,music:goldie,influenced,,Shared the same mid-1990s London scene.,,draft
+music:yellow,music:bam,influenced,,,,draft
+music:yellow,music:aphex,influenced,,,,draft
+music:rundmc,music:taeji,influenced,,,,draft
+music:taeji,music:bts,influenced,,They remade one of his songs.,,draft
+music:bts,music:blackpink,influenced,,,,draft
+music:lata,music:asha,influenced,,Sisters.,,draft
+music:lata,music:rahman,influenced,,,,draft
+music:asha,music:rahman,influenced,,,,draft
+music:yankee,music:badb,influenced,,,,draft
+music:dizzee,music:skepta,influenced,,,,draft
+music:outkast,music:kendrick,influenced,,,,draft
+music:aphex,music:sophie,influenced,,,,draft
+music:sophie,music:charli,influenced,,Made some of her most daring records with her.,,draft
+music:madonna,music:gaga,influenced,,,,draft
+music:gaga,music:charli,influenced,,,,draft
+music:wizkid,music:kabza,influenced,,,,draft
+music:burna,music:wizkid,influenced,,Rivals who recorded together.,,draft
+music:makeba,music:youssou,influenced,,,,draft
+music:makeba,music:simone,influenced,,Friends.,,draft
+music:franco,music:youssou,influenced,,,,draft
+music:celia,music:badb,influenced,,,,draft
+music:simone,music:lauryn,influenced,,,,draft
+music:aretha,music:winehouse,influenced,,,,draft
+music:stones,music:smiths,influenced,,,,draft
+music:prince,music:charli,influenced,,,,draft
+music:jackson,music:blackpink,influenced,,,,draft

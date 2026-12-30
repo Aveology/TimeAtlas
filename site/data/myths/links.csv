@@ -1,0 +1,458 @@
+from,to,kind,year,note,source,status
+myths:chaos,myths:c.greek,belongs to,,,,draft
+myths:gaia,myths:c.greek,belongs to,,,,draft
+myths:chaos,myths:gaia,parent of,,,,draft
+myths:ouranos,myths:c.greek,belongs to,,,,draft
+myths:gaia,myths:ouranos,parent of,,,,draft
+myths:gaia,myths:ouranos,partner of,,,,draft
+myths:kronos,myths:c.greek,belongs to,,,,draft
+myths:gaia,myths:kronos,parent of,,,,draft
+myths:ouranos,myths:kronos,parent of,,,,draft
+myths:rhea,myths:kronos,partner of,,,,draft
+myths:rhea,myths:c.greek,belongs to,,,,draft
+myths:gaia,myths:rhea,parent of,,,,draft
+myths:ouranos,myths:rhea,parent of,,,,draft
+myths:iapetos,myths:c.greek,belongs to,,,,draft
+myths:gaia,myths:iapetos,parent of,,,,draft
+myths:ouranos,myths:iapetos,parent of,,,,draft
+myths:prometheus,myths:c.greek,belongs to,,,,draft
+myths:iapetos,myths:prometheus,parent of,,,,draft
+myths:atlas,myths:c.greek,belongs to,,,,draft
+myths:iapetos,myths:atlas,parent of,,,,draft
+myths:zeus,myths:c.greek,belongs to,,,,draft
+myths:kronos,myths:zeus,parent of,,,,draft
+myths:rhea,myths:zeus,parent of,,,,draft
+myths:hera,myths:zeus,partner of,,,,draft
+myths:leto,myths:zeus,partner of,,,,draft
+myths:demeter,myths:zeus,partner of,,,,draft
+myths:hera,myths:c.greek,belongs to,,,,draft
+myths:kronos,myths:hera,parent of,,,,draft
+myths:rhea,myths:hera,parent of,,,,draft
+myths:poseidon,myths:c.greek,belongs to,,,,draft
+myths:kronos,myths:poseidon,parent of,,,,draft
+myths:rhea,myths:poseidon,parent of,,,,draft
+myths:hades,myths:c.greek,belongs to,,,,draft
+myths:kronos,myths:hades,parent of,,,,draft
+myths:rhea,myths:hades,parent of,,,,draft
+myths:persephone,myths:hades,partner of,,,,draft
+myths:demeter,myths:c.greek,belongs to,,,,draft
+myths:kronos,myths:demeter,parent of,,,,draft
+myths:rhea,myths:demeter,parent of,,,,draft
+myths:hestia,myths:c.greek,belongs to,,,,draft
+myths:kronos,myths:hestia,parent of,,,,draft
+myths:rhea,myths:hestia,parent of,,,,draft
+myths:persephone,myths:c.greek,belongs to,,,,draft
+myths:zeus,myths:persephone,parent of,,,,draft
+myths:demeter,myths:persephone,parent of,,,,draft
+myths:athena,myths:c.greek,belongs to,,,,draft
+myths:zeus,myths:athena,parent of,,,,draft
+myths:apollo,myths:c.greek,belongs to,,,,draft
+myths:zeus,myths:apollo,parent of,,,,draft
+myths:leto,myths:apollo,parent of,,,,draft
+myths:artemis,myths:c.greek,belongs to,,,,draft
+myths:zeus,myths:artemis,parent of,,,,draft
+myths:leto,myths:artemis,parent of,,,,draft
+myths:leto,myths:c.greek,belongs to,,,,draft
+myths:ares,myths:c.greek,belongs to,,,,draft
+myths:zeus,myths:ares,parent of,,,,draft
+myths:hera,myths:ares,parent of,,,,draft
+myths:hephaistos,myths:c.greek,belongs to,,,,draft
+myths:zeus,myths:hephaistos,parent of,,,,draft
+myths:hera,myths:hephaistos,parent of,,,,draft
+myths:aphrodite,myths:hephaistos,partner of,,,,draft
+myths:aphrodite,myths:c.greek,belongs to,,,,draft
+myths:ouranos,myths:aphrodite,parent of,,,,draft
+myths:hermes,myths:c.greek,belongs to,,,,draft
+myths:zeus,myths:hermes,parent of,,,,draft
+myths:dionysos,myths:c.greek,belongs to,,,,draft
+myths:zeus,myths:dionysos,parent of,,,,draft
+myths:herakles,myths:c.greek,belongs to,,,,draft
+myths:zeus,myths:herakles,parent of,,,,draft
+myths:perseus,myths:c.greek,belongs to,,,,draft
+myths:zeus,myths:perseus,parent of,,,,draft
+myths:orpheus,myths:c.greek,belongs to,,,,draft
+myths:apollo,myths:orpheus,parent of,,,,draft
+myths:typhon,myths:c.greek,belongs to,,,,draft
+myths:gaia,myths:typhon,parent of,,,,draft
+myths:deucalion,myths:c.greek,belongs to,,,,draft
+myths:prometheus,myths:deucalion,parent of,,,,draft
+myths:ymir,myths:c.norse,belongs to,,,,draft
+myths:odin,myths:c.norse,belongs to,,,,draft
+myths:frigg,myths:odin,partner of,,,,draft
+myths:frigg,myths:c.norse,belongs to,,,,draft
+myths:thor,myths:c.norse,belongs to,,,,draft
+myths:odin,myths:thor,parent of,,,,draft
+myths:jord,myths:thor,parent of,,,,draft
+myths:sif,myths:thor,partner of,,,,draft
+myths:jord,myths:c.norse,belongs to,,,,draft
+myths:sif,myths:c.norse,belongs to,,,,draft
+myths:baldr,myths:c.norse,belongs to,,,,draft
+myths:odin,myths:baldr,parent of,,,,draft
+myths:frigg,myths:baldr,parent of,,,,draft
+myths:hodr,myths:c.norse,belongs to,,,,draft
+myths:odin,myths:hodr,parent of,,,,draft
+myths:frigg,myths:hodr,parent of,,,,draft
+myths:tyr,myths:c.norse,belongs to,,,,draft
+myths:odin,myths:tyr,parent of,,,,draft
+myths:loki,myths:c.norse,belongs to,,,,draft
+myths:angrboda,myths:loki,partner of,,,,draft
+myths:angrboda,myths:c.norse,belongs to,,,,draft
+myths:hel,myths:c.norse,belongs to,,,,draft
+myths:loki,myths:hel,parent of,,,,draft
+myths:angrboda,myths:hel,parent of,,,,draft
+myths:fenrir,myths:c.norse,belongs to,,,,draft
+myths:loki,myths:fenrir,parent of,,,,draft
+myths:angrboda,myths:fenrir,parent of,,,,draft
+myths:jorm,myths:c.norse,belongs to,,,,draft
+myths:loki,myths:jorm,parent of,,,,draft
+myths:angrboda,myths:jorm,parent of,,,,draft
+myths:njord,myths:c.norse,belongs to,,,,draft
+myths:freyr,myths:c.norse,belongs to,,,,draft
+myths:njord,myths:freyr,parent of,,,,draft
+myths:freyja,myths:c.norse,belongs to,,,,draft
+myths:njord,myths:freyja,parent of,,,,draft
+myths:heimdall,myths:c.norse,belongs to,,,,draft
+myths:odin,myths:heimdall,parent of,,,,draft
+myths:atum,myths:c.egypt,belongs to,,,,draft
+myths:shu,myths:c.egypt,belongs to,,,,draft
+myths:atum,myths:shu,parent of,,,,draft
+myths:tefnut,myths:shu,partner of,,,,draft
+myths:tefnut,myths:c.egypt,belongs to,,,,draft
+myths:atum,myths:tefnut,parent of,,,,draft
+myths:geb,myths:c.egypt,belongs to,,,,draft
+myths:shu,myths:geb,parent of,,,,draft
+myths:tefnut,myths:geb,parent of,,,,draft
+myths:nut,myths:geb,partner of,,,,draft
+myths:nut,myths:c.egypt,belongs to,,,,draft
+myths:shu,myths:nut,parent of,,,,draft
+myths:tefnut,myths:nut,parent of,,,,draft
+myths:osiris,myths:c.egypt,belongs to,,,,draft
+myths:geb,myths:osiris,parent of,,,,draft
+myths:nut,myths:osiris,parent of,,,,draft
+myths:isis,myths:osiris,partner of,,,,draft
+myths:isis,myths:c.egypt,belongs to,,,,draft
+myths:geb,myths:isis,parent of,,,,draft
+myths:nut,myths:isis,parent of,,,,draft
+myths:set,myths:c.egypt,belongs to,,,,draft
+myths:geb,myths:set,parent of,,,,draft
+myths:nut,myths:set,parent of,,,,draft
+myths:nephthys,myths:set,partner of,,,,draft
+myths:nephthys,myths:c.egypt,belongs to,,,,draft
+myths:geb,myths:nephthys,parent of,,,,draft
+myths:nut,myths:nephthys,parent of,,,,draft
+myths:horus,myths:c.egypt,belongs to,,,,draft
+myths:osiris,myths:horus,parent of,,,,draft
+myths:isis,myths:horus,parent of,,,,draft
+myths:anubis,myths:c.egypt,belongs to,,,,draft
+myths:osiris,myths:anubis,parent of,,,,draft
+myths:nephthys,myths:anubis,parent of,,,,draft
+myths:thoth,myths:c.egypt,belongs to,,,,draft
+myths:hathor,myths:c.egypt,belongs to,,,,draft
+myths:atum,myths:hathor,parent of,,,,draft
+myths:maat,myths:c.egypt,belongs to,,,,draft
+myths:atum,myths:maat,parent of,,,,draft
+myths:apep,myths:c.egypt,belongs to,,,,draft
+myths:nammu,myths:c.meso,belongs to,,,,draft
+myths:an,myths:c.meso,belongs to,,,,draft
+myths:nammu,myths:an,parent of,,,,draft
+myths:ki,myths:an,partner of,,,,draft
+myths:ki,myths:c.meso,belongs to,,,,draft
+myths:nammu,myths:ki,parent of,,,,draft
+myths:enlil,myths:c.meso,belongs to,,,,draft
+myths:an,myths:enlil,parent of,,,,draft
+myths:ki,myths:enlil,parent of,,,,draft
+myths:ninlil,myths:enlil,partner of,,,,draft
+myths:ninlil,myths:c.meso,belongs to,,,,draft
+myths:enki,myths:c.meso,belongs to,,,,draft
+myths:an,myths:enki,parent of,,,,draft
+myths:nammu,myths:enki,parent of,,,,draft
+myths:nanna,myths:c.meso,belongs to,,,,draft
+myths:enlil,myths:nanna,parent of,,,,draft
+myths:ninlil,myths:nanna,parent of,,,,draft
+myths:utu,myths:c.meso,belongs to,,,,draft
+myths:nanna,myths:utu,parent of,,,,draft
+myths:inanna,myths:c.meso,belongs to,,,,draft
+myths:nanna,myths:inanna,parent of,,,,draft
+myths:dumuzi,myths:inanna,partner of,,,,draft
+myths:eresh,myths:c.meso,belongs to,,,,draft
+myths:nanna,myths:eresh,parent of,,,,draft
+myths:dumuzi,myths:c.meso,belongs to,,,,draft
+myths:enki,myths:dumuzi,parent of,,,,draft
+myths:tiamat,myths:c.meso,belongs to,,,,draft
+myths:marduk,myths:c.meso,belongs to,,,,draft
+myths:enki,myths:marduk,parent of,,,,draft
+myths:gilgamesh,myths:c.meso,belongs to,,,,draft
+myths:utnap,myths:c.meso,belongs to,,,,draft
+myths:brahma,myths:c.hindu,belongs to,,,,draft
+myths:saraswati,myths:brahma,partner of,,,,draft
+myths:vishnu,myths:c.hindu,belongs to,,,,draft
+myths:lakshmi,myths:vishnu,partner of,,,,draft
+myths:shiva,myths:c.hindu,belongs to,,,,draft
+myths:parvati,myths:shiva,partner of,,,,draft
+myths:saraswati,myths:c.hindu,belongs to,,,,draft
+myths:lakshmi,myths:c.hindu,belongs to,,,,draft
+myths:parvati,myths:c.hindu,belongs to,,,,draft
+myths:himavat,myths:parvati,parent of,,,,draft
+myths:himavat,myths:c.hindu,belongs to,,,,draft
+myths:ganga,myths:c.hindu,belongs to,,,,draft
+myths:himavat,myths:ganga,parent of,,,,draft
+myths:ganesha,myths:c.hindu,belongs to,,,,draft
+myths:shiva,myths:ganesha,parent of,,,,draft
+myths:parvati,myths:ganesha,parent of,,,,draft
+myths:kartik,myths:c.hindu,belongs to,,,,draft
+myths:shiva,myths:kartik,parent of,,,,draft
+myths:parvati,myths:kartik,parent of,,,,draft
+myths:durga,myths:c.hindu,belongs to,,,,draft
+myths:kali,myths:c.hindu,belongs to,,,,draft
+myths:durga,myths:kali,parent of,,,,draft
+myths:rama,myths:c.hindu,belongs to,,,,draft
+myths:vishnu,myths:rama,parent of,,,,draft
+myths:sita,myths:rama,partner of,,,,draft
+myths:sita,myths:c.hindu,belongs to,,,,draft
+myths:krishna,myths:c.hindu,belongs to,,,,draft
+myths:vishnu,myths:krishna,parent of,,,,draft
+myths:hanuman,myths:c.hindu,belongs to,,,,draft
+myths:vayu,myths:hanuman,parent of,,,,draft
+myths:vayu,myths:c.hindu,belongs to,,,,draft
+myths:indra,myths:c.hindu,belongs to,,,,draft
+myths:vritra,myths:c.hindu,belongs to,,,,draft
+myths:manu,myths:c.hindu,belongs to,,,,draft
+myths:surya,myths:c.hindu,belongs to,,,,draft
+myths:yama,myths:c.hindu,belongs to,,,,draft
+myths:surya,myths:yama,parent of,,,,draft
+myths:danu,myths:c.irish,belongs to,,,,draft
+myths:dagda,myths:c.irish,belongs to,,,,draft
+myths:danu,myths:dagda,parent of,,,,draft
+myths:morrigan,myths:dagda,partner of,,,,draft
+myths:morrigan,myths:c.irish,belongs to,,,,draft
+myths:brigid,myths:c.irish,belongs to,,,,draft
+myths:dagda,myths:brigid,parent of,,,,draft
+myths:oengus,myths:c.irish,belongs to,,,,draft
+myths:dagda,myths:oengus,parent of,,,,draft
+myths:lugh,myths:c.irish,belongs to,,,,draft
+myths:balor,myths:c.irish,belongs to,,,,draft
+myths:cu,myths:c.irish,belongs to,,,,draft
+myths:lugh,myths:cu,parent of,,,,draft
+myths:lir,myths:c.irish,belongs to,,,,draft
+myths:manannan,myths:c.irish,belongs to,,,,draft
+myths:lir,myths:manannan,parent of,,,,draft
+myths:children,myths:c.irish,belongs to,,,,draft
+myths:rod,myths:c.slav,belongs to,,,,draft
+myths:svarog,myths:c.slav,belongs to,,,,draft
+myths:dazhbog,myths:c.slav,belongs to,,,,draft
+myths:svarog,myths:dazhbog,parent of,,,,draft
+myths:perun,myths:c.slav,belongs to,,,,draft
+myths:mokosh,myths:perun,partner of,,,,draft
+myths:veles,myths:c.slav,belongs to,,,,draft
+myths:mokosh,myths:c.slav,belongs to,,,,draft
+myths:morana,myths:c.slav,belongs to,,,,draft
+myths:perun,myths:morana,parent of,,,,draft
+myths:mokosh,myths:morana,parent of,,,,draft
+myths:yarilo,myths:c.slav,belongs to,,,,draft
+myths:perun,myths:yarilo,parent of,,,,draft
+myths:mokosh,myths:yarilo,parent of,,,,draft
+myths:baba,myths:c.slav,belongs to,,,,draft
+myths:izanagi,myths:c.japan,belongs to,,,,draft
+myths:izanami,myths:izanagi,partner of,,,,draft
+myths:izanami,myths:c.japan,belongs to,,,,draft
+myths:amaterasu,myths:c.japan,belongs to,,,,draft
+myths:izanagi,myths:amaterasu,parent of,,,,draft
+myths:tsuku,myths:c.japan,belongs to,,,,draft
+myths:izanagi,myths:tsuku,parent of,,,,draft
+myths:susanoo,myths:c.japan,belongs to,,,,draft
+myths:izanagi,myths:susanoo,parent of,,,,draft
+myths:orochi,myths:c.japan,belongs to,,,,draft
+myths:okuni,myths:c.japan,belongs to,,,,draft
+myths:susanoo,myths:okuni,parent of,,,,draft
+myths:ninigi,myths:c.japan,belongs to,,,,draft
+myths:amaterasu,myths:ninigi,parent of,,,,draft
+myths:inari,myths:c.japan,belongs to,,,,draft
+myths:susanoo,myths:inari,parent of,,,,draft
+myths:kagut,myths:c.japan,belongs to,,,,draft
+myths:izanagi,myths:kagut,parent of,,,,draft
+myths:izanami,myths:kagut,parent of,,,,draft
+myths:pangu,myths:c.china,belongs to,,,,draft
+myths:nuwa,myths:c.china,belongs to,,,,draft
+myths:fuxi,myths:nuwa,partner of,,,,draft
+myths:fuxi,myths:c.china,belongs to,,,,draft
+myths:jade,myths:c.china,belongs to,,,,draft
+myths:xiwang,myths:jade,partner of,,,,draft
+myths:xiwang,myths:c.china,belongs to,,,,draft
+myths:yi,myths:c.china,belongs to,,,,draft
+myths:change,myths:yi,partner of,,,,draft
+myths:change,myths:c.china,belongs to,,,,draft
+myths:wukong,myths:c.china,belongs to,,,,draft
+myths:gun,myths:c.china,belongs to,,,,draft
+myths:yu,myths:c.china,belongs to,,,,draft
+myths:gun,myths:yu,parent of,,,,draft
+myths:long,myths:c.china,belongs to,,,,draft
+myths:ometeotl,myths:c.aztec,belongs to,,,,draft
+myths:tezca,myths:c.aztec,belongs to,,,,draft
+myths:ometeotl,myths:tezca,parent of,,,,draft
+myths:quetzal,myths:c.aztec,belongs to,,,,draft
+myths:ometeotl,myths:quetzal,parent of,,,,draft
+myths:xipe,myths:c.aztec,belongs to,,,,draft
+myths:ometeotl,myths:xipe,parent of,,,,draft
+myths:huitzi,myths:c.aztec,belongs to,,,,draft
+myths:coatlicue,myths:huitzi,parent of,,,,draft
+myths:coatlicue,myths:c.aztec,belongs to,,,,draft
+myths:coyol,myths:c.aztec,belongs to,,,,draft
+myths:coatlicue,myths:coyol,parent of,,,,draft
+myths:tlaloc,myths:c.aztec,belongs to,,,,draft
+myths:chalchi,myths:tlaloc,partner of,,,,draft
+myths:chalchi,myths:c.aztec,belongs to,,,,draft
+myths:mictl,myths:c.aztec,belongs to,,,,draft
+myths:cipac,myths:c.aztec,belongs to,,,,draft
+myths:heart,myths:c.maya,belongs to,,,,draft
+myths:kukul,myths:c.maya,belongs to,,,,draft
+myths:xpiya,myths:c.maya,belongs to,,,,draft
+myths:xmuc,myths:xpiya,partner of,,,,draft
+myths:xmuc,myths:c.maya,belongs to,,,,draft
+myths:hunhun,myths:c.maya,belongs to,,,,draft
+myths:xpiya,myths:hunhun,parent of,,,,draft
+myths:xmuc,myths:hunhun,parent of,,,,draft
+myths:xquic,myths:hunhun,partner of,,,,draft
+myths:xquic,myths:c.maya,belongs to,,,,draft
+myths:hunah,myths:c.maya,belongs to,,,,draft
+myths:hunhun,myths:hunah,parent of,,,,draft
+myths:xquic,myths:hunah,parent of,,,,draft
+myths:xbal,myths:c.maya,belongs to,,,,draft
+myths:hunhun,myths:xbal,parent of,,,,draft
+myths:xquic,myths:xbal,parent of,,,,draft
+myths:onedeath,myths:c.maya,belongs to,,,,draft
+myths:vucub,myths:c.maya,belongs to,,,,draft
+myths:olodu,myths:c.yoruba,belongs to,,,,draft
+myths:obatala,myths:c.yoruba,belongs to,,,,draft
+myths:olodu,myths:obatala,parent of,,,,draft
+myths:yemoja,myths:obatala,partner of,,,,draft
+myths:oduduwa,myths:c.yoruba,belongs to,,,,draft
+myths:olodu,myths:oduduwa,parent of,,,,draft
+myths:orunmila,myths:c.yoruba,belongs to,,,,draft
+myths:olodu,myths:orunmila,parent of,,,,draft
+myths:eshu,myths:c.yoruba,belongs to,,,,draft
+myths:olodu,myths:eshu,parent of,,,,draft
+myths:yemoja,myths:c.yoruba,belongs to,,,,draft
+myths:shango,myths:c.yoruba,belongs to,,,,draft
+myths:yemoja,myths:shango,parent of,,,,draft
+myths:oshun,myths:shango,partner of,,,,draft
+myths:oya,myths:shango,partner of,,,,draft
+myths:ogun,myths:c.yoruba,belongs to,,,,draft
+myths:yemoja,myths:ogun,parent of,,,,draft
+myths:oshun,myths:c.yoruba,belongs to,,,,draft
+myths:oya,myths:c.yoruba,belongs to,,,,draft
+myths:ranginui,myths:c.maori,belongs to,,,,draft
+myths:papa,myths:ranginui,partner of,,,,draft
+myths:papa,myths:c.maori,belongs to,,,,draft
+myths:tane,myths:c.maori,belongs to,,,,draft
+myths:ranginui,myths:tane,parent of,,,,draft
+myths:papa,myths:tane,parent of,,,,draft
+myths:tanga,myths:c.maori,belongs to,,,,draft
+myths:ranginui,myths:tanga,parent of,,,,draft
+myths:papa,myths:tanga,parent of,,,,draft
+myths:tawhiri,myths:c.maori,belongs to,,,,draft
+myths:ranginui,myths:tawhiri,parent of,,,,draft
+myths:papa,myths:tawhiri,parent of,,,,draft
+myths:tu,myths:c.maori,belongs to,,,,draft
+myths:ranginui,myths:tu,parent of,,,,draft
+myths:papa,myths:tu,parent of,,,,draft
+myths:rongo,myths:c.maori,belongs to,,,,draft
+myths:ranginui,myths:rongo,parent of,,,,draft
+myths:papa,myths:rongo,parent of,,,,draft
+myths:hine,myths:c.maori,belongs to,,,,draft
+myths:tane,myths:hine,parent of,,,,draft
+myths:maui,myths:c.maori,belongs to,,,,draft
+myths:mahuika,myths:c.maori,belongs to,,,,draft
+myths:sedna,myths:c.inuit,belongs to,,,,draft
+myths:anguta,myths:c.inuit,belongs to,,,,draft
+myths:siku,myths:c.inuit,belongs to,,,,draft
+myths:aning,myths:c.inuit,belongs to,,,,draft
+myths:sila,myths:c.inuit,belongs to,,,,draft
+myths:raven,myths:c.inuit,belongs to,,,,draft
+myths:nanuq,myths:c.inuit,belongs to,,,,draft
+myths:deucalion,myths:flood,has a version of,,"Zeus floods the world. Deukalion floats in a chest for nine days, and then throws stones over his shoulder that turn into people.",,draft
+myths:utnap,myths:flood,has a version of,,"Told through a wall to build a boat. He sends out a dove, a swallow and a raven, and the raven does not come back.",,draft
+myths:manu,myths:flood,has a version of,,"A little fish he saved grows huge, and tows his boat to a mountain.",,draft
+myths:yu,myths:flood,has a version of,,Nobody escapes this one by boat. Yu beats the water with engineering.,,draft
+myths:chalchi,myths:flood,has a version of,,"She weeps until the fourth world drowns, and the people become fish.",,draft
+myths:kukul,myths:flood,has a version of,,The clumsy wooden people are washed away. Monkeys are what is left of them.,,draft
+myths:orpheus,myths:below,has a version of,,He may lead his wife out if he does not look back. He looks back.,,draft
+myths:inanna,myths:below,has a version of,,"She gives up one garment at each of seven gates, and arrives with nothing.",,draft
+myths:izanagi,myths:below,has a version of,,"He lights a torch to see his wife, and wishes that he had not.",,draft
+myths:persephone,myths:below,has a version of,,"She ate there, so she has to return.",,draft
+myths:hunah,myths:below,has a version of,,"The twins go down to avenge their father, and win by letting themselves be killed.",,draft
+myths:quetzal,myths:below,has a version of,,"He tricks the lord of the dead out of the bones, then drops them. That is why people come in different sizes.",,draft
+myths:baldr,myths:below,has a version of,,Hel will free him if everything in the world weeps. One giantess will not.,,draft
+myths:maui,myths:below,has a version of,,"He crawls into the goddess of death to win us eternal life. A bird laughs, and she wakes.",,draft
+myths:prometheus,myths:fire,has a version of,,"He hides it in a fennel stalk, and is chained to a mountain.",,draft
+myths:maui,myths:fire,has a version of,,"He tricks Mahuika out of her burning fingernails, one by one.",,draft
+myths:kagut,myths:fire,has a version of,,"Fire is born here, not stolen, and it costs his mother her life.",,draft
+myths:raven,myths:fire,has a version of,,In many northern tales it is daylight that he steals.,,draft
+myths:zeus,myths:dragon,has a version of,,"He buries Typhon under a volcano, usually Etna.",,draft
+myths:indra,myths:dragon,has a version of,,"He splits Vritra open, and the rivers run free.",,draft
+myths:marduk,myths:dragon,has a version of,,He fills Tiamat with wind and shoots her.,,draft
+myths:thor,myths:dragon,has a version of,,He hooks the Serpent on a fishing trip. At the end of the world they kill each other.,,draft
+myths:susanoo,myths:dragon,has a version of,,He gets it drunk first.,,draft
+myths:perun,myths:dragon,has a version of,,He chases Veles from tree to tree with lightning.,,draft
+myths:set,myths:dragon,has a version of,,"He stands at the front of the sun’s boat and spears Apep, every night.",,draft
+myths:apollo,myths:dragon,has a version of,,"He kills Python, and takes over her oracle at Delphi.",,draft
+myths:nuwa,myths:clay,has a version of,,"She shapes the first people by hand, then gets tired and flicks mud off a rope.",,draft
+myths:obatala,myths:clay,has a version of,,"He drank palm wine while working, and so protects everybody he made differently.",,draft
+myths:enki,myths:clay,has a version of,,"Clay mixed with a god’s blood, to make people who would do the work.",,draft
+myths:prometheus,myths:clay,has a version of,,"In later tellings he models us from clay, and Athena breathes life in.",,draft
+myths:kukul,myths:clay,has a version of,,"Mud falls apart, and wood has no heart. Maize works.",,draft
+myths:ymir,myths:body,has a version of,,"Skull for the sky, blood for the sea, brains for the clouds.",,draft
+myths:pangu,myths:body,has a version of,,"His breath becomes the wind, his eyes the sun and moon, and his fleas, some say, us.",,draft
+myths:tiamat,myths:body,has a version of,,Marduk splits her like a dried fish. Half of her is the sky.,,draft
+myths:cipac,myths:body,has a version of,,"Two gods tear her apart, and she still gets hungry.",,draft
+myths:sedna,myths:body,has a version of,,"Not the world, but its animals: her fingers become seals, walruses and whales.",,draft
+myths:tane,myths:parents,has a version of,,He pushes with his legs until they part.,,draft
+myths:shu,myths:parents,has a version of,,"He stands between them for ever, with the sky as the woman above.",,draft
+myths:kronos,myths:parents,has a version of,,"His sickle does it, more brutally.",,draft
+myths:enlil,myths:parents,has a version of,,The wind carries off the Earth and leaves the sky above.,,draft
+myths:pangu,myths:parents,has a version of,,He is the push. He grows three metres a day.,,draft
+myths:amaterasu,myths:sunhide,has a version of,,She shuts herself in a cave until a dance makes the other gods laugh.,,draft
+myths:yi,myths:sunhide,has a version of,,"Ten suns come up at once, so he shoots nine.",,draft
+myths:maui,myths:sunhide,has a version of,,He beats the sun until it promises to go slower.,,draft
+myths:raven,myths:sunhide,has a version of,,He lets it out of a box.,,draft
+myths:vucub,myths:sunhide,has a version of,,"He only pretends to be the sun, and the twins shoot him down.",,draft
+myths:atum,myths:sunhide,has a version of,,He travels twelve dangerous hours every night to get back.,,draft
+myths:persephone,myths:spring,has a version of,,"Half a year above, half a year below.",,draft
+myths:dumuzi,myths:spring,has a version of,,He takes turns in the underworld with his sister.,,draft
+myths:osiris,myths:spring,has a version of,,"His body, buried like seed, turns green.",,draft
+myths:yarilo,myths:spring,has a version of,,He is welcomed in spring and buried at harvest.,,draft
+myths:xipe,myths:spring,has a version of,,He sheds an old skin for a new one.,,draft
+myths:hunhun,myths:spring,has a version of,,He sprouts again out of a cracked turtle shell: the Earth.,,draft
+myths:hunah,myths:twins,has a version of,,"Two brothers who cannot be told apart, and cannot be beaten.",,draft
+myths:artemis,myths:twins,has a version of,,"She was born first, and helped to deliver her brother.",,draft
+myths:set,myths:twins,has a version of,,"He murders one brother, and fights his nephew for eighty years.",,draft
+myths:quetzal,myths:twins,has a version of,,He and Tezcatlipoca take turns making and wrecking the world.,,draft
+myths:hodr,myths:twins,has a version of,,One brother kills the other without meaning to.,,draft
+myths:siku,myths:twins,has a version of,,"A sister runs from her brother, and that is day and night.",,draft
+myths:loki,myths:trick,has a version of,,"He gets the gods their best treasures, and then their doom.",,draft
+myths:eshu,myths:trick,has a version of,,"He walks between two friends in a hat of two colours, and they fight over what they saw.",,draft
+myths:wukong,myths:trick,has a version of,,"He signs his name on a pillar at the end of the world, which turns out to be the Buddha’s finger.",,draft
+myths:hermes,myths:trick,has a version of,,"Born in the morning, thief by the afternoon.",,draft
+myths:maui,myths:trick,has a version of,,"He is thrown away as a baby, and comes back to show everyone.",,draft
+myths:raven,myths:trick,has a version of,,"Hungry, greedy and the reason we have light.",,draft
+myths:tezca,myths:trick,has a version of,,He gives a wise king a mirror and a drink.,,draft
+myths:baba,myths:trick,has a version of,,"She sets impossible tasks, and respects good manners.",,draft
+myths:odin,myths:end,has a version of,,"Ragnarök: the wolf swallows him. Then a green world rises, and two people step out of a tree.",,draft
+myths:vishnu,myths:end,has a version of,,"His last form will ride in on a white horse, and it all starts again.",,draft
+myths:huitzi,myths:end,has a version of,,"This fifth sun will end in earthquakes, unless it is fed.",,draft
+myths:utnap,myths:end,has a version of,,"The world has already ended once, and the gods regretted it.",,draft
+myths:odin,myths:bird,has a version of,,"Yggdrasil, an ash tree with a squirrel carrying insults up and down.",,draft
+myths:oduduwa,myths:bird,has a version of,,A chain let down from heaven.,,draft
+myths:xiwang,myths:bird,has a version of,,A sacred mountain with the garden of peaches.,,draft
+myths:xquic,myths:bird,has a version of,,"A tree of skulls in the underworld, which bears fruit.",,draft
+myths:perun,myths:bird,has a version of,,"He sits at the top of the oak, and Veles coils at the root.",,draft
+myths:anubis,myths:weigh,has a version of,,Your heart goes on the scales against a feather.,,draft
+myths:yama,myths:weigh,has a version of,,He has your whole life written down.,,draft
+myths:hades,myths:weigh,has a version of,,Three judges sit at a fork in the road.,,draft
+myths:hel,myths:weigh,has a version of,,"She takes those who did not die in battle, good or bad.",,draft
+myths:zeus,myths:thunder,has a version of,,"Bolts, made by one-eyed giants.",,draft
+myths:thor,myths:thunder,has a version of,,A hammer that comes back.,,draft
+myths:indra,myths:thunder,has a version of,,"A thunderbolt made from a holy man’s bones, given willingly.",,draft
+myths:perun,myths:thunder,has a version of,,Axes and arrows. Fossils and old stone axes were taken for his.,,draft
+myths:shango,myths:thunder,has a version of,,"Two-headed axes, dropped from the sky.",,draft
+myths:tlaloc,myths:thunder,has a version of,,"Four jars of rain, and one of them is bad.",,draft
+myths:heart,myths:thunder,has a version of,,"One leg, and a storm.",,draft

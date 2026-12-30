@@ -1,0 +1,23 @@
+{
+  "name": "time-atlas",
+  "productName": "Time Atlas",
+  "version": "0.0.1",
+  "description": "Eight worlds that share one set of facts",
+  "author": "Aveology",
+  "private": true,
+  "main": "main.js",
+  "engines": { "node": ">=22.12" },
+  "scripts": { "start": "electron .", "build": "electron-builder --publish never" },
+  "devDependencies": { "electron": "45.8.3", "electron-builder": "26.18.0" },
+  "build": {
+    "appId": "io.github.aveology.timeatlas",
+    "directories": { "output": "out" },
+    "files": ["main.js"],
+    "extraResources": [{ "from": "../../site", "to": "site" }],
+    "artifactName": "time-atlas-${version}-${os}-${arch}.${ext}",
+    "icon": "../../site/icon.png",
+    "linux": { "target": "AppImage", "category": "Education" },
+    "win": { "target": "nsis" },
+    "mac": { "target": { "target": "dmg", "arch": ["arm64", "x64"] }, "identity": "-", "category": "public.app-category.education" }
+  }
+}

@@ -1,0 +1,99 @@
+id,topic,kind,name,start,end,lat,lon,place,group,summary,source,status
+space:sun,space,world,The Sun,,,,,,Worlds,Holds 99.8 per cent of everything in the solar system.,,draft
+space:mercury,space,world,Mercury,,,,,,Worlds,"A year of 88 days, and mornings hot enough to melt lead.",,draft
+space:venus,space,world,Venus,,,,,,Worlds,"Our twin in size, with rain of acid and the pressure of a deep ocean.",,draft
+space:earth,space,world,Earth,,,,,,Worlds,The only place known to have anyone looking back.,,draft
+space:mars,space,world,Mars,,,,,,Worlds,The only planet populated entirely by robots.,,draft
+space:ceres,space,world,Asteroids,,,,,,Worlds,"Left-over building material, mostly spread very thin.",,draft
+space:jupiter,space,world,Jupiter,,,,,,Worlds,"Heavier than all the other planets put together, twice over.",,draft
+space:saturn,space,world,Saturn,,,,,,Worlds,"Rings a few hundred thousand kilometres across and, in places, ten metres thick.",,draft
+space:uranus,space,world,Uranus,,,,,,Worlds,"Lies on its side, and has had one visitor.",,draft
+space:neptune,space,world,Neptune,,,,,,Worlds,"Found with a pencil before it was seen, and has also had one visitor.",,draft
+space:pluto,space,world,Pluto and beyond,,,,,,Worlds,Has a heart-shaped glacier of frozen nitrogen.,,draft
+space:moon,space,world,The Moon,,,,,,Worlds,Twelve people have walked here.,,draft
+space:comet,space,world,Comets,,,,,,Worlds,Dirty snowballs on long looping paths.,,draft
+space:scope,space,world,Space telescopes,,,,,,Worlds,"Near home, looking at everything else.",,draft
+space:out,space,world,Out between the stars,,,,,,Worlds,Beyond the bubble of the Sun’s wind.,,draft
+space:sputnik,space,mission,Sputnik 1,1957,1958,,,,Soviet Union and Russia,A metal ball that beeped for three weeks and frightened a superpower.,,draft
+space:laika,space,mission,Sputnik 2,1957,1958,,,,Soviet Union and Russia,"Carried Laika, a stray dog from Moscow. There was never a plan to bring her back.",,draft
+space:luna2,space,mission,Luna 2,1959,1959,,,,Soviet Union and Russia,"The first thing from Earth to touch another world, at high speed.",,draft
+space:luna3,space,mission,Luna 3,1959,1960,,,,Soviet Union and Russia,Showed people the far side of the Moon for the first time.,,draft
+space:vostok,space,crewed mission,Vostok 1,1961,1961,,,,Soviet Union and Russia,"Yuri Gagarin went once round the world in 108 minutes, and landed by parachute in a field.",,draft
+space:friend7,space,crewed mission,Friendship 7,1962,1962,,,,United States,"John Glenn’s orbit, on numbers that he asked Katherine Johnson to check by hand.",,draft
+space:mariner2,space,mission,Mariner 2,1962,1963,,,,United States,The first success at another planet.,,draft
+space:telstar,space,mission,Telstar 1,1962,1963,,,,Others and together,"Live television across the Atlantic, and a hit record named after it.",,draft
+space:vostok6,space,crewed mission,Vostok 6,1963,1963,,,,Soviet Union and Russia,"Valentina Tereshkova, a textile worker, spent longer up there than all the American astronauts so far together.",,draft
+space:mariner4,space,mission,Mariner 4,1964,1967,,,,United States,First close pictures of Mars. No canals and no Martians.,,draft
+space:voskhod2,space,crewed mission,Voskhod 2,1965,1965,,,,Soviet Union and Russia,"Alexei Leonov floated outside, and his suit swelled so much that he barely got back in.",,draft
+space:venera3,space,mission,Venera 3,1965,1966,,,,Soviet Union and Russia,The first craft to strike another planet.,,draft
+space:luna9,space,mission,Luna 9,1966,1966,,,,Soviet Union and Russia,"The first soft landing, which proved that the Moon was not deep dust.",,draft
+space:apollo8,space,crewed mission,Apollo 8,1968,1968,,,,United States,Three men went round the Moon at Christmas and photographed the Earth rising.,,draft
+space:apollo11,space,crewed mission,Apollo 11,1969,1969,,,,United States,"Two people walked on the Moon, and one waited in orbit.",,draft
+space:apollo13,space,crewed mission,Apollo 13,1970,1970,,,,United States,"An explosion, a lifeboat built from the lander and four days of clever people being calm.",,draft
+space:venera7,space,mission,Venera 7,1970,1970,,,,Soviet Union and Russia,The first landing on another planet. It lasted 23 minutes.,,draft
+space:lunokhod,space,mission,Lunokhod 1,1970,1971,,,,Soviet Union and Russia,"A Soviet rover shaped like a bath, driven from Earth for ten months.",,draft
+space:salyut,space,crewed mission,Salyut 1,1971,1971,,,,Soviet Union and Russia,The first space station. Its only crew died on the way home.,,draft
+space:mars3,space,mission,Mars 3,1971,1972,,,,Soviet Union and Russia,"The first soft landing on Mars, followed by about 20 seconds of signal.",,draft
+space:pioneer10,space,mission,Pioneer 10,1972,2003,,,,United States,"First through the asteroids and first to Jupiter, with a picture of us on the side.",,draft
+space:apollo17,space,crewed mission,Apollo 17,1972,1972,,,,United States,"The last people on the Moon, so far.",,draft
+space:skylab,space,crewed mission,Skylab,1973,1979,,,,United States,A station made out of a spare Moon rocket. Bits of it fell on Australia.,,draft
+space:mariner10,space,mission,Mariner 10,1973,1975,,,,United States,Used Venus as a slingshot to reach Mercury.,,draft
+space:venera9,space,mission,Venera 9,1975,1975,,,,Soviet Union and Russia,The first picture from the surface of another planet: flat rocks under an orange sky.,,draft
+space:soyuzap,space,crewed mission,Apollo-Soyuz,1975,1975,,,,Others and together,Two rival countries docked and shook hands.,,draft
+space:viking,space,mission,Viking 1 and 2,1975,1982,,,,United States,Landed on Mars and tested the soil for life. People still argue about the results.,,draft
+space:voyager2,space,mission,Voyager 2,1977,,,,,United States,The only craft to visit all four giant planets.,,draft
+space:voyager1,space,mission,Voyager 1,1977,,,,,United States,The furthest thing people have ever made. Its signal takes almost a day to arrive.,,draft
+space:shuttle,space,crewed mission,Space Shuttle,1981,2011,,,,United States,"135 flights, two terrible losses and most of a space station carried up.",,draft
+space:vega,space,mission,Vega 1 and 2,1984,1987,,,,Soviet Union and Russia,"Dropped balloons into the clouds of Venus, and went on to Halley’s Comet.",,draft
+space:giotto,space,mission,Giotto,1985,1992,,,,Europe,Flew within 600 km of Halley’s Comet and was sandblasted.,,draft
+space:mir,space,crewed mission,Mir,1986,2001,,,,Soviet Union and Russia,Lived in for ten years without a break. One cosmonaut stayed 437 days.,,draft
+space:magellan,space,mission,Magellan,1989,1994,,,,United States,Mapped Venus through the clouds with radar.,,draft
+space:galileo,space,mission,Galileo,1989,2003,,,,United States,"Found signs of an ocean under the ice of Europa, and was crashed on purpose to protect it.",,draft
+space:hubble,space,mission,Hubble Space Telescope,1990,,,,,Others and together,"Launched with blurred sight, and then given spectacles by astronauts.",,draft
+space:ulysses,space,mission,Ulysses,1990,2009,,,,Europe,Went over the poles of the Sun.,,draft
+space:soho,space,mission,SOHO,1995,,,,,Europe,"Watches the Sun, and has found over 5000 comets by accident.",,draft
+space:pathf,space,mission,Mars Pathfinder,1996,1997,,,,United States,"Bounced to a stop on airbags and let out Sojourner, the first rover on Mars.",,draft
+space:cassini,space,mission,Cassini-Huygens,1997,2017,,,,Others and together,"Thirteen years at Saturn, a landing on Titan and a final dive.",,draft
+space:iss,space,crewed mission,International Space Station,1998,,,,,Others and together,Someone has been living there every day since November 2000.,,draft
+space:stardust,space,mission,Stardust,1999,2006,,,,United States,Brought back dust from the tail of a comet.,,draft
+space:near,space,mission,NEAR Shoemaker,1996,2001,,,,United States,"The first landing on an asteroid, by a craft never meant to land.",,draft
+space:hayabusa,space,mission,Hayabusa,2003,2010,,,,Japan,"Almost everything broke, and it still brought home grains of an asteroid.",,draft
+space:marsex,space,mission,Mars Express,2003,,,,,Europe,"Europe’s first mission to Mars, and still working.",,draft
+space:spirit,space,mission,Spirit and Opportunity,2003,2018,,,,United States,Built for 90 days. One of them lasted nearly 15 years.,,draft
+space:rosetta,space,mission,Rosetta,2004,2016,,,,Europe,"Orbited a comet, and dropped a lander that bounced into a shadow.",,draft
+space:messenger,space,mission,MESSENGER,2004,2015,,,,United States,Found ice at the poles of the planet nearest the Sun.,,draft
+space:newhor,space,mission,New Horizons,2006,,,,,United States,"Nine years to Pluto, and through in a few hours.",,draft
+space:dawn,space,mission,Dawn,2007,2018,,,,United States,"Orbited two different worlds, Vesta and Ceres, on a gentle blue ion engine.",,draft
+space:chandra1,space,mission,Chandrayaan-1,2008,2009,,,,India,India’s first trip to the Moon helped to find water there.,,draft
+space:kepler,space,mission,Kepler,2009,2018,,,,United States,Showed that there are more planets than stars.,,draft
+space:curiosity,space,mission,Curiosity,2011,,,,,United States,Lowered from a hovering crane. It has been climbing a mountain ever since.,,draft
+space:juno,space,mission,Juno,2011,,,,,United States,Runs on sunlight five times further out than we are.,,draft
+space:mangal,space,mission,Mars Orbiter Mission,2013,2022,,,,India,"India reached Mars at the first attempt, for less than some films cost.",,draft
+space:yutu,space,mission,Chang’e 3,2013,,,,,China,"China’s first Moon landing, with a rover called Jade Rabbit.",,draft
+space:hayabusa2,space,mission,Hayabusa2,2014,,,,,Japan,"Shot a crater into an asteroid, collected the dust and set off for another.",,draft
+space:osiris,space,mission,OSIRIS-REx,2016,,,,,United States,"Brought back a handful of Bennu, with the ingredients of life in it.",,draft
+space:insight,space,mission,InSight,2018,2022,,,,United States,Listened to more than a thousand marsquakes.,,draft
+space:parker,space,mission,Parker Solar Probe,2018,,,,,United States,The fastest thing ever built. It flies through the Sun’s outer air.,,draft
+space:bepi,space,mission,BepiColombo,2018,,,,,Others and together,"Two orbiters, one European and one Japanese, on the slow road to Mercury.",,draft
+space:change4,space,mission,Chang’e 4,2018,,,,,China,The first landing on the far side of the Moon.,,draft
+space:hope,space,mission,Hope,2020,,,,,Others and together,The Arab world’s first mission to another planet.,,draft
+space:tianwen,space,mission,Tianwen-1,2020,,,,,China,"China orbited, landed and drove at the first try.",,draft
+space:persev,space,mission,Perseverance and Ingenuity,2020,,,,,United States,"A rover collecting samples, and a helicopter that made 72 flights where five were planned.",,draft
+space:change5,space,mission,Chang’e 5,2020,,,,,China,The first Moon rocks brought home since 1976.,,draft
+space:tiangong,space,crewed mission,Tiangong,2021,,,,,China,China’s own space station.,,draft
+space:dart,space,mission,DART,2021,2022,,,,United States,Hit an asteroid on purpose and changed its path. A good trick to know.,,draft
+space:lucy,space,mission,Lucy,2021,,,,,United States,On its way to asteroids that share Jupiter’s orbit. Named after the fossil.,,draft
+space:webb,space,mission,James Webb Space Telescope,2021,,,,,Others and together,A folded golden mirror that sees galaxies as they were over 13 billion years ago.,,draft
+space:artemis1,space,mission,Artemis I,2022,2022,,,,United States,An empty capsule round the Moon and back.,,draft
+space:juice,space,mission,JUICE,2023,,,,,Europe,"Going to live at Ganymede, a moon bigger than Mercury.",,draft
+space:chandra3,space,mission,Chandrayaan-3,2023,2023,,,,India,The first landing near the Moon’s south pole.,,draft
+space:psyche,space,mission,Psyche,2023,,,,,United States,On its way to an asteroid that seems to be largely metal.,,draft
+space:slim,space,mission,SLIM,2023,2024,,,,Japan,"Landed within about 55 metres of its target, upside down.",,draft
+space:change6,space,mission,Chang’e 6,2024,2024,,,,China,The first samples from the far side.,,draft
+space:clipper,space,mission,Europa Clipper,2024,,,,,United States,Will fly past Europa about fifty times to ask whether something could live there.,,draft
+space:hera,space,mission,Hera,2024,,,,,Europe,Going to inspect the dent that DART made.,,draft
+space:ghost,space,mission,Blue Ghost,2025,2025,,,,United States,The first fully successful Moon landing by a private company.,,draft
+space:tianwen2,space,mission,Tianwen-2,2025,,,,,China,Off to collect a piece of a tiny asteroid that keeps the Earth company.,,draft
+space:artemis2,space,crewed mission,Artemis II,2026,2026,,,,United States,"Four people went round the Moon in April 2026, the first since 1972, and further from home than anybody before them.",,draft
+space:roman,space,mission,Roman Space Telescope,2026,,,,,United States,Launched in August 2026. Sees a hundred times as much sky at once as Hubble.,,draft
+space:mmx,space,mission,MMX,2026,,,,,Japan,"Launched to bring back a sample of Phobos, a moon of Mars.",,draft

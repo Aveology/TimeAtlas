@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>time-atlas</Name>
+  <Repository>time-atlas:latest</Repository>
+  <Registry/>
+  <Network>bridge</Network>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Overview>Films, royal families, music, life on Earth, myths, inventions, space and London on one platform, with a Lab for data and AI projects.</Overview>
+  <Category>Other:</Category>
+  <WebUI>http://[IP]:[PORT:80]/</WebUI>
+  <Icon>http://localhost:8789/icon.png</Icon>
+  <ExtraParams>--restart unless-stopped</ExtraParams>
+  <Config Name="Web page port" Target="80" Default="8789" Mode="tcp" Description="Port to open in your browser" Type="Port" Display="always" Required="true" Mask="false">8789</Config>
+</Container>
