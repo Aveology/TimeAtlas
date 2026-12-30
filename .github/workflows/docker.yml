@@ -41,7 +41,7 @@ jobs:
         with: { context: ., load: true, tags: 'time-atlas:test', cache-from: type=gha, cache-to: 'type=gha,mode=max' }
       - name: Try every page
         run: |
-          docker run -d --name t -p 8789:80 time-atlas:test
+          docker run -d --name atlas-test -p 8789:80 time-atlas:test
           timeout 30 bash -c 'until curl -fs localhost:8789/healthz; do sleep 1; done'
           node -e 'globalThis.self={};require("./site/files.js");console.log(self.FILES.concat("","sw.js","files.js").join("\n"))' > pages
           while read -r p; do curl -fsS -o /dev/null "localhost:8789/$p" || { echo "::error::/$p did not load"; exit 1; }; done < pages
