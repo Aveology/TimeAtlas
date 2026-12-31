@@ -1,12 +1,12 @@
 /* The read-only API, run by nginx's own scripting module (njs) inside the Docker image. See docs/API.md.
-   `atlas` is api/atlas.json, loaded once when nginx starts and never changed. njs is not a browser: keep to plain functions and loops,
-   with no Map, Set, destructuring or spread. Test with: node tools/test-api.js */
+   `atlas` and `index` are atlas.json and index.json, written by tools/export.js, loaded once when nginx starts and never changed. njs is not a browser: keep to plain functions and loops,
+   with no Map, Set, normalize, destructuring or spread. Test with: node tools/test-api.js */
 const V = '/api/v1', MAX = 500;
 const has = function (o, k) { return Object.prototype.hasOwnProperty.call(o, k); };
 const fail = function (code, message) { return { code: code, body: { error: message, help: '/api/v1' } }; };
 const ok = function (body) { return { code: 200, body: body }; };
-const thing = function (id) { return has(atlas.at, id) ? atlas.things[atlas.at[id]] : null; };
-const near = function (id) { return has(atlas.near, id) ? atlas.near[id] : []; };
+const thing = function (id) { return has(index.at, id) ? atlas.things[index.at[id]] : null; };
+const near = function (id) { return has(index.near, id) ? index.near[id] : []; };
 const brief = function (t) { return { id: t.id, name: t.name, kind: t.kind, topic: t.topic, start: t.start }; };
 
 /* one value for each name; a name given twice, or one we do not know, is a mistake worth reporting */
@@ -30,14 +30,15 @@ function read(args, allowed) {
   return { a: out };
 }
 
-const plain = function (s) { return String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
+/* the same folding of accents and case that the exporter used for index.text */
+const plain = function (s) { return s.replace(/[\u0300-\u036f]/g, '').replace(/[^\u0000-\u007f]/g, function (c) { return has(index.fold, c) ? index.fold[c] : c; }).toLowerCase(); };
 const same = function (want, got) { return want === undefined || String(want).toLowerCase() === String(got || '').toLowerCase(); };
 
 function page(all, a, keep) {
   const limit = a.limit || 50, offset = a.offset || 0, items = [];
   let total = 0;
   for (let i = 0; i < all.length; i++) {
-    if (!keep(all[i])) continue;
+    if (!keep(all[i], i)) continue;
     if (total >= offset && items.length < limit) items.push(all[i]);
     total++;
   }
@@ -48,13 +49,13 @@ function things(args) {
   const r = read(args, ['topic', 'kind', 'group', 'status', 'q', 'from', 'to', 'year', 'limit', 'offset']);
   if (r.error) return fail(400, r.error);
   const a = r.a, q = a.q === undefined ? null : plain(a.q);
-  return page(atlas.things, a, function (t) {
+  return page(atlas.things, a, function (t, i) {
     if (!same(a.topic, t.topic) || !same(a.kind, t.kind) || !same(a.group, t.group) || !same(a.status, t.status)) return false;
     if ((a.from !== undefined || a.to !== undefined || a.year !== undefined) && t.start === undefined) return false;
     if (a.from !== undefined && t.start < a.from) return false;
     if (a.to !== undefined && t.start > a.to) return false;
     if (a.year !== undefined && (t.start > a.year || t.end !== undefined && t.end < a.year)) return false;
-    return q === null || plain(t.name + ' ' + (t.summary || '')).indexOf(q) >= 0;
+    return q === null || index.text[i].indexOf(q) >= 0;
   });
 }
 

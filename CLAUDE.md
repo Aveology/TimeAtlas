@@ -14,7 +14,7 @@ Outside `site/`: `app/android` (Capacitor) and `app/desktop` (Electron) wrap the
 
 `api/`: the read-only API in the Docker image, run by nginx (njs). Test with `node tools/test-api.js`. See `docs/API.md`.
 
-After changing any data, or adding or removing a file in `site/`, run `node tools/export.js`. It checks every link and rewrites the shared files, and `api/atlas.json`. GitHub refuses a push where that was forgotten.
+After changing any data, or adding or removing a file in `site/`, run `node tools/export.js`. It checks every link and rewrites the shared files, and the two JSON files in `api/`. GitHub refuses a push where that was forgotten.
 
 `node tools/status.js` lists what may have gone out of date. With `--check` it finds mistakes the exporter cannot see, such as a person with no place on a tree. Two skills in `.claude/skills` use it: `update-atlas` refreshes what is here, and `extend-atlas` adds entries or a whole topic.
 

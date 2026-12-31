@@ -76,6 +76,8 @@ python notebooks/start.py
 
 The Lab lists nine projects with a brief to copy. Suggestions go into `proposals/`, where a checker and then a person look at them before they join the atlas. `AGENTS.md` holds the rules for AI helpers.
 
+Two Claude Code skills come with the project: `/update-atlas` brings the data up to date, and `/extend-atlas` adds entries or a whole new topic. Both [ask before changing anything](docs/BUILD.md#change-it).
+
 ## How far to trust it
 
 This is a project for curiosity, not a reference work. Most entries were written from general knowledge and are still drafts. So far 27 of the 2,582, the reigning royal families, have been checked against a source. The collection also leans towards Europe.

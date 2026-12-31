@@ -112,3 +112,14 @@ GitHub then builds everything, puts the apps on the Releases page and stores the
 ## Change it
 
 Edit the files in `site/`. To look at it, run `python3 -m http.server -d site 8000` and open <http://localhost:8000>. After changing data, or adding or removing a file in `site/`, run `node tools/export.js` and commit what it changes. GitHub stops the image build if that was forgotten. [CLAUDE.md](../CLAUDE.md) explains the code and how to add a topic.
+
+**See what may be out of date:** `node tools/status.js` lists reigns, living people, missions, plans and the newest films. `node tools/status.js --check` finds mistakes the exporter cannot see.
+
+**With Claude Code:** open this folder and use one of the two skills that come with it. Both look things up, show their sources and ask before changing the data.
+
+| Skill | Does |
+|:--|:--|
+| `/update-atlas` | Brings what is here up to date: launches, reigns, royals who have turned 18, films. Add a topic to narrow it, such as `/update-atlas space` |
+| `/extend-atlas` | Adds entries, or a whole new topic, such as `/extend-atlas more African music` |
+
+**Test the API:** `node tools/test-api.js`, or `node tools/test-api.js http://localhost:8789` for a running container.

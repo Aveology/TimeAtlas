@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 /* Tests the API: node tools/test-api.js runs its code here, and node tools/test-api.js http://localhost:8789 asks a running container. */
 const fs = require('fs'), path = require('path'), assert = require('assert/strict');
-const dir = path.join(__dirname, '../api'), base = process.argv[2], data = JSON.parse(fs.readFileSync(dir + '/atlas.json', 'utf8'));
+const dir = path.join(__dirname, '../api'), base = process.argv[2], json = f => JSON.parse(fs.readFileSync(dir + '/' + f, 'utf8')), data = json('atlas.json'), index = json('index.json');
 const get = async (url, method = 'GET') => {
   if (base) { const r = await fetch(base + url, { method }), t = await r.text(); return { code: r.status, body: t ? JSON.parse(t) : null, headers: r.headers }; }
-  globalThis.atlas = data;
+  globalThis.atlas = data; globalThis.index = index;
   const api = (await import('data:text/javascript,' + encodeURIComponent(fs.readFileSync(dir + '/api.js', 'utf8')))).default, u = new URL('http://x' + url), args = {};
   for (const k of new Set(u.searchParams.keys())) { const v = u.searchParams.getAll(k); args[k] = v.length > 1 ? v : v[0]; }
   const a = api.answer(method, decodeURIComponent(u.pathname), args); return { code: a.code, body: JSON.parse(JSON.stringify(a.body)) };
@@ -17,14 +17,14 @@ const tests = {
     for (let o = 0; o < want.length; o += 7) { const r = await get(`/api/v1/things?topic=space&kind=crewed%20mission&limit=7&offset=${o}`); assert.equal(r.body.total, want.length); got.push(...r.body.items.map(t => t.id)); }
     assert.deepEqual(got, want);
   },
-  'search ignores accents and case': async () => { const ids = (await get('/api/v1/things?topic=myths&q=TYR')).body.items.map(t => t.id); assert.ok(ids.includes('myths:tyr')); },
+  'search ignores accents and case': async () => { for (const q of ['TYR', 'týr', 'Ty\u0301r']) assert.ok(((await get('/api/v1/things?topic=myths&q=' + encodeURIComponent(q))).body.items || []).some(t => t.id == 'myths:tyr'), q); },
   'years, BC too': async () => {
     const a = (await get('/api/v1/things?from=-3000&to=-2000&limit=500')).body; assert.ok(a.total > 0 && a.items.every(t => t.start >= -3000 && t.start <= -2000));
     const b = (await get('/api/v1/things?topic=crowns&year=1850&limit=500')).body; assert.ok(b.items.some(t => t.id == 'crowns:p.victoria') && b.items.every(t => t.start <= 1850 && (t.end == null || t.end >= 1850)));
   },
-  'one thing and its links': async () => { const r = (await get('/api/v1/things/crowns:p.victoria')).body; assert.equal(r.thing.id, 'crowns:p.victoria'); assert.equal(r.links.length, data.near['crowns:p.victoria'].length); assert.ok(r.links.every(l => l.thing.name)); },
+  'one thing and its links': async () => { const r = (await get('/api/v1/things/crowns:p.victoria')).body; assert.equal(r.thing.id, 'crowns:p.victoria'); assert.equal(r.links.length, index.near['crowns:p.victoria'].length); assert.ok(r.links.every(l => l.thing.name)); },
   'an id with a slash, plain and escaped': async () => { for (const u of ['films:jurassic/jp1', 'films%3Ajurassic%2Fjp1']) assert.equal((await get('/api/v1/things/' + u)).body.thing.id, 'films:jurassic/jp1'); },
-  'links of one thing': async () => assert.equal((await get('/api/v1/links?thing=life:trex')).body.total, data.near['life:trex'].length),
+  'links of one thing': async () => assert.equal((await get('/api/v1/links?thing=life:trex')).body.total, index.near['life:trex'].length),
   'a path joins up': async () => {
     const r = (await get('/api/v1/path?from=life:trex&to=crowns:p.victoria')).body; assert.ok(r.found && r.length > 1); assert.equal(r.things.length, r.length + 1); assert.equal(r.things[0].id, 'life:trex'); assert.equal(r.things.at(-1).id, 'crowns:p.victoria');
     r.links.forEach((l, i) => assert.deepEqual([l.from, l.to].sort(), [r.things[i].id, r.things[i + 1].id].sort()));
