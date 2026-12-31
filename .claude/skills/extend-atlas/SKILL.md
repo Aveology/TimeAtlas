@@ -37,6 +37,7 @@ The first line of each data file explains its columns. Ids are short, lower case
 | Inventions | `inventions/data.js`, `INV` | `POS`: `[x, y, map x, map y]`. `x` runs in date order, 46 apart. Everything it needs must be older |
 | Life | `life/data.js` | a parent line that branched off earlier |
 | Myths | `myths/data.js` | a god: `STAR`, as an offset from its culture. A culture: also a place in the sky, a year and a note for the timeline. A story: `TALES`, and one line in `TOLD` for each god |
+| Chips and systems | `chips/data.js`: `CHIPS` or `SYS` | what runs on what: one system on one chip in `RUNS`, a rule for a whole family in `FAM`. A pair in `RUNS` wins, and the first rule that fits wins. Start with the family rules, then check each answer in “Will it run?” |
 | London | `london/data.js` | latitude first, then longitude |
 | Links between topics | `data/bridges.txt` | ids on both sides, and a sentence people will want to read |
 

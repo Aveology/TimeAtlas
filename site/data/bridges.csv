@@ -189,3 +189,16 @@ london:zoo,life:eleph,joined to,,Jumbo lived here before he was sold to a circus
 london:kew,life:fern,joined to,,The Victorians were wild about them.,,draft
 london:bigben,inventions:clock,joined to,,Accurate to a second or so. Old pennies adjust it.,,draft
 london:spital,inventions:loom,joined to,,Huguenot silk weavers settled here.,,draft
+chips:i4004,inventions:cpu,same thing as,,"The same thing, seen from two topics.",,draft
+chips:geforce,inventions:gpu,same thing as,,"The same thing, seen from two topics.",,draft
+chips:gf110,inventions:deep,joined to,,Two of these games cards trained AlexNet in 2012.,,draft
+chips:tpu1,inventions:deep,joined to,,Built inside Google to run networks like these.,,draft
+chips:sycamore,inventions:quantum,joined to,,A calculation made out of quantum physics.,,draft
+chips:nextstep,inventions:web,joined to,,The first web server was a NeXT computer.,,draft
+chips:ios,inventions:smart,joined to,,The system inside the iPhone.,,draft
+chips:rad750,space:curiosity,joined to,,"The rover’s brain. It carries two, in case one fails.",,draft
+chips:rad750,space:persev,joined to,,"The rover’s brain, a hardened version of a 1990s Mac chip.",,draft
+chips:rad750,space:webb,joined to,,The computer that runs the telescope.,,draft
+chips:vxworks,space:curiosity,joined to,,The operating system that the rover runs on.,,draft
+chips:vxworks,space:persev,joined to,,The operating system that the rover runs on.,,draft
+chips:pdp10,films:tron/tr1,joined to,,"Some of the film’s images were made on the Foonly F1, a rival’s copy of this machine.",,draft

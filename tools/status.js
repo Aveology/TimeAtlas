@@ -68,6 +68,22 @@ if (args[0] == '--at') {
     if (!space.WHO[r[4]]) bad.push(`space: ${r[0]} has an unknown agency "${r[4]}"`);
     if (+r[2] > YEAR) bad.push(`space: ${r[0]} has not launched. Put it in PLANS.`);
   });
+  const ch = load(['chips/data.js'], '{CHIPS:READ(CHIPS),SYS:READ(SYS),RUNS:READ(RUNS),FAM:READ(FAM),KIND,LANG,HOW,SRC}'), born = {};
+  [...ch.CHIPS, ...ch.SYS].forEach(r => { born[r[0]] = +r[2]; });
+  const sysId = new Set(ch.SYS.map(r => r[0])), chipId = new Set(ch.CHIPS.map(r => r[0])), from = s => ch.SRC[(s || '').split(':')[0]];
+  ch.CHIPS.forEach(r => {
+    if (r.length != 13) bad.push(`chips: ${r[0]} has ${r.length} columns, not 13`);
+    if (!ch.KIND[r[3]]) bad.push(`chips: ${r[0]} has an unknown kind "${r[3]}"`);
+    if (r[3] == 'cpu' && (!ch.LANG[r[8]] || !r[9])) bad.push(`chips: ${r[0]} needs a language from LANG and a level`);
+    if (!(+r[6] >= 0 && +r[6] <= 8)) bad.push(`chips: ${r[0]} needs a lane from 0 to 8`);
+  });
+  ch.SYS.forEach(r => r.length == 9 || bad.push(`chips: ${r[0]} has ${r.length} columns, not 9`));
+  [...ch.CHIPS.map(r => [r, r[7]]), ...ch.SYS.map(r => [r, r[6]])].forEach(([r, p]) => {
+    if (!from(r.at(-1))) bad.push(`chips: ${r[0]} has no source`);
+    p.split(' ').filter(Boolean).forEach(q => { if (!born[q]) bad.push(`chips: ${r[0]} grew out of "${q}", which is not here`); else if (born[q] > +r[2]) bad.push(`chips: ${r[0]} (${r[2]}) grew out of ${q}, which came later (${born[q]})`); });
+  });
+  ch.RUNS.forEach(r => { if (!sysId.has(r[0]) || !chipId.has(r[1]) || !ch.HOW[r[2]] || !from(r.at(-1))) bad.push(`chips: check the RUNS row ${r.slice(0, 3).join('|')}`); });
+  ch.FAM.forEach(r => { if (!sysId.has(r[0]) || !ch.LANG[r[1]] || !ch.HOW[r[4]] || !from(r.at(-1))) bad.push(`chips: check the FAM row ${r.slice(0, 5).join('|')}`); });
   const hub = read('hub.js'), nav = read('shared/nav.js'), exp = fs.readFileSync(path.join(__dirname, 'export.js'), 'utf8'), apps = fs.readFileSync(path.join(__dirname, '../.github/workflows/apps.yml'), 'utf8');
   for (const t of JSON.parse(read('data/topics.json'))) {
     const has = (name, src) => { const i = src.search(new RegExp(`const [^;\\n]*\\b${name}=|\\b${name}=\\{`)); return i >= 0 && new RegExp(`[{,\\n\\s]${t.id}[:(]`).test(src.slice(i)); };
@@ -99,6 +115,11 @@ if (args[0] == '--at') {
   head('Newest inventions and music styles');
   console.log('- ' + rows(load(['inventions/data.js'], 'INV')).filter(r => +r[2] >= 2010).map(r => `${r[1]} (${r[2]})`).join(', '));
   console.log('- ' + rows(load(['music/data.js'], 'GEN')).filter(r => +r[2] >= 2005).map(r => `${r[1]} (${r[2]})`).join(', '));
+  head('Chips and systems: newest of each kind, and pairs still said to run (chips/data.js)');
+  const ch = load(['chips/data.js'], '{CHIPS:READ(CHIPS),SYS:READ(SYS),RUNS:READ(RUNS),FAM:READ(FAM),KIND}');
+  Object.keys(ch.KIND).filter(k => k != 'sys').forEach(k => console.log(`- ${ch.KIND[k][0]}: ` + ch.CHIPS.filter(r => r[3] == k).slice(-3).map(r => `${r[1]} (${r[2]})`).join(', ')));
+  console.log('- Operating system: ' + ch.SYS.slice(-3).map(r => `${r[1]} (${r[2]})`).join(', '));
+  ch.SYS.forEach(s => { const e = ch.RUNS.filter(r => r[0] == s[0] && ['made', 'port'].includes(r[2]) && !r[4]).map(r => r[1]), f = ch.FAM.filter(r => r[0] == s[0] && ['fam', 'port'].includes(r[4]) && !r[6]).map(r => `${r[1]} ${r[2]}-${r[3]}`); if (e.length + f.length) console.log(`- ${s[1]} [${s[0]}] still runs on: ${[...e, ...f].join(', ')}`); });
   head('London since 2000, and still there');
   console.log('- ' + rows(load(['london/data.js'], 'SITES')).filter(r => +r[3] >= 2000 && !r[4]).map(r => `${r[1]} (${r[3]})`).join(', '));
   if (YEAR > 2026) {

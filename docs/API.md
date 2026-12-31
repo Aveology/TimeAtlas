@@ -19,7 +19,7 @@ Replace `atlas.local:8789` with your own server.
 
 | Filter | Means |
 |:--|:--|
-| `topic` | `crowns`, `films`, `music`, `life`, `myths`, `inventions`, `space` or `london` |
+| `topic` | `crowns`, `films`, `music`, `life`, `myths`, `inventions`, `chips`, `space` or `london` |
 | `kind` | such as `person`, `film` or `crewed mission`. `/topics` lists the kinds in each topic |
 | `group` | a wider heading, such as `Europe` in space |
 | `status` | `draft` or `checked` |

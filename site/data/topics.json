@@ -5,6 +5,7 @@
 {"id":"life","name":"Life on Earth","line":"Four billion years of relatives on a planet that would not keep still.","ask":"Are you related to a mushroom?"},
 {"id":"myths","name":"Myths","line":"The night sky of gods, and the stories that keep turning up.","ask":"Why does everybody have a flood?"},
 {"id":"inventions","name":"Inventions","line":"Take anything apart, right back to fire.","ask":"What is inside a smartphone?"},
+{"id":"chips","name":"Chips and systems","line":"Processors, graphics chips, AI chips and quantum processors, and which systems really run on them.","ask":"Could Linux run on that?"},
 {"id":"space","name":"Space","line":"Every step off this planet, on a turning solar system.","ask":"Who has been to Venus?"},
 {"id":"london","name":"London","line":"One Roman bridge, and then two thousand years.","ask":"What did the Great Fire burn?"}
 ]
