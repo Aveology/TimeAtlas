@@ -6,7 +6,7 @@ Static site in `site/`. No framework, no build step, no outside requests. Classi
 - `shared/kit.js`, `kit.css`: the engine for new topics: header, camera (pan, pinch, zoom), labels that avoid one another, moving clock, panels, search, “how are they connected?”.
 - `shared/nav.js`: the all-topics button, links arriving from outside, and doors to other topics.
 - One folder per topic, each with its own look and its own data file. The first line of each data file explains its columns. `films` and `crowns` came first and have their own engines.
-- `lab/`: the Lab.
+- `lab/`: the Lab. `sources/`: who made the data, made from `data/sources.json`.
 - `data/`: the shared data. See `site/data/README.md`.
 - `sw.js`, `files.js`: the offline copy for the installed web app. `files.js` is written by the exporter.
 
@@ -27,9 +27,11 @@ Some files are generated: `music/data.js` positions, `myths/data.js` positions (
 4. Define `window.topicGo`, which receives `{id}` or `{t: year}`.
 5. Add it to `data/topics.json`, to the exporter, to `PF` there, to `LOOK`, `ART`, `PICK` and `NOT` in `hub.js` and to `NM` in `shared/nav.js`.
 6. Join it to the others in `data/bridges.txt`.
+7. Say how it was written, and what it uses, in `data/sources.json`.
 
 ## House rules
 - Each topic keeps its own colours, type and way of moving. Shared parts take their colours from the topic.
+- Credit every outside source in `data/sources.json`, with its maker and licence. The exporter makes the Sources page and `SOURCES.md` from it. Never invent a source.
 - Say what is uncertain. Mark entries `draft` until somebody has checked a source.
 - No song lyrics, film stills, logos or likenesses. All art and sound here is original.
 - Works at 360px and up, touch targets 44px, respects reduced motion.

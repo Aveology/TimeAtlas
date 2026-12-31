@@ -110,6 +110,17 @@ if (args[0] == '--at') {
     when[id] = d;
   });
   mi.P.forEach(r => { if (!when[r[0]] || r.length != 6 || !(+r[1] > 0) || !src(r[5])) bad.push(`minds: check the PRICE row ${r[0]}`); });
+  const en = load(['energy/data.js'], '{W:READ(WAYS),T:READ(TURNS),H:READ(THINGS),L:READ(LANDS),R:READ(RIVER),F:READ(FLOW),STREAM,GROUP,PART,YEARS,EACH,SRC}'), esrc = s => s == 'c:' || en.SRC[(s || '').split(':')[0]], way = new Set(en.W.map(r => r[0])), art = read('energy/draw.js');
+  en.W.forEach(r => {
+    if (r.length != 12 || !en.GROUP[r[2]] || r[5] && !en.STREAM[r[5]] || !esrc(r[11]) || [r[3], r[6], r[7]].some(v => v && isNaN(v))) bad.push(`energy: check the WAYS row ${r[0]}`);
+    if (r[8] && !way.has(r[8])) bad.push(`energy: ${r[0]} grew out of "${r[8]}", which does not exist`);
+    if (!art.includes(`\n${r[0]}(){`)) bad.push(`energy: ${r[0]} has no drawing in draw.js`);
+  });
+  en.T.forEach((r, i) => { if (r.length != 7 || !/^\d{4}(-\d\d){0,2}$/.test(r[2]) || !en.STREAM[r[3]] || r[4] && !way.has(r[4]) || !esrc(r[6])) bad.push(`energy: check the TURNS row ${r[0]}`); if (i && r[2].slice(0, 4) < en.T[i - 1][2].slice(0, 4)) bad.push(`energy: ${r[0]} is out of date order`); });
+  en.H.forEach((r, i) => { if (r.length != 5 || !(+r[2] > 0) || !esrc(r[4]) || i && +r[2] < +en.H[i - 1][2]) bad.push(`energy: check the THINGS row ${r[0]}, smallest first`); });
+  en.R.forEach((r, i) => { const v = r[0].split(' '); if (v.length != 11 || v.some(isNaN) || i && +v[0] <= +en.R[i - 1][0].split(' ')[0]) bad.push(`energy: check the RIVER row ${v[0]}`); });
+  en.L.forEach(r => { if (r.length != 5 || !en.PART[r[2]] || [r[3], r[4]].some(c => c.split(' ').length != en.YEARS.length)) bad.push(`energy: check the LANDS row ${r[0]}`); });
+  if (en.EACH.length != en.YEARS.length || en.F.some(r => r.length != 7)) bad.push('energy: check EACH and FLOW');
   const hub = read('hub.js'), nav = read('shared/nav.js'), exp = fs.readFileSync(path.join(__dirname, 'export.js'), 'utf8'), apps = fs.readFileSync(path.join(__dirname, '../.github/workflows/apps.yml'), 'utf8');
   for (const t of JSON.parse(read('data/topics.json'))) {
     const has = (name, src) => { const i = src.search(new RegExp(`const [^;\\n]*\\b${name}=|\\b${name}=\\{`)); return i >= 0 && new RegExp(`[{,\\n\\s]${t.id}[:(]`).test(src.slice(i)); };
@@ -154,6 +165,10 @@ if (args[0] == '--at') {
   head(`Thinking machines: newest on each tape, and prices read on ${mi.CHECKED} (minds/data.js)`);
   Object.keys(mi.TAPE).forEach(t => console.log(`- ${mi.TAPE[t]}: ` + mi.M.filter(r => r[4] == t).slice(-2).map(r => `${r[1]} (${r[2]})`).join(', ')));
   console.log('- Prices: ' + mi.P.map(r => `${mi.M.find(m => m[0] == r[0])[1]}, ${r[3]}`).join('; '));
+  const en = load(['energy/data.js'], '{T:READ(TURNS),R:READ(RIVER),FROM,YEARS}');
+  head('Energy: the figures come out once a year (energy/data.js)');
+  console.log(`- The river ends in ${en.R.at(-1)[0].split(' ')[0]}, countries in ${en.YEARS.at(-1)}, uses in 2022. Newest turning points: ` + en.T.slice(-3).map(r => `${r[1]} (${r[2]})`).join(', '));
+  Object.values(en.FROM).forEach(f => console.log(`- ${f[0]}`));
   head('London since 2000, and still there');
   console.log('- ' + rows(load(['london/data.js'], 'SITES')).filter(r => +r[3] >= 2000 && !r[4]).map(r => `${r[1]} (${r[3]})`).join(', '));
   if (YEAR > 2026) {

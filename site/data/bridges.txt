@@ -217,3 +217,22 @@ mind:l_deepmind|london:kingsx|In 2026 the lab moved into a new building beside t
 mind:udio|music:hiphop|A parody made with it was heard everywhere during a quarrel between two rappers.
 film:diehard/dh3|god:zeus|The shopkeeper who is dragged into the riddles is named after the god.
 film:halo/hle|god:flood|The parasite in Halo is called the Flood, and the shelter from it is called the Ark.
+energy:steamcoal|invention:steam|A power station is a steam engine that spins a magnet.
+energy:sail|invention:windmill|=
+energy:turbine|invention:windmill|The same idea, with a generator where the millstone was.
+energy:oilway|invention:oil|=
+energy:pv|invention:solar|=
+energy:fission|invention:nuke|=
+energy:faraday|invention:magnet|=
+energy:cells|invention:lion|Many of the cells inside are bigger cousins of the one in your phone.
+energy:holborn|invention:bulb|It was built to light Edison’s new bulbs.
+energy:holborn|london:batter|Battersea did the same job half a century later, for a fifth of London.
+energy:smog|person:eliz2|It came ten months into her reign.
+energy:calder|person:eliz2|She opened it herself.
+energy:cherno|film:diehard/dh5|The film ends in Pripyat, the empty town beside the reactor.
+energy:rtg|space:voyager1|Its warmth has kept the probe talking since 1977.
+energy:vang|space:sputnik|It went up five months after Sputnik 1, and unlike Sputnik it is still there.
+energy:data|mind:gpt4|Data centres train and run models like this one, and AI is one reason they are growing.
+energy:muscle|life:horse|One horse can keep up about one horsepower.
+energy:whale|life:whale|Hunted for the light in its blubber.
+energy:cane|life:grass|Sugar cane is a grass, like wheat and rice.
