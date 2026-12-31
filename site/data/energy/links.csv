@@ -1,0 +1,67 @@
+from,to,kind,year,note,source,status
+energy:trash,energy:steamcoal,grew out of,,,,draft
+energy:fission,energy:steamcoal,grew out of,,,,draft
+energy:rtg,energy:fission,grew out of,,,,draft
+energy:dam,energy:mill,grew out of,,,,draft
+energy:turbine,energy:sail,grew out of,,,,draft
+energy:sea,energy:turbine,grew out of,,,,draft
+energy:tide,energy:mill,grew out of,,,,draft
+energy:mirror,energy:steamcoal,grew out of,,,,draft
+energy:pump,energy:dam,grew out of,,,,draft
+energy:becquerel,energy:pv,was a turning point for,,,,draft
+energy:baku,energy:oilway,was a turning point for,,,,draft
+energy:lamp,energy:oilway,was a turning point for,,,,draft
+energy:drake,energy:oilway,was a turning point for,,,,draft
+energy:holborn,energy:steamcoal,was a turning point for,,,,draft
+energy:pearl,energy:steamcoal,was a turning point for,,,,draft
+energy:vulcan,energy:dam,was a turning point for,,,,draft
+energy:fritts,energy:pv,was a turning point for,,,,draft
+energy:blyth,energy:turbine,was a turning point for,,,,draft
+energy:brush,energy:turbine,was a turning point for,,,,draft
+energy:niagara,energy:dam,was a turning point for,,,,draft
+energy:spindle,energy:oilway,was a turning point for,,,,draft
+energy:larder,energy:rocks,was a turning point for,,,,draft
+energy:courr,energy:steamcoal,was a turning point for,,,,draft
+energy:maadi,energy:mirror,was a turning point for,,,,draft
+energy:hoover,energy:dam,was a turning point for,,,,draft
+energy:smith,energy:turbine,was a turning point for,,,,draft
+energy:benxi,energy:steamcoal,was a turning point for,,,,draft
+energy:pile,energy:fission,was a turning point for,,,,draft
+energy:ghawar,energy:oilway,was a turning point for,,,,draft
+energy:ebr,energy:fission,was a turning point for,,,,draft
+energy:bell,energy:pv,was a turning point for,,,,draft
+energy:obninsk,energy:fission,was a turning point for,,,,draft
+energy:calder,energy:fission,was a turning point for,,,,draft
+energy:gedser,energy:turbine,was a turning point for,,,,draft
+energy:vang,energy:pv,was a turning point for,,,,draft
+energy:wairakei,energy:rocks,was a turning point for,,,,draft
+energy:groningen,energy:gasway,was a turning point for,,,,draft
+energy:pioneer,energy:gasway,was a turning point for,,,,draft
+energy:kariba,energy:dam,was a turning point for,,,,draft
+energy:opec,energy:oilway,was a turning point for,,,,draft
+energy:akosombo,energy:dam,was a turning point for,,,,draft
+energy:rance,energy:tide,was a turning point for,,,,draft
+energy:aberfan,energy:steamcoal,was a turning point for,,,,draft
+energy:aswan,energy:dam,was a turning point for,,,,draft
+energy:embargo,energy:oilway,was a turning point for,,,,draft
+energy:cane75,energy:cane,was a turning point for,,,,draft
+energy:banqiao,energy:dam,was a turning point for,,,,draft
+energy:tmi,energy:fission,was a turning point for,,,,draft
+energy:olkaria,energy:rocks,was a turning point for,,,,draft
+energy:dinorwig,energy:pump,was a turning point for,,,,draft
+energy:itaipu,energy:dam,was a turning point for,,,,draft
+energy:cherno,energy:fission,was a turning point for,,,,draft
+energy:valdez,energy:oilway,was a turning point for,,,,draft
+energy:vindeby,energy:sea,was a turning point for,,,,draft
+energy:limpet,energy:wave,was a turning point for,,,,draft
+energy:deep,energy:oilway,was a turning point for,,,,draft
+energy:fuku,energy:fission,was a turning point for,,,,draft
+energy:three,energy:dam,was a turning point for,,,,draft
+energy:noor,energy:mirror,was a turning point for,,,,draft
+energy:horns,energy:cells,was a turning point for,,,,draft
+energy:turkana,energy:turbine,was a turning point for,,,,draft
+energy:nord,energy:gasway,was a turning point for,,,,draft
+energy:nif,energy:fusion,was a turning point for,,,,draft
+energy:german,energy:fission,was a turning point for,,,,draft
+energy:ratcliffe,energy:steamcoal,was a turning point for,,,,draft
+energy:gerd,energy:dam,was a turning point for,,,,draft

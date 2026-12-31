@@ -19,7 +19,7 @@ Replace `atlas.local:8789` with your own server.
 
 | Filter | Means |
 |:--|:--|
-| `topic` | `crowns`, `films`, `music`, `life`, `myths`, `inventions`, `chips`, `minds`, `space` or `london` |
+| `topic` | `crowns`, `films`, `music`, `life`, `myths`, `inventions`, `chips`, `minds`, `energy`, `space` or `london` |
 | `kind` | such as `person`, `film` or `crewed mission`. `/topics` lists the kinds in each topic |
 | `group` | a wider heading, such as `Europe` in space |
 | `status` | `draft` or `checked` |
@@ -67,6 +67,7 @@ links = pd.DataFrame(atlas["links"])
 ## Good to know
 
 - **Mistakes** return 400, 404 or 405 with a sentence in `error`. An unknown filter is an error, so a typing slip does not quietly return everything.
-- **Trust:** nearly every entry is a `draft`, written from general knowledge. Show or filter `status`.
+- **Trust:** nearly every entry is a `draft`, which nobody has reviewed. Entries with a `source` were written from it, and the rest from general knowledge. Show or filter `status`.
+- **Credit:** if you publish the data, pass on the credits and licences in [SOURCES.md](../SOURCES.md).
 - **Access:** any web page or program that can reach the server can read the API. It holds only what the site shows. If you put the site behind a password, the API is behind it too.
 - **Updates:** the data is part of the image, so it changes when you update the container.

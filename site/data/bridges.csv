@@ -217,3 +217,22 @@ minds:l_deepmind,london:kingsx,joined to,,In 2026 the lab moved into a new build
 minds:udio,music:hiphop,joined to,,A parody made with it was heard everywhere during a quarrel between two rappers.,,draft
 films:diehard/dh3,myths:zeus,joined to,,The shopkeeper who is dragged into the riddles is named after the god.,,draft
 films:halo/hle,myths:flood,joined to,,"The parasite in Halo is called the Flood, and the shelter from it is called the Ark.",,draft
+energy:steamcoal,inventions:steam,joined to,,A power station is a steam engine that spins a magnet.,,draft
+energy:sail,inventions:windmill,same thing as,,"The same thing, seen from two topics.",,draft
+energy:turbine,inventions:windmill,joined to,,"The same idea, with a generator where the millstone was.",,draft
+energy:oilway,inventions:oil,same thing as,,"The same thing, seen from two topics.",,draft
+energy:pv,inventions:solar,same thing as,,"The same thing, seen from two topics.",,draft
+energy:fission,inventions:nuke,same thing as,,"The same thing, seen from two topics.",,draft
+energy:faraday,inventions:magnet,same thing as,,"The same thing, seen from two topics.",,draft
+energy:cells,inventions:lion,joined to,,Many of the cells inside are bigger cousins of the one in your phone.,,draft
+energy:holborn,inventions:bulb,joined to,,It was built to light Edison’s new bulbs.,,draft
+energy:holborn,london:batter,joined to,,"Battersea did the same job half a century later, for a fifth of London.",,draft
+energy:smog,crowns:p.eliz2,joined to,,It came ten months into her reign.,,draft
+energy:calder,crowns:p.eliz2,joined to,,She opened it herself.,,draft
+energy:cherno,films:diehard/dh5,joined to,,"The film ends in Pripyat, the empty town beside the reactor.",,draft
+energy:rtg,space:voyager1,joined to,,Its warmth has kept the probe talking since 1977.,,draft
+energy:vang,space:sputnik,joined to,,"It went up five months after Sputnik 1, and unlike Sputnik it is still there.",,draft
+energy:data,minds:gpt4,joined to,,"Data centres train and run models like this one, and AI is one reason they are growing.",,draft
+energy:muscle,life:horse,joined to,,One horse can keep up about one horsepower.,,draft
+energy:whale,life:whale,joined to,,Hunted for the light in its blubber.,,draft
+energy:cane,life:grass,joined to,,"Sugar cane is a grass, like wheat and rice.",,draft

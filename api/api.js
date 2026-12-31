@@ -111,7 +111,7 @@ function answer(method, uri, args) {
   const p = uri.replace(/\/+$/, '');
   if (p === '/api' || p === V) return ok({
     name: 'Time Atlas', version: 1, things: atlas.things.length, links: atlas.links.length,
-    note: 'A small, hand-picked collection. Entries marked draft were written from general knowledge and have not been checked against a source.',
+    note: 'A small, hand-picked collection. Nobody has reviewed the entries marked draft. Those with a source were written from it, and the rest from general knowledge. Credits and licences: SOURCES.md in the repository.',
     endpoints: [V + '/topics', V + '/things', V + '/things/{id}', V + '/links', V + '/path?from={id}&to={id}', V + '/atlas.json', V + '/openapi.json']
   });
   if (p === V + '/topics') return ok({ total: atlas.topics.length, items: atlas.topics });
