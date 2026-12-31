@@ -12,7 +12,11 @@ Static site in `site/`. No framework, no build step, no outside requests. Classi
 
 Outside `site/`: `app/android` (Capacitor) and `app/desktop` (Electron) wrap the same pages, and `.github/workflows` builds them and the Docker image. See `docs/BUILD.md`.
 
-After changing any data, or adding or removing a file in `site/`, run `node tools/export.js`. It checks every link and rewrites the shared files. GitHub refuses a push where that was forgotten.
+`api/`: the read-only API in the Docker image, run by nginx (njs). Test with `node tools/test-api.js`. See `docs/API.md`.
+
+After changing any data, or adding or removing a file in `site/`, run `node tools/export.js`. It checks every link and rewrites the shared files, and the two JSON files in `api/`. GitHub refuses a push where that was forgotten.
+
+`node tools/status.js` lists what may have gone out of date. With `--check` it finds mistakes the exporter cannot see, such as a person with no place on a tree. Two skills in `.claude/skills` use it: `update-atlas` refreshes what is here, and `extend-atlas` adds entries or a whole topic.
 
 Some files are generated: `music/data.js` positions, `myths/data.js` positions (`STAR`), `inventions/data.js` positions (`POS`), `life/plates.js`, `crowns/geo.js` and `crowns/trees.js`. New entries in those topics need a position added by hand, near something related.
 

@@ -8,6 +8,8 @@ Made by `node tools/export.js` from each topic's own files. Do not edit the CSV 
 - `catalog.json`: counts for each topic
 - `all.js`, `doors.js`: the same data, packed for the web pages
 
+The Docker version also serves all of this as JSON: see `docs/API.md` in the repository.
+
 Written by hand, and safe to edit: `bridges.txt`, `topics.json`, `countries.csv`, `accepted-links.csv`, `checked.csv`.
 
 ## Things

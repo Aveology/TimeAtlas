@@ -21,11 +21,15 @@ jobs:
       - name: Check every link, and that the shared files are up to date
         run: |
           node tools/export.js
-          if [ -n "$(git status --porcelain site)" ]; then
-            git status --short site
+          if [ -n "$(git status --porcelain site api)" ]; then
+            git status --short site api
             echo "::error::The shared files are out of date. Run: node tools/export.js, then commit the result."
             exit 1
           fi
+      - name: Find mistakes the exporter cannot see, and test the API
+        run: |
+          node tools/status.js --check
+          node tools/test-api.js
   image:
     needs: data
     runs-on: ubuntu-latest
@@ -46,6 +50,8 @@ jobs:
           node -e 'globalThis.self={};require("./site/files.js");console.log(self.FILES.concat("","sw.js","files.js").join("\n"))' > pages
           while read -r p; do curl -fsS -o /dev/null "localhost:8789/$p" || { echo "::error::/$p did not load"; exit 1; }; done < pages
           echo "$(wc -l < pages) files served"
+      - name: Ask the API in the container
+        run: node tools/test-api.js http://localhost:8789 || { docker logs atlas-test; exit 1; }
       - name: Names for the image
         id: meta
         uses: docker/metadata-action@v6

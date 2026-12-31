@@ -56,6 +56,17 @@ python3 -m http.server -d site 8000
 
 Then open <http://localhost:8000>. It works on phones, tablets and computers.
 
+## Read the data from your own programs
+
+The Docker version has a small read-only API, with no key and no account:
+
+```bash
+curl "http://YOUR-SERVER-IP:8789/api/v1/things?topic=space&year=1969"
+curl "http://YOUR-SERVER-IP:8789/api/v1/path?from=life:trex&to=crowns:p.victoria"
+```
+
+**[All the addresses and filters](docs/API.md)**
+
 ## Data and AI projects
 
 ```bash
@@ -64,6 +75,8 @@ python notebooks/start.py
 ```
 
 The Lab lists nine projects with a brief to copy. Suggestions go into `proposals/`, where a checker and then a person look at them before they join the atlas. `AGENTS.md` holds the rules for AI helpers.
+
+Two Claude Code skills come with the project: `/update-atlas` brings the data up to date, and `/extend-atlas` adds entries or a whole new topic. Both [ask before changing anything](docs/BUILD.md#change-it).
 
 ## How far to trust it
 
