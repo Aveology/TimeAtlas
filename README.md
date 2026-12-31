@@ -10,7 +10,7 @@
 
 What did Bach do for Amy Winehouse? Are you related to a mushroom? How do you get from *Tyrannosaurus rex* to Queen Victoria?
 
-Time Atlas is an interactive way to explore big subjects through time. Each topic has its own look and its own way of moving. Underneath, they all share the same data: **2,877 things and 5,106 links between them**. So a question can start in one topic and finish in another.
+Time Atlas is an interactive way to explore big subjects through time. Each topic has its own look and its own way of moving. Underneath, they all share the same data: **2,928 things and 5,178 links between them**. So a question can start in one topic and finish in another.
 
 ## Press play
 
@@ -22,7 +22,7 @@ Every place on the London map has a date, so you can watch the city grow from on
 
 | | |
 |:--|:--|
-| <img src="docs/images/crowns.png" alt="World map and timeline of ruling families in AD 117"><br>**Crowns and families**<br>Who ruled, who married whom, and how the map kept changing. | <img src="docs/images/films.png" alt="Films joined by coloured lines, placed by the year they are set"><br>**Films**<br>Fourteen film worlds on one clock, placed by when they are set. |
+| <img src="docs/images/crowns.png" alt="World map and timeline of ruling families in AD 117"><br>**Crowns and families**<br>Who ruled, who married whom, and how the map kept changing. | <img src="docs/images/films.png" alt="Films joined by coloured lines, placed by the year they are set"><br>**Films**<br>Sixteen film worlds on one clock, placed by when they are set. |
 | <img src="docs/images/music.png" alt="A giant vinyl record with music styles as rays from the centre"><br>**Music**<br>Seventy-eight styles on one giant record. The centre is the past and the edge is today. | <img src="docs/images/life.jpg" alt="A globe showing the continents 100 million years ago"><br>**Life on Earth**<br>Four billion years of relatives, on a planet whose continents drift as you watch. |
 | <img src="docs/images/myths.png" alt="Constellations of gods, with the flood story traced between cultures"><br>**Myths and gods**<br>Fourteen cultures as constellations. Follow one story, like the great flood, across the sky. | <img src="docs/images/inventions.png" alt="A smartphone taken apart into the inventions it needed"><br>**Inventions**<br>Take a smartphone apart and find 60 earlier inventions, right back to fire and rope. |
 | <img src="docs/images/space.jpg" alt="The solar system with the paths of missions leaving Earth"><br>**Space**<br>Eighty-three missions leaving Earth, on a turning solar system. | <img src="docs/images/london.png" alt="London in 1666 with the area burnt by the Great Fire in red"><br>**London**<br>Two thousand years on one map, with the Great Fire, the lost rivers and the Tube. |
@@ -81,7 +81,7 @@ Two Claude Code skills come with the project: `/update-atlas` brings the data up
 
 ## How far to trust it
 
-This is a project for curiosity, not a reference work. Most entries were written from general knowledge and are still drafts. The chips and thinking machines topics were written from sources, mostly Wikipedia, and each entry links to its own, but nobody has reviewed them yet. AI prices and scores are a snapshot from 31 December 2026 and go out of date quickly. So far 27 of the 2,877, the reigning royal families, have been checked against a source. The collection also leans towards Europe.
+This is a project for curiosity, not a reference work. Most entries were written from general knowledge and are still drafts. The chips and thinking machines topics were written from sources, mostly Wikipedia, and each entry links to its own. Die Hard and Halo were written from Wikipedia and Halopedia too, but nobody has reviewed them yet. AI prices and scores are a snapshot from 31 December 2026 and go out of date quickly. So far 27 of the 2,928, the reigning royal families, have been checked against a source. The collection also leans towards Europe.
 
 **Spotted a mistake, or something missing?** [Open an issue](https://github.com/Aveology/TimeAtlas/issues/new) and include a source if you have one. Corrections are the most useful thing you can send.
 

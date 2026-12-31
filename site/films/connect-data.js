@@ -80,27 +80,30 @@ limb:['Robot limbs',2,'Powered arms and hands respond to the wearer’s own musc
 multi:['Other universes',0,'Some physicists take the idea seriously. There is no evidence for it, and no way across.',['mcu|v2']],
 doom:['World-ending weapons',2,'The one entry here that we finished. Nuclear weapons have existed since 1945.',['starwars|s5']],
 virus:['Man-made plagues',1,'Harmless edited viruses are used to deliver medicine. Making dangerous ones stronger is tightly restricted and hotly argued about.',[]],
+hack:['Attacks through the network',2,'It has been done. In December 2015 hackers cut off the power to about 230,000 customers in Ukraine for up to six hours. Nobody has yet done it to a whole country.',['diehard|fs1']],
 terra:['Remaking planets',0,'We have changed one planet’s climate by accident. Doing it on purpose elsewhere is only a proposal.',['dune|u1','dune|u2']]};
 const TAGS={
 starwars:'e1:andr holo beam ftl,e2:clone holo andr limb,e3:clone limb beam,e4:doom holo beam ftl andr,e5:limb cryo ftl beam,e6:doom car beam,e7:doom beam ftl,e8:holo ftl,e9:clone doom,tcw:clone link beam,tbb:clone gene,maul:limb,solo:andr ftl,obi:limb holo,and:doom andr,reb:ftl beam,rog:doom andr,man:clone suit andr,bob:suit limb,ahso:ftl andr,ske:andr ftl,mag:suit clone',
 bladerunner:'b1:andr gene mem car,b2:andr holo mem car,bbo:andr,bbl:andr mem,bnd:andr,bnr:andr,b99:andr mem gene',
 dune:'d1:suit gene ftl,d2:gene terra,d3:clone ftl,dp:ai gene',
 mcu:'m5:gene cryo beam,m21:mem ftl beam,m1:suit ai,m3:suit ai,m2:gene,m4:ftl,m6:suit ftl,m7:suit gene,m8:doom,m9:ai limb cryo,m10:gene ftl,m15:terra ftl,m11:ai andr suit,m12:suit,m13:suit limb,m24:link,m18:suit,m16:suit,m14:multi time,m17:ftl,m20:suit,m19:doom suit,m22:time suit multi,m23:holo suit,m26:andr terra,m27:multi,m28:multi,m30:suit,m32:gene,m31:multi,m33:ftl,m34:multi time gene,m35:gene,m36:gene,m37:multi ftl doom andr,m38:gene link,m39:multi doom,wv:sim andr mem,fws:limb gene,lok:time multi',
-bsg:'g0:ai andr doom ftl,g1:andr ai,g2:ftl andr,g3:andr ftl,g4:andr ftl gene,cap:ai mem sim andr,bac:ai,raz:andr,pla:andr mem',
+bsg:'g0:ai andr doom ftl hack,g1:andr ai,g2:ftl andr,g3:andr ftl,g4:andr ftl gene,cap:ai mem sim andr,bac:ai,raz:andr,pla:andr mem',
 alien:'a1:andr cryo gene,a2:andr cryo gene,a3:andr cryo,a4:andr cryo gene,a5:suit cryo andr,a6:cryo andr,a7:clone gene andr,aea:andr mem limb,prd:beam,avp:beam,bad:andr beam,pr2:beam,avr:gene doom,tpr:gene,kok:cryo',
-term:'t1:ai andr time,t2:ai andr time,t3:ai andr doom time,t4:ai andr limb,t5:time ai andr,t6:time ai andr limb,tsc:time ai andr,tzr:ai andr time doom',
+term:'t1:ai andr time,t2:ai andr time,t3:ai andr doom time hack,t4:ai andr limb,t5:time ai andr,t6:time ai andr limb,tsc:time ai andr,tzr:ai andr time doom',
 bttf:'f1:time,f2:time car holo,f3:time',
 trek:'s1:ai ftl,s2:gene terra,s3:terra,s4:time ftl,s5:ftl,s7:ftl,s8:time ftl andr limb,s9:holo,s10:clone andr,s11:time multi doom,s12:cryo gene,s13:ftl,to:ftl gene cryo,tn:ftl andr holo sim time,ds:ftl gene,en:ftl gene',
 matrix:'x1:ai sim link,x2:ai sim,x3:ai sim suit,x4:ai sim link,ani:ai andr doom',
 avatar:'p1:link cryo suit,p2:mem link suit,p3:link suit',
 apes:'z1:time cryo doom,z2:doom,z3:time,z5:doom,z6:gene virus,z7:virus,z8:virus,z9:virus',
 jurassic:'jp1:clone gene,jp2:clone,jp3:clone,jp4:gene clone,jp5:clone gene,jp6:gene clone,jp7:gene clone',
-tron:'tr1:ai sim,tr2:ai sim,tr3:ai sim andr'};
+tron:'tr1:ai sim,tr2:ai sim,tr3:ai sim andr',
+diehard:'dh4:hack,dh5:doom',
+halo:'hfr:clone gene suit ftl,hfd:suit ftl,hs1:ai clone gene holo link suit ftl,hs2:ai suit doom ftl,hnf:doom holo suit ftl,hle:ai clone doom suit ftl'};
 /* People who join series together: [name, what they did, films] */
 const PEOPLE=[
 ['Zoe Saldaña','is in','mcu:m10 m15 m19 m22 m32,avatar:p1 p2 p3,trek:s11 s12 s13'],
 ['Harrison Ford','is in','starwars:e4 e5 e6 e7,bladerunner:b1 b2,mcu:m35'],
-['Samuel L. Jackson','is in','starwars:e1 e2 e3,mcu:m1 m3 m6 m9 m11 m19 m21 m23 m33,jurassic:jp1'],
+['Samuel L. Jackson','is in','starwars:e1 e2 e3,mcu:m1 m3 m6 m9 m11 m19 m21 m23 m33,jurassic:jp1,diehard:dh3'],
 ['Sigourney Weaver','is in','alien:a3 a5 a6 a7,avatar:p1 p2 p3,starwars:mag'],
 ['James Cameron','directed','alien:a5,term:t1 t2,avatar:p1 p2 p3'],
 ['Ridley Scott','directed','alien:a1 a2 a3,bladerunner:b1'],
@@ -140,6 +143,15 @@ const PEOPLE=[
 ['Pedro Pascal','is in','starwars:man mag,mcu:m37 m39'],
 ['Walton Goggins','is in','alien:prs,mcu:m20'],
 ['Michelle Yeoh','is in','bladerunner:b99,mcu:m25'],
+['Robert Patrick','is in','diehard:dh2,term:t2'],
+['Colm Meaney','is in','diehard:dh2,trek:tn ds'],
+['Timothy Olyphant','is in','diehard:dh4,starwars:man bob,alien:aea'],
+['Cliff Curtis','is in','diehard:dh4,avatar:p2 p3'],
+['Mary Elizabeth Winstead','is in','diehard:dh4 dh5,starwars:ahso'],
+['Jai Courtney','is in','diehard:dh5,term:t5'],
+['Danny Sapani','is in','halo:hs1 hs2,mcu:m18,starwars:e8'],
+['John McTiernan','directed','diehard:dh1 dh3,alien:prd'],
+['Sergio Mimica-Gezzan','directed for','halo:hnf,term:tsc'],
 ['J.J. Abrams','directed','trek:s11 s12,starwars:e7 e9'],
 ['Taika Waititi','directed','mcu:m17 m29,starwars:man'],
 ['Gareth Edwards','directed','starwars:rog,jurassic:jp7'],
@@ -148,6 +160,6 @@ const PEOPLE=[
 const STORY={mask:'A secret identity',puppet:'The hidden hand',sacrifice:'A sacrifice',fall:'A fall from grace',return:'Someone comes back',exile:'Cast out',bond:'An unlikely bond',takeover:'It all collapses',twins:'A secret double',versions:'Two versions of the truth',usurp:'The student takes the throne',find:'A discovery that changes everything',army:'A ready-made army',battle:'The big battle',sunrise:'A new dawn'};
 /* How far from home: 0 Earth, 1 the next star, 2 deep space, 3 another galaxy, 4 outside our reality */
 const RINGN=['On Earth','The next star along','Deep space','Another galaxy','Outside our reality'];
-const RING={starwars:3,bladerunner:0,dune:2,mcu:0,bsg:2,alien:2,term:0,bttf:0,trek:2,matrix:4,avatar:1,apes:0,jurassic:0,tron:4};
+const RING={starwars:3,bladerunner:0,dune:2,mcu:0,bsg:2,alien:2,term:0,bttf:0,trek:2,matrix:4,avatar:1,apes:0,jurassic:0,tron:4,diehard:0,halo:2};
 const RINGX={'mcu|m10':2,'mcu|m15':2,'mcu|m32':2,'mcu|m33':2,'mcu|m17':2,'mcu|m8':2,'mcu|m21':2,'mcu|m37':4,'mcu|m34':4,'mcu|m28':4,'mcu|m31':4,'mcu|lok':4,'mcu|m39':4,'alien|aea':0,'alien|prd':0,'alien|pry':0,'alien|avp':0,'alien|pr2':0,'alien|avr':0,'alien|tpr':0,'alien|kok':0,'trek|s4':0,'trek|s8':0,'matrix|ani':0,'tron|tr3':0};
-const CPICK={Highlights:'starwars|e4 starwars|e5 starwars|e7 mcu|m1 mcu|m6 mcu|m10 mcu|m17 mcu|m22 bladerunner|b1 bladerunner|b2 dune|d1 dune|d2 bsg|g0 bsg|g4 alien|a3 alien|a5 alien|a1 term|t1 term|t2 bttf|f1 bttf|f2 trek|s3 trek|s11 trek|s13 matrix|x1 avatar|p1 apes|z1 apes|z6 jurassic|jp1 jurassic|jp4 tron|tr1 tron|tr3'};
+const CPICK={Highlights:'starwars|e4 starwars|e5 starwars|e7 mcu|m1 mcu|m6 mcu|m10 mcu|m17 mcu|m22 bladerunner|b1 bladerunner|b2 dune|d1 dune|d2 bsg|g0 bsg|g4 alien|a3 alien|a5 alien|a1 term|t1 term|t2 bttf|f1 bttf|f2 trek|s3 trek|s11 trek|s13 matrix|x1 avatar|p1 apes|z1 apes|z6 jurassic|jp1 jurassic|jp4 tron|tr1 tron|tr3 diehard|dh1 diehard|dh4 halo|hs1'};

@@ -215,3 +215,5 @@ mind:transformer|artist:beatles|The title of the paper nods to “All You Need I
 mind:kimi|artist:floyd|The company is named after their album “The Dark Side of the Moon”.
 mind:l_deepmind|london:kingsx|In 2026 the lab moved into a new building beside the station.
 mind:udio|music:hiphop|A parody made with it was heard everywhere during a quarrel between two rappers.
+film:diehard/dh3|god:zeus|The shopkeeper who is dragged into the riddles is named after the god.
+film:halo/hle|god:flood|The parasite in Halo is called the Flood, and the shelter from it is called the Ark.
