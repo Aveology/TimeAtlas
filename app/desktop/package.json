@@ -2,7 +2,7 @@
   "name": "time-atlas",
   "productName": "Time Atlas",
   "version": "0.0.1",
-  "description": "Nine worlds that share one set of facts",
+  "description": "Ten worlds that share one set of facts",
   "author": "Aveology",
   "private": true,
   "main": "main.js",

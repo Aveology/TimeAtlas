@@ -2,15 +2,15 @@
 
 # Time Atlas
 
-**Nine worlds that share one set of facts. Step into one, or join them up.**
+**Ten worlds that share one set of facts. Step into one, or join them up.**
 
-<img src="docs/images/home.png" alt="The Time Atlas front page: nine tall illustrated panels for crowns, films, music, life on Earth, myths, inventions, chips and systems, space and London" width="100%">
+<img src="docs/images/home.png" alt="The Time Atlas front page: ten tall illustrated panels for crowns, films, music, life on Earth, myths, inventions, chips and systems, thinking machines, space and London" width="100%">
 
 </div>
 
 What did Bach do for Amy Winehouse? Are you related to a mushroom? How do you get from *Tyrannosaurus rex* to Queen Victoria?
 
-Time Atlas is an interactive way to explore big subjects through time. Each topic has its own look and its own way of moving. Underneath, they all share the same data: **2,722 things and 4,947 links between them**. So a question can start in one topic and finish in another.
+Time Atlas is an interactive way to explore big subjects through time. Each topic has its own look and its own way of moving. Underneath, they all share the same data: **2,877 things and 5,106 links between them**. So a question can start in one topic and finish in another.
 
 ## Press play
 
@@ -26,7 +26,7 @@ Every place on the London map has a date, so you can watch the city grow from on
 | <img src="docs/images/music.png" alt="A giant vinyl record with music styles as rays from the centre"><br>**Music**<br>Seventy-eight styles on one giant record. The centre is the past and the edge is today. | <img src="docs/images/life.jpg" alt="A globe showing the continents 100 million years ago"><br>**Life on Earth**<br>Four billion years of relatives, on a planet whose continents drift as you watch. |
 | <img src="docs/images/myths.png" alt="Constellations of gods, with the flood story traced between cultures"><br>**Myths and gods**<br>Fourteen cultures as constellations. Follow one story, like the great flood, across the sky. | <img src="docs/images/inventions.png" alt="A smartphone taken apart into the inventions it needed"><br>**Inventions**<br>Take a smartphone apart and find 60 earlier inventions, right back to fire and rope. |
 | <img src="docs/images/space.jpg" alt="The solar system with the paths of missions leaving Earth"><br>**Space**<br>Eighty-three missions leaving Earth, on a turning solar system. | <img src="docs/images/london.png" alt="London in 1666 with the area burnt by the Great Fire in red"><br>**London**<br>Two thousand years on one map, with the Great Fire, the lost rivers and the Tube. |
-| <img src="docs/images/chips.png" alt="A green circuit board with Linux in the middle, joined to the processors it runs on"><br>**Chips and systems**<br>A hundred and three chips, from cabinets to quantum, and which of 37 operating systems really run on them. | |
+| <img src="docs/images/chips.png" alt="A green circuit board with Linux in the middle, joined to the processors it runs on"><br>**Chips and systems**<br>A hundred and three chips, from cabinets to quantum, and which of 37 operating systems really run on them. | <img src="docs/images/minds.png" alt="Eight piles showing what one dollar makes: pages of words, pictures, seconds of video, songs and speech"><br>**Thinking machines**<br>A hundred and fifty-five steps in AI, from a maze-solving mouse to models that make words, pictures, films and songs, and what a dollar buys. |
 
 ## Join them up
 
@@ -81,12 +81,14 @@ Two Claude Code skills come with the project: `/update-atlas` brings the data up
 
 ## How far to trust it
 
-This is a project for curiosity, not a reference work. Most entries were written from general knowledge and are still drafts. The chips topic was written from sources, mostly Wikipedia, and each entry links to its own, but nobody has reviewed it yet. So far 27 of the 2,722, the reigning royal families, have been checked against a source. The collection also leans towards Europe.
+This is a project for curiosity, not a reference work. Most entries were written from general knowledge and are still drafts. The chips and thinking machines topics were written from sources, mostly Wikipedia, and each entry links to its own, but nobody has reviewed them yet. AI prices and scores are a snapshot from 31 December 2026 and go out of date quickly. So far 27 of the 2,877, the reigning royal families, have been checked against a source. The collection also leans towards Europe.
 
 **Spotted a mistake, or something missing?** [Open an issue](https://github.com/Aveology/TimeAtlas/issues/new) and include a source if you have one. Corrections are the most useful thing you can send.
 
 ---
 
 <sub>Moving continents: plate model of Merdith and others (2021), CC BY 4.0. Country shapes: Natural Earth, public domain. Fonts: SIL Open Font License, see `site/fonts`.</sub>
+
+<sub>AI training figures and scores: Epoch AI, [Data on AI models](https://epoch.ai/data/ai-models) and [Capabilities & benchmarking](https://epoch.ai/benchmarks), CC BY 4.0. Scores are rounded.</sub>
 
 <sub>Film titles belong to their owners. This is an unofficial project, and all the artwork in it is original.</sub>

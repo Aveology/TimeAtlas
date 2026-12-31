@@ -1,7 +1,7 @@
 ---
 name: update-atlas
 description: Review the Time Atlas data that already exists and bring it up to date with the real world - space launches and mission endings, reigns, deaths and royals who have turned 18, newly released or delayed films, and places that opened or closed. Use when asked to refresh, update, review or check the data, to see what has changed since the last review, or for a yearly or monthly review. For content on subjects the atlas does not cover yet, or a whole new topic, use extend-atlas.
-argument-hint: "[space | crowns | films | london | chips | all]"
+argument-hint: "[space | crowns | films | london | chips | minds | all]"
 ---
 
 # Update the atlas
@@ -33,6 +33,7 @@ Run independent searches together. Prefer the first kind of source; use a second
 | Films | Did each film marked not out yet come out, and when? Any new entry in the fourteen series? | the studio or distributor; the BFI or AFI catalogue |
 | London | Did anything listed close, or a landmark open? | the place's own site; TfL; Historic England |
 | Chips and systems | Has a system dropped a chip it is said to run on (`until`), or gained one? Did a new system, processor, AI chip or quantum processor come out that belongs beside these? | the system's own release notes and list of supported hardware; the maker's page; Wikipedia |
+| Thinking machines | Has a price in `PRICE` changed? Was a model switched off? Did a maker on the tapes bring out a model that matters, in words, pictures, sound or video? Has Epoch AI changed a score or a training figure? Then change `CHECKED` | the maker's own price list and announcement; Epoch AI's data files; Wikipedia |
 | Inventions, music, life | Only when something is plainly established, not just announced. Usually nothing. | journals, museums, university pages |
 
 If the web cannot be reached, stop and say so. Do not fill the gap from memory.

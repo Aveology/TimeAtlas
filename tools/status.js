@@ -84,6 +84,22 @@ if (args[0] == '--at') {
   });
   ch.RUNS.forEach(r => { if (!sysId.has(r[0]) || !chipId.has(r[1]) || !ch.HOW[r[2]] || !from(r.at(-1))) bad.push(`chips: check the RUNS row ${r.slice(0, 3).join('|')}`); });
   ch.FAM.forEach(r => { if (!sysId.has(r[0]) || !ch.LANG[r[1]] || !ch.HOW[r[4]] || !from(r.at(-1))) bad.push(`chips: check the FAM row ${r.slice(0, 5).join('|')}`); });
+  const mi = load(['minds/data.js'], '{M:READ(MODELS),P:READ(PRICE),TAPE,MAKES,SRC}'), when = {}, src = s => mi.SRC[(s || '').split(':')[0]];
+  let prev = '';
+  mi.M.forEach(r => {
+    const [id, , d, off, tape, , makes, parents, sums, sure, score] = r;
+    if (r.length != 14) bad.push(`minds: ${id} has ${r.length} columns, not 14`);
+    if (!/^\d{4}(-\d\d){0,2}$/.test(d) || off && !/^\d{4}(-\d\d){0,2}$/.test(off)) bad.push(`minds: ${id} has a date that is not 2026, 2026-12 or 2026-12-31`);
+    if (d.slice(0, 4) < prev.slice(0, 4)) bad.push(`minds: ${id} is out of date order`);
+    prev = d;
+    if (!mi.TAPE[tape]) bad.push(`minds: ${id} is on a tape that does not exist, "${tape}"`);
+    if (makes.split(' ').some(k => !mi.MAKES[k])) bad.push(`minds: ${id} makes something that is not in MAKES`);
+    if (sums && (isNaN(sums) || !'clsu'.includes(sure || '?')) || score && isNaN(score)) bad.push(`minds: check the figures of ${id}`);
+    if (!src(r.at(-1))) bad.push(`minds: ${id} has no source`);
+    parents.split(' ').filter(Boolean).forEach(q => { if (!when[q]) bad.push(`minds: ${id} grew out of "${q}", which is not above it`); });
+    when[id] = d;
+  });
+  mi.P.forEach(r => { if (!when[r[0]] || r.length != 6 || !(+r[1] > 0) || !src(r[5])) bad.push(`minds: check the PRICE row ${r[0]}`); });
   const hub = read('hub.js'), nav = read('shared/nav.js'), exp = fs.readFileSync(path.join(__dirname, 'export.js'), 'utf8'), apps = fs.readFileSync(path.join(__dirname, '../.github/workflows/apps.yml'), 'utf8');
   for (const t of JSON.parse(read('data/topics.json'))) {
     const has = (name, src) => { const i = src.search(new RegExp(`const [^;\\n]*\\b${name}=|\\b${name}=\\{`)); return i >= 0 && new RegExp(`[{,\\n\\s]${t.id}[:(]`).test(src.slice(i)); };
@@ -120,6 +136,10 @@ if (args[0] == '--at') {
   Object.keys(ch.KIND).filter(k => k != 'sys').forEach(k => console.log(`- ${ch.KIND[k][0]}: ` + ch.CHIPS.filter(r => r[3] == k).slice(-3).map(r => `${r[1]} (${r[2]})`).join(', ')));
   console.log('- Operating system: ' + ch.SYS.slice(-3).map(r => `${r[1]} (${r[2]})`).join(', '));
   ch.SYS.forEach(s => { const e = ch.RUNS.filter(r => r[0] == s[0] && ['made', 'port'].includes(r[2]) && !r[4]).map(r => r[1]), f = ch.FAM.filter(r => r[0] == s[0] && ['fam', 'port'].includes(r[4]) && !r[6]).map(r => `${r[1]} ${r[2]}-${r[3]}`); if (e.length + f.length) console.log(`- ${s[1]} [${s[0]}] still runs on: ${[...e, ...f].join(', ')}`); });
+  const mi = load(['minds/data.js'], '{M:READ(MODELS),P:READ(PRICE),TAPE,CHECKED}');
+  head(`Thinking machines: newest on each tape, and prices read on ${mi.CHECKED} (minds/data.js)`);
+  Object.keys(mi.TAPE).forEach(t => console.log(`- ${mi.TAPE[t]}: ` + mi.M.filter(r => r[4] == t).slice(-2).map(r => `${r[1]} (${r[2]})`).join(', ')));
+  console.log('- Prices: ' + mi.P.map(r => `${mi.M.find(m => m[0] == r[0])[1]}, ${r[3]}`).join('; '));
   head('London since 2000, and still there');
   console.log('- ' + rows(load(['london/data.js'], 'SITES')).filter(r => +r[3] >= 2000 && !r[4]).map(r => `${r[1]} (${r[3]})`).join(', '));
   if (YEAR > 2026) {
