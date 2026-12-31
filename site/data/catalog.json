@@ -114,6 +114,22 @@
    }
   },
   {
+   "id": "minds",
+   "name": "Thinking machines",
+   "line": "AI models that make words, pictures, voices, music and video, and what they cost.",
+   "ask": "What can a dollar make?",
+   "things": 155,
+   "links": 146,
+   "checked": 0,
+   "dated": 155,
+   "placed": 0,
+   "kinds": {
+    "AI model": 132,
+    "AI idea": 15,
+    "AI lab": 8
+   }
+  },
+  {
    "id": "space",
    "name": "Space",
    "line": "Every step off this planet, on a turning solar system.",
@@ -145,7 +161,7 @@
    }
   }
  ],
- "bridges": 203,
- "things": 2722,
- "links": 4744
+ "bridges": 216,
+ "things": 2877,
+ "links": 4890
 }

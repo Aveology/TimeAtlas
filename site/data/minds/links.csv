@@ -1,0 +1,147 @@
+from,to,kind,year,note,source,status
+minds:adaline,minds:perceptron,grew out of,,,,draft
+minds:nettalk,minds:backprop,grew out of,,,,draft
+minds:lenet,minds:neocog,grew out of,,,,draft
+minds:alexnet,minds:imagenet,grew out of,,,,draft
+minds:dqn,minds:l_deepmind,made by,,,,draft
+minds:seq2seq,minds:lstm,grew out of,,,,draft
+minds:alphago,minds:l_deepmind,made by,,,,draft
+minds:wavenet,minds:l_deepmind,made by,,,,draft
+minds:alphazero,minds:alphago,grew out of,,,,draft
+minds:alphazero,minds:l_deepmind,made by,,,,draft
+minds:gpt1,minds:transformer,grew out of,,,,draft
+minds:gpt1,minds:l_openai,made by,,,,draft
+minds:bert,minds:transformer,grew out of,,,,draft
+minds:stylegan,minds:gan,grew out of,,,,draft
+minds:gpt2,minds:gpt1,grew out of,,,,draft
+minds:gpt2,minds:l_openai,made by,,,,draft
+minds:musenet,minds:l_openai,made by,,,,draft
+minds:t5,minds:transformer,grew out of,,,,draft
+minds:jukebox,minds:transformer,grew out of,,,,draft
+minds:jukebox,minds:l_openai,made by,,,,draft
+minds:gpt3,minds:gpt2,grew out of,,,,draft
+minds:gpt3,minds:transformer,grew out of,,,,draft
+minds:gpt3,minds:l_openai,made by,,,,draft
+minds:alphafold,minds:l_deepmind,made by,,,,draft
+minds:dalle,minds:transformer,grew out of,,,,draft
+minds:dalle,minds:l_openai,made by,,,,draft
+minds:clip,minds:l_openai,made by,,,,draft
+minds:codex,minds:gpt3,grew out of,,,,draft
+minds:codex,minds:l_openai,made by,,,,draft
+minds:lamda,minds:transformer,grew out of,,,,draft
+minds:chinchilla,minds:scaling,grew out of,,,,draft
+minds:chinchilla,minds:l_deepmind,made by,,,,draft
+minds:palm,minds:transformer,grew out of,,,,draft
+minds:imagen,minds:diffusion,grew out of,,,,draft
+minds:bloom,minds:transformer,grew out of,,,,draft
+minds:stable,minds:diffusion,grew out of,,,,draft
+minds:whisper,minds:transformer,grew out of,,,,draft
+minds:whisper,minds:l_openai,made by,,,,draft
+minds:makeavideo,minds:l_meta,made by,,,,draft
+minds:imagenvideo,minds:diffusion,grew out of,,,,draft
+minds:chatgpt,minds:gpt3,grew out of,,,,draft
+minds:chatgpt,minds:rlhf,grew out of,,,,draft
+minds:chatgpt,minds:l_openai,made by,,,,draft
+minds:riffusion,minds:stable,grew out of,,,,draft
+minds:llama,minds:l_meta,made by,,,,draft
+minds:claude,minds:rlhf,grew out of,,,,draft
+minds:claude,minds:transformer,grew out of,,,,draft
+minds:claude,minds:l_anthropic,made by,,,,draft
+minds:gpt4,minds:gpt3,grew out of,,,,draft
+minds:gpt4,minds:l_openai,made by,,,,draft
+minds:musicgen,minds:transformer,grew out of,,,,draft
+minds:musicgen,minds:l_meta,made by,,,,draft
+minds:llama2,minds:llama,grew out of,,,,draft
+minds:llama2,minds:l_meta,made by,,,,draft
+minds:qwen,minds:llama,grew out of,,,,draft
+minds:stableaudio,minds:diffusion,grew out of,,,,draft
+minds:mistral7,minds:transformer,grew out of,,,,draft
+minds:mistral7,minds:l_mistral,made by,,,,draft
+minds:grok1,minds:l_xai,made by,,,,draft
+minds:gemini1,minds:lamda,grew out of,,,,draft
+minds:gemini1,minds:palm,grew out of,,,,draft
+minds:gemini1,minds:transformer,grew out of,,,,draft
+minds:gemini1,minds:l_deepmind,made by,,,,draft
+minds:mixtral,minds:mistral7,grew out of,,,,draft
+minds:mixtral,minds:moe,grew out of,,,,draft
+minds:mixtral,minds:l_mistral,made by,,,,draft
+minds:gemma,minds:gemini1,grew out of,,,,draft
+minds:gemma,minds:l_deepmind,made by,,,,draft
+minds:genie,minds:transformer,grew out of,,,,draft
+minds:genie,minds:l_deepmind,made by,,,,draft
+minds:claude3,minds:l_anthropic,made by,,,,draft
+minds:voice,minds:l_openai,made by,,,,draft
+minds:gpt4o,minds:l_openai,made by,,,,draft
+minds:kling,minds:transformer,grew out of,,,,draft
+minds:kling,minds:diffusion,grew out of,,,,draft
+minds:sonnet35,minds:l_anthropic,made by,,,,draft
+minds:llama31,minds:l_meta,made by,,,,draft
+minds:flux,minds:transformer,grew out of,,,,draft
+minds:o1,minds:cot,grew out of,,,,draft
+minds:o1,minds:l_openai,made by,,,,draft
+minds:nobel,minds:hopfield,grew out of,,,,draft
+minds:nobel,minds:alphafold,grew out of,,,,draft
+minds:sora,minds:transformer,grew out of,,,,draft
+minds:sora,minds:dalle,grew out of,,,,draft
+minds:sora,minds:diffusion,grew out of,,,,draft
+minds:sora,minds:l_openai,made by,,,,draft
+minds:dsv3,minds:moe,grew out of,,,,draft
+minds:dsv3,minds:l_deepseek,made by,,,,draft
+minds:r1,minds:l_deepseek,made by,,,,draft
+minds:grok3,minds:l_xai,made by,,,,draft
+minds:wan,minds:transformer,grew out of,,,,draft
+minds:wan,minds:diffusion,grew out of,,,,draft
+minds:gpt45,minds:l_openai,made by,,,,draft
+minds:gptimage,minds:gpt4o,grew out of,,,,draft
+minds:gptimage,minds:l_openai,made by,,,,draft
+minds:gen4,minds:gen2,grew out of,,,,draft
+minds:o3,minds:o1,grew out of,,,,draft
+minds:o3,minds:l_openai,made by,,,,draft
+minds:qwen3,minds:qwen,grew out of,,,,draft
+minds:veo3,minds:l_deepmind,made by,,,,draft
+minds:claude4,minds:l_anthropic,made by,,,,draft
+minds:eleven3,minds:eleven1,grew out of,,,,draft
+minds:grok4,minds:grok3,grew out of,,,,draft
+minds:grok4,minds:l_xai,made by,,,,draft
+minds:kimik2,minds:kimi,grew out of,,,,draft
+minds:kimik2,minds:moe,grew out of,,,,draft
+minds:nano1,minds:l_deepmind,made by,,,,draft
+minds:gptoss,minds:l_openai,made by,,,,draft
+minds:genie3,minds:genie,grew out of,,,,draft
+minds:genie3,minds:l_deepmind,made by,,,,draft
+minds:gpt5,minds:gpt4,grew out of,,,,draft
+minds:gpt5,minds:l_openai,made by,,,,draft
+minds:suno5,minds:suno,grew out of,,,,draft
+minds:gemini3,minds:gemini1,grew out of,,,,draft
+minds:gemini3,minds:l_deepmind,made by,,,,draft
+minds:opus45,minds:l_anthropic,made by,,,,draft
+minds:flux2,minds:flux,grew out of,,,,draft
+minds:mythos,minds:l_anthropic,made by,,,,draft
+minds:muse,minds:llama31,grew out of,,,,draft
+minds:dsv4,minds:l_deepseek,made by,,,,draft
+minds:fable5,minds:mythos,grew out of,,,,draft
+minds:fable5,minds:l_anthropic,made by,,,,draft
+minds:seedance25,minds:seedance2,grew out of,,,,draft
+minds:inkling,minds:moe,grew out of,,,,draft
+minds:inkling,minds:l_tml,made by,,,,draft
+minds:kimik3,minds:kimik2,grew out of,,,,draft
+minds:flux3,minds:flux2,grew out of,,,,draft
+minds:gpt6,minds:gpt5,grew out of,,,,draft
+minds:gpt6,minds:l_openai,made by,,,,draft
+minds:gptimage25,minds:gptimage,grew out of,,,,draft
+minds:gptimage25,minds:l_openai,made by,,,,draft
+minds:suno6,minds:suno5,grew out of,,,,draft
+minds:eleven4,minds:eleven3,grew out of,,,,draft
+minds:large4,minds:moe,grew out of,,,,draft
+minds:large4,minds:l_mistral,made by,,,,draft
+minds:kling4,minds:kling,grew out of,,,,draft
+minds:carbon,minds:gemini3,grew out of,,,,draft
+minds:carbon,minds:l_deepmind,made by,,,,draft
+minds:qwen4,minds:qwen3,grew out of,,,,draft
+minds:sol,minds:gpt6,grew out of,,,,draft
+minds:sol,minds:l_openai,made by,,,,draft
+minds:niji8,minds:midjourney,grew out of,,,,draft
+minds:nano,minds:nano1,grew out of,,,,draft
+minds:midjourney9,minds:midjourney,grew out of,,,,draft
+minds:opus56,minds:l_anthropic,made by,,,,draft
+minds:ada,minds:l_openai,made by,,,,draft

@@ -202,3 +202,16 @@ chip:rad750|space:webb|The computer that runs the telescope.
 chip:vxworks|space:curiosity|The operating system that the rover runs on.
 chip:vxworks|space:persev|The operating system that the rover runs on.
 chip:pdp10|film:tron/tr1|Some of the film’s images were made on the Foonly F1, a rival’s copy of this machine.
+mind:perceptron|invention:ai1|The first of them, with 400 light sensors for an eye.
+mind:turing|film:bladerunner.sci.r1|=
+mind:turing|invention:turing|The same man, fourteen years later, asking whether the machine could think.
+mind:alexnet|invention:deep|The contest that it won in 2012 set the whole thing off.
+mind:alexnet|chip:gf110|Two of these games cards did all the learning.
+mind:alphazero|chip:tpu1|Five thousand of them played the practice games.
+mind:alphazero|chip:tpu2|Sixty-four of them did the learning.
+mind:chatgpt|invention:llm|=
+mind:chatgpt|film:bladerunner.sci.r4|=
+mind:transformer|artist:beatles|The title of the paper nods to “All You Need Is Love”.
+mind:kimi|artist:floyd|The company is named after their album “The Dark Side of the Moon”.
+mind:l_deepmind|london:kingsx|In 2026 the lab moved into a new building beside the station.
+mind:udio|music:hiphop|A parody made with it was heard everywhere during a quarrel between two rappers.

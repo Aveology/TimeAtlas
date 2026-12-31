@@ -202,3 +202,16 @@ chips:rad750,space:webb,joined to,,The computer that runs the telescope.,,draft
 chips:vxworks,space:curiosity,joined to,,The operating system that the rover runs on.,,draft
 chips:vxworks,space:persev,joined to,,The operating system that the rover runs on.,,draft
 chips:pdp10,films:tron/tr1,joined to,,"Some of the film’s images were made on the Foonly F1, a rival’s copy of this machine.",,draft
+minds:perceptron,inventions:ai1,joined to,,"The first of them, with 400 light sensors for an eye.",,draft
+minds:turing,films:bladerunner.sci.r1,same thing as,,"The same thing, seen from two topics.",,draft
+minds:turing,inventions:turing,joined to,,"The same man, fourteen years later, asking whether the machine could think.",,draft
+minds:alexnet,inventions:deep,joined to,,The contest that it won in 2012 set the whole thing off.,,draft
+minds:alexnet,chips:gf110,joined to,,Two of these games cards did all the learning.,,draft
+minds:alphazero,chips:tpu1,joined to,,Five thousand of them played the practice games.,,draft
+minds:alphazero,chips:tpu2,joined to,,Sixty-four of them did the learning.,,draft
+minds:chatgpt,inventions:llm,same thing as,,"The same thing, seen from two topics.",,draft
+minds:chatgpt,films:bladerunner.sci.r4,same thing as,,"The same thing, seen from two topics.",,draft
+minds:transformer,music:beatles,joined to,,The title of the paper nods to “All You Need Is Love”.,,draft
+minds:kimi,music:floyd,joined to,,The company is named after their album “The Dark Side of the Moon”.,,draft
+minds:l_deepmind,london:kingsx,joined to,,In 2026 the lab moved into a new building beside the station.,,draft
+minds:udio,music:hiphop,joined to,,A parody made with it was heard everywhere during a quarrel between two rappers.,,draft
