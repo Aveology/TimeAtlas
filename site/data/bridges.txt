@@ -189,3 +189,16 @@ london:zoo|life:eleph|Jumbo lived here before he was sold to a circus.
 london:kew|life:fern|The Victorians were wild about them.
 london:bigben|invention:clock|Accurate to a second or so. Old pennies adjust it.
 london:spital|invention:loom|Huguenot silk weavers settled here.
+chip:i4004|invention:cpu|=
+chip:geforce|invention:gpu|=
+chip:gf110|invention:deep|Two of these games cards trained AlexNet in 2012.
+chip:tpu1|invention:deep|Built inside Google to run networks like these.
+chip:sycamore|invention:quantum|A calculation made out of quantum physics.
+chip:nextstep|invention:web|The first web server was a NeXT computer.
+chip:ios|invention:smart|The system inside the iPhone.
+chip:rad750|space:curiosity|The rover’s brain. It carries two, in case one fails.
+chip:rad750|space:persev|The rover’s brain, a hardened version of a 1990s Mac chip.
+chip:rad750|space:webb|The computer that runs the telescope.
+chip:vxworks|space:curiosity|The operating system that the rover runs on.
+chip:vxworks|space:persev|The operating system that the rover runs on.
+chip:pdp10|film:tron/tr1|Some of the film’s images were made on the Foonly F1, a rival’s copy of this machine.

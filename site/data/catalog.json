@@ -96,6 +96,24 @@
    }
   },
   {
+   "id": "chips",
+   "name": "Chips and systems",
+   "line": "Processors, graphics chips, AI chips and quantum processors, and which systems really run on them.",
+   "ask": "Could Linux run on that?",
+   "things": 140,
+   "links": 291,
+   "checked": 0,
+   "dated": 140,
+   "placed": 140,
+   "kinds": {
+    "processor": 48,
+    "graphics chip": 19,
+    "quantum processor": 20,
+    "ai chip": 16,
+    "operating system": 37
+   }
+  },
+  {
    "id": "space",
    "name": "Space",
    "line": "Every step off this planet, on a turning solar system.",
@@ -127,7 +145,7 @@
    }
   }
  ],
- "bridges": 190,
- "things": 2582,
- "links": 4453
+ "bridges": 203,
+ "things": 2722,
+ "links": 4744
 }

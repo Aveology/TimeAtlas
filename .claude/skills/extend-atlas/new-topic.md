@@ -39,7 +39,7 @@ Show it, then add the rest of the data in batches, each with sources.
 - `tools/status.js`: a section for anything in it that can go out of date, and a check for positions
 - `.claude/skills/update-atlas/SKILL.md` and `extend-atlas/SKILL.md`: a row in their tables
 
-Then correct the count and the list of names. Find them with `grep -rniE "eight (topics|worlds)" README.md site app`, and look at `README.md`, `site/index.html`, `site/manifest.webmanifest` and `app/desktop/package.json`. Check that the front page still works with one more panel, at 360px and wide: `hub.css` was drawn for eight. The icon has eight slices too, so ask whether to change it.
+Then correct the count and the list of names. Find them with `grep -rniE "nine (topics|worlds)" README.md site app`, and look at `README.md`, `site/index.html`, `site/manifest.webmanifest` and `app/desktop/package.json`. Check that the front page still works with one more panel, at 360px and wide: `hub.css` was drawn for eight and holds nine. The icon still has eight slices, so ask whether to change it.
 
 ## 4. Before calling it finished
 

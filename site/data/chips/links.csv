@@ -1,0 +1,292 @@
+from,to,kind,year,note,source,status
+chips:i8080,chips:i8008,grew out of,,,,draft
+chips:m6502,chips:m6800,grew out of,,,,draft
+chips:z80,chips:i8080,grew out of,,,,draft
+chips:vax,chips:pdp11,grew out of,,,,draft
+chips:i8086,chips:i8080,grew out of,,,,draft
+chips:m68000,chips:m6800,grew out of,,,,draft
+chips:i286,chips:i8086,grew out of,,,,draft
+chips:i386,chips:i286,grew out of,,,,draft
+chips:m68030,chips:m68000,grew out of,,,,draft
+chips:i486,chips:i386,grew out of,,,,draft
+chips:alpha,chips:vax,grew out of,,,,draft
+chips:pentium,chips:i486,grew out of,,,,draft
+chips:strongarm,chips:arm2,grew out of,,,,draft
+chips:g3,chips:ppc601,grew out of,,,,draft
+chips:athlon,chips:pentium,grew out of,,,,draft
+chips:geforce,chips:riva128,grew out of,,,,draft
+chips:rad750,chips:g3,grew out of,,,,draft
+chips:godson,chips:r2000,grew out of,,,,draft
+chips:g5,chips:g3,grew out of,,,,draft
+chips:opteron,chips:athlon,grew out of,,,,draft
+chips:xenos,chips:r300,grew out of,,,,draft
+chips:cell,chips:g5,grew out of,,,,draft
+chips:yonah,chips:pentium,grew out of,,,,draft
+chips:g80,chips:geforce,grew out of,,,,draft
+chips:nehalem,chips:yonah,grew out of,,,,draft
+chips:a4,chips:strongarm,grew out of,,,,draft
+chips:gf110,chips:g80,grew out of,,,,draft
+chips:bcm2835,chips:strongarm,grew out of,,,,draft
+chips:a7,chips:a4,grew out of,,,,draft
+chips:zen,chips:opteron,grew out of,,,,draft
+chips:gv100,chips:gf110,grew out of,,,,draft
+chips:tpu2,chips:tpu1,grew out of,,,,draft
+chips:dwave2000,chips:dwave1,grew out of,,,,draft
+chips:graviton,chips:a7,grew out of,,,,draft
+chips:tu102,chips:gv100,grew out of,,,,draft
+chips:tpu3,chips:tpu2,grew out of,,,,draft
+chips:a64fx,chips:a7,grew out of,,,,draft
+chips:edgetpu,chips:tpu1,grew out of,,,,draft
+chips:sycamore,chips:bristlecone,grew out of,,,,draft
+chips:m1,chips:a7,grew out of,,,,draft
+chips:ga100,chips:gv100,grew out of,,,,draft
+chips:navi21,chips:r300,grew out of,,,,draft
+chips:advantage,chips:dwave2000,grew out of,,,,draft
+chips:telum,chips:s360,grew out of,,,,draft
+chips:tpu4,chips:tpu3,grew out of,,,,draft
+chips:wse2,chips:wse1,grew out of,,,,draft
+chips:eagle,chips:ibmq,grew out of,,,,draft
+chips:h100,chips:ga100,grew out of,,,,draft
+chips:osprey,chips:eagle,grew out of,,,,draft
+chips:mi300,chips:navi21,grew out of,,,,draft
+chips:tpu5,chips:tpu4,grew out of,,,,draft
+chips:condor,chips:osprey,grew out of,,,,draft
+chips:heron,chips:eagle,grew out of,,,,draft
+chips:m4,chips:m1,grew out of,,,,draft
+chips:blackwell,chips:h100,grew out of,,,,draft
+chips:wse3,chips:wse2,grew out of,,,,draft
+chips:trillium,chips:tpu5,grew out of,,,,draft
+chips:willow,chips:sycamore,grew out of,,,,draft
+chips:zuchongzhi3,chips:zuchongzhi,grew out of,,,,draft
+chips:ironwood,chips:trillium,grew out of,,,,draft
+chips:helios,chips:h2,grew out of,,,,draft
+chips:rubin,chips:blackwell,grew out of,,,,draft
+chips:tpu8,chips:ironwood,grew out of,,,,draft
+chips:ctss,chips:ibm7090,runs on,1962,"Shown first on an IBM 709 in 1961. A specially changed 7090 replaced that in 1962, and a 7094 after it.",https://en.wikipedia.org/wiki/Compatible_Time-Sharing_System,draft
+chips:os360,chips:s360,runs on,1966,Written for this family.,https://en.wikipedia.org/wiki/OS/360_and_successors,draft
+chips:multics,chips:ctss,grew out of,,,,draft
+chips:multics,chips:ge645,runs on,1969,"Developed on this machine, which was built for it.",https://en.wikipedia.org/wiki/Multics,draft
+chips:unix,chips:multics,grew out of,,,,draft
+chips:unix,chips:pdp7,used to run on,1969,"Where it was written, in the machine’s own language.",https://en.wikipedia.org/wiki/Unix,draft
+chips:unix,chips:pdp11,runs on,1970,"Moved to this machine in 1970, and rewritten in C in 1973.",https://en.wikipedia.org/wiki/Unix,draft
+chips:unix,chips:vax,runs on,1978,The first version for it was called UNIX/32V.,https://en.wikipedia.org/wiki/History_of_Unix,draft
+chips:cpm,chips:i8080,runs on,1974,The chip it was first written for.,https://en.wikipedia.org/wiki/CP/M,draft
+chips:cpm,chips:z80,runs on,,The Z80 understands everything the 8080 does.,https://en.wikipedia.org/wiki/Zilog_Z80,draft
+chips:cpm,chips:i8086,runs on,1981,"A separate version, CP/M-86.",https://en.wikipedia.org/wiki/CP/M-86,draft
+chips:cpm,chips:m68000,runs on,1982,"A separate version, CP/M-68K.",https://en.wikipedia.org/wiki/CP/M,draft
+chips:tops20,chips:pdp10,runs on,1976,Made for the later machines of this family.,https://en.wikipedia.org/wiki/TOPS-20,draft
+chips:appledos,chips:m6502,runs on,1978,"Made for the Apple II, which had this chip.",https://en.wikipedia.org/wiki/Apple_DOS,draft
+chips:vms,chips:vax,used to run on,1978,The two were designed together. New versions no longer support it.,https://en.wikipedia.org/wiki/OpenVMS,draft
+chips:vms,chips:alpha,used to run on,1992,DEC worked on the move for three years.,https://en.wikipedia.org/wiki/OpenVMS,draft
+chips:vms,chips:itanium,runs on,2003,First started on this family on 31 January 2003.,https://en.wikipedia.org/wiki/OpenVMS,draft
+chips:xenix,chips:unix,grew out of,,,,draft
+chips:xenix,chips:pdp11,runs on,1980,Microsoft said that the first version stayed very close to the Unix of this machine.,https://en.wikipedia.org/wiki/Xenix,draft
+chips:xenix,chips:i8086,runs on,1982,"The first was for a computer by Altos, not for the IBM PC.",https://en.wikipedia.org/wiki/Xenix,draft
+chips:xenix,chips:m68000,used to run on,,The 68000 family is listed among its platforms.,https://en.wikipedia.org/wiki/Xenix,draft
+chips:xenix,chips:i286,used to run on,,There were versions for PCs from the 8086 on. It ended in 1991.,https://en.wikipedia.org/wiki/Xenix,draft
+chips:xenix,chips:i386,used to run on,,There were versions for PCs from the 8086 on. It ended in 1991.,https://en.wikipedia.org/wiki/Xenix,draft
+chips:xenix,chips:m68030,used to run on,,The 68000 family is listed among its platforms.,https://en.wikipedia.org/wiki/Xenix,draft
+chips:xenix,chips:i486,used to run on,,There were versions for PCs from the 8086 on. It ended in 1991.,https://en.wikipedia.org/wiki/Xenix,draft
+chips:xenix,chips:pentium,used to run on,,There were versions for PCs from the 8086 on. It ended in 1991.,https://en.wikipedia.org/wiki/Xenix,draft
+chips:xenix,chips:athlon,used to run on,,There were versions for PCs from the 8086 on. It ended in 1991.,https://en.wikipedia.org/wiki/Xenix,draft
+chips:xenix,chips:yonah,used to run on,,There were versions for PCs from the 8086 on. It ended in 1991.,https://en.wikipedia.org/wiki/Xenix,draft
+chips:msdos,chips:cpm,grew out of,,,,draft
+chips:msdos,chips:i8086,runs on,1981,"Its forerunner, 86-DOS, was named after this chip.",https://en.wikipedia.org/wiki/MS-DOS,draft
+chips:msdos,chips:i286,runs on,,The chip can still work as an 8086. The computer around it has to help.,https://en.wikipedia.org/wiki/X86-64,draft
+chips:msdos,chips:i386,runs on,,The chip can still work as an 8086. The computer around it has to help.,https://en.wikipedia.org/wiki/X86-64,draft
+chips:msdos,chips:i486,runs on,,The chip can still work as an 8086. The computer around it has to help.,https://en.wikipedia.org/wiki/X86-64,draft
+chips:msdos,chips:pentium,runs on,,The chip can still work as an 8086. The computer around it has to help.,https://en.wikipedia.org/wiki/X86-64,draft
+chips:msdos,chips:athlon,runs on,,The chip can still work as an 8086. The computer around it has to help.,https://en.wikipedia.org/wiki/X86-64,draft
+chips:msdos,chips:opteron,runs on,,The chip can still work as an 8086. The computer around it has to help.,https://en.wikipedia.org/wiki/X86-64,draft
+chips:msdos,chips:yonah,runs on,,The chip can still work as an 8086. The computer around it has to help.,https://en.wikipedia.org/wiki/X86-64,draft
+chips:msdos,chips:nehalem,runs on,,The chip can still work as an 8086. The computer around it has to help.,https://en.wikipedia.org/wiki/X86-64,draft
+chips:msdos,chips:elbrus,partly runs on,,The chip’s translator for x86 can start it.,https://en.wikipedia.org/wiki/Elbrus_2000,draft
+chips:msdos,chips:zen,runs on,,The chip can still work as an 8086. The computer around it has to help.,https://en.wikipedia.org/wiki/X86-64,draft
+chips:qnx,chips:unix,grew out of,,,,draft
+chips:qnx,chips:i8086,used to run on,1982,"The first version was for the 8088, the 8086 with a narrower connection to memory.",https://en.wikipedia.org/wiki/QNX,draft
+chips:qnx,chips:i286,used to run on,,Older versions ran on 32-bit and earlier x86. Today’s need 64 bits.,https://en.wikipedia.org/wiki/QNX,draft
+chips:qnx,chips:i386,used to run on,,Older versions ran on 32-bit and earlier x86. Today’s need 64 bits.,https://en.wikipedia.org/wiki/QNX,draft
+chips:qnx,chips:i486,used to run on,,Older versions ran on 32-bit and earlier x86. Today’s need 64 bits.,https://en.wikipedia.org/wiki/QNX,draft
+chips:qnx,chips:pentium,used to run on,,Older versions ran on 32-bit and earlier x86. Today’s need 64 bits.,https://en.wikipedia.org/wiki/QNX,draft
+chips:qnx,chips:sh4,used to run on,,Older versions were made for this chip.,https://en.wikipedia.org/wiki/QNX,draft
+chips:qnx,chips:athlon,used to run on,,Older versions ran on 32-bit and earlier x86. Today’s need 64 bits.,https://en.wikipedia.org/wiki/QNX,draft
+chips:qnx,chips:opteron,runs on,,One of the families it supports today.,https://en.wikipedia.org/wiki/QNX,draft
+chips:qnx,chips:yonah,used to run on,,Older versions ran on 32-bit and earlier x86. Today’s need 64 bits.,https://en.wikipedia.org/wiki/QNX,draft
+chips:qnx,chips:nehalem,runs on,,One of the families it supports today.,https://en.wikipedia.org/wiki/QNX,draft
+chips:qnx,chips:elbrus,partly runs on,,The chip’s translator for x86 can start it.,https://en.wikipedia.org/wiki/Elbrus_2000,draft
+chips:qnx,chips:zen,runs on,,One of the families it supports today.,https://en.wikipedia.org/wiki/QNX,draft
+chips:macos9,chips:m68000,used to run on,1984,System 7.5.5 was the last for this chip. Mac OS 7.6 dropped it in 1997.,https://en.wikipedia.org/wiki/System_7,draft
+chips:macos9,chips:m68030,used to run on,,Mac OS 7.6 still ran on it. Mac OS 8 asked for a 68040.,https://en.wikipedia.org/wiki/Classic_Mac_OS,draft
+chips:macos9,chips:ppc601,runs on,1994,"System 7.1.2 was the first for PowerPC, in time for the first Power Macintosh.",https://en.wikipedia.org/wiki/Classic_Mac_OS,draft
+chips:macos9,chips:g3,runs on,1997,Support for this chip came with Mac OS 8.,https://en.wikipedia.org/wiki/Classic_Mac_OS,draft
+chips:win,chips:msdos,grew out of,,,,draft
+chips:win,chips:i8086,used to run on,1985,"The first versions asked for an 8088, a close relative. Windows 3.1 dropped both.",https://en.wikipedia.org/wiki/Windows_3.1,draft
+chips:win,chips:i286,used to run on,,"Windows 3.1 needed a 286 or better, and for everything it could do, a 386.",https://en.wikipedia.org/wiki/Windows_3.1,draft
+chips:win,chips:i386,used to run on,,"Windows 3.1 needed a 286 or better, and for everything it could do, a 386.",https://en.wikipedia.org/wiki/Windows_3.1,draft
+chips:win,chips:i486,used to run on,,"Windows 3.1 needed a 286 or better, and for everything it could do, a 386.",https://en.wikipedia.org/wiki/Windows_3.1,draft
+chips:win,chips:pentium,used to run on,,"Windows 3.1 needed a 286 or better, and for everything it could do, a 386.",https://en.wikipedia.org/wiki/Windows_3.1,draft
+chips:win,chips:athlon,used to run on,,"Windows 3.1 needed a 286 or better, and for everything it could do, a 386.",https://en.wikipedia.org/wiki/Windows_3.1,draft
+chips:win,chips:yonah,used to run on,,"Windows 3.1 needed a 286 or better, and for everything it could do, a 386.",https://en.wikipedia.org/wiki/Windows_3.1,draft
+chips:amiga,chips:m68000,runs on,1985,The first Amiga had this chip.,https://en.wikipedia.org/wiki/AmigaOS,draft
+chips:amiga,chips:m68030,runs on,,Versions 1 to 3 are for this family.,https://en.wikipedia.org/wiki/AmigaOS,draft
+chips:minix,chips:unix,grew out of,,,,draft
+chips:minix,chips:i8086,used to run on,1987,Written so that students could run it on cheap computers with this chip.,https://en.wikipedia.org/wiki/Minix,draft
+chips:minix,chips:m68000,used to run on,1991,"Versions for the Atari ST, the Amiga and the Macintosh.",https://en.wikipedia.org/wiki/Minix,draft
+chips:minix,chips:i286,used to run on,1987,"The first versions were for the PC and the PC/AT, which had this chip.",https://en.wikipedia.org/wiki/Minix,draft
+chips:minix,chips:i386,runs on,1991,The 386 family is its main home.,https://en.wikipedia.org/wiki/Minix,draft
+chips:minix,chips:i486,runs on,1991,The 386 family is its main home.,https://en.wikipedia.org/wiki/Minix,draft
+chips:minix,chips:pentium,runs on,1991,The 386 family is its main home.,https://en.wikipedia.org/wiki/Minix,draft
+chips:minix,chips:athlon,runs on,1991,The 386 family is its main home.,https://en.wikipedia.org/wiki/Minix,draft
+chips:minix,chips:yonah,runs on,1991,The 386 family is its main home.,https://en.wikipedia.org/wiki/Minix,draft
+chips:os2,chips:msdos,grew out of,,,,draft
+chips:os2,chips:i286,used to run on,1987,"Designed for this chip, which held it back. Version 2.0 needed a 386.",https://en.wikipedia.org/wiki/OS/2,draft
+chips:os2,chips:i386,used to run on,1992,Version 2.0 of 1992 was the first in 32 bits. The last came out in 2001.,https://en.wikipedia.org/wiki/OS/2,draft
+chips:os2,chips:i486,used to run on,1992,Version 2.0 of 1992 was the first in 32 bits. The last came out in 2001.,https://en.wikipedia.org/wiki/OS/2,draft
+chips:os2,chips:pentium,used to run on,1992,Version 2.0 of 1992 was the first in 32 bits. The last came out in 2001.,https://en.wikipedia.org/wiki/OS/2,draft
+chips:os2,chips:athlon,used to run on,1992,Version 2.0 of 1992 was the first in 32 bits. The last came out in 2001.,https://en.wikipedia.org/wiki/OS/2,draft
+chips:os2,chips:yonah,used to run on,1992,Version 2.0 of 1992 was the first in 32 bits. The last came out in 2001.,https://en.wikipedia.org/wiki/OS/2,draft
+chips:riscos,chips:arm2,used to run on,1987,"The Archimedes had this chip, and the system was made for it.",https://en.wikipedia.org/wiki/RISC_OS,draft
+chips:riscos,chips:strongarm,used to run on,,Offered as an upgrade for Acorn’s Risc PC. Some older programs had to be patched.,https://en.wikipedia.org/wiki/RISC_OS,draft
+chips:riscos,chips:bcm2835,runs on,2012,One of the first systems ready for the Raspberry Pi.,https://en.wikipedia.org/wiki/Raspberry_Pi,draft
+chips:vxworks,chips:i386,runs on,,One of the families it supports.,https://en.wikipedia.org/wiki/VxWorks,draft
+chips:vxworks,chips:r2000,runs on,,One of the families it supports.,https://en.wikipedia.org/wiki/VxWorks,draft
+chips:vxworks,chips:i486,runs on,,One of the families it supports.,https://en.wikipedia.org/wiki/VxWorks,draft
+chips:vxworks,chips:pentium,runs on,,One of the families it supports.,https://en.wikipedia.org/wiki/VxWorks,draft
+chips:vxworks,chips:ppc601,runs on,,One of the families it supports.,https://en.wikipedia.org/wiki/VxWorks,draft
+chips:vxworks,chips:g3,runs on,,One of the families it supports.,https://en.wikipedia.org/wiki/VxWorks,draft
+chips:vxworks,chips:sh4,runs on,,One of the chips it supports by name.,https://en.wikipedia.org/wiki/VxWorks,draft
+chips:vxworks,chips:athlon,runs on,,One of the families it supports.,https://en.wikipedia.org/wiki/VxWorks,draft
+chips:vxworks,chips:rad750,runs on,,The pair that drives the rovers Curiosity and Perseverance.,https://en.wikipedia.org/wiki/Perseverance_(rover),draft
+chips:vxworks,chips:godson,runs on,,One of the families it supports.,https://en.wikipedia.org/wiki/VxWorks,draft
+chips:vxworks,chips:g5,runs on,,One of the families it supports.,https://en.wikipedia.org/wiki/VxWorks,draft
+chips:vxworks,chips:opteron,runs on,,One of the families it supports.,https://en.wikipedia.org/wiki/VxWorks,draft
+chips:vxworks,chips:cell,runs on,,One of the families it supports.,https://en.wikipedia.org/wiki/VxWorks,draft
+chips:vxworks,chips:yonah,runs on,,One of the families it supports.,https://en.wikipedia.org/wiki/VxWorks,draft
+chips:vxworks,chips:nehalem,runs on,,One of the families it supports.,https://en.wikipedia.org/wiki/VxWorks,draft
+chips:vxworks,chips:zen,runs on,,One of the families it supports.,https://en.wikipedia.org/wiki/VxWorks,draft
+chips:nextstep,chips:unix,grew out of,,,,draft
+chips:nextstep,chips:m68030,runs on,1989,The NeXT Computer had this chip.,https://en.wikipedia.org/wiki/NeXT_Computer,draft
+chips:nextstep,chips:i486,used to run on,,It was sold for PCs in its later years.,https://en.wikipedia.org/wiki/NeXTSTEP,draft
+chips:nextstep,chips:pentium,used to run on,,It was sold for PCs in its later years.,https://en.wikipedia.org/wiki/NeXTSTEP,draft
+chips:nextstep,chips:athlon,used to run on,,It was sold for PCs in its later years.,https://en.wikipedia.org/wiki/NeXTSTEP,draft
+chips:nextstep,chips:yonah,used to run on,,It was sold for PCs in its later years.,https://en.wikipedia.org/wiki/NeXTSTEP,draft
+chips:linux,chips:minix,grew out of,,,,draft
+chips:linux,chips:i8086,partly runs on,,Not Linux itself. A relative called ELKS is a cut-down version for 16-bit chips. Full Linux began with the 386.,https://en.wikipedia.org/wiki/Embeddable_Linux_Kernel_Subset,draft
+chips:linux,chips:m68000,partly runs on,1998,"Without protection between programs, because the chip has no hardware for it. That version, μClinux, began on a relative of this chip used in the PalmPilot.",https://en.wikipedia.org/wiki/%CE%9CClinux,draft
+chips:linux,chips:i286,partly runs on,,"Not Linux itself. ELKS, a cut-down relative, is for early x86 chips. Full Linux began with the 386.",https://en.wikipedia.org/wiki/Embeddable_Linux_Kernel_Subset,draft
+chips:linux,chips:i386,used to run on,1991,"Written on a 386, for the 386. In December 2012 it became too much trouble to keep, and support was removed.",https://en.wikipedia.org/wiki/Linux_kernel,draft
+chips:linux,chips:sparc,used to run on,,Support for Sun’s early SPARC computers was dropped in version 3.5.,https://en.wikipedia.org/wiki/List_of_Linux-supported_computer_architectures,draft
+chips:linux,chips:arm2,used to run on,,"A branch for Acorn’s Archimedes computers. It was in the main source in 2005, and version 2.6.22 of 2007 is the last listed as supporting the original machines.",https://github.com/torvalds/linux/blob/v2.6.12/arch/arm26/Kconfig,draft
+chips:linux,chips:m68030,runs on,1999,The 68000 family joined the main source with version 2.2.,https://en.wikipedia.org/wiki/Linux_kernel,draft
+chips:linux,chips:i486,used to run on,1991,Listed as dropped in version 6.15.,https://en.wikipedia.org/wiki/List_of_Linux-supported_computer_architectures,draft
+chips:linux,chips:alpha,runs on,,The first chip besides x86 in the main source. So much for “not portable”.,https://en.wikipedia.org/wiki/Linux_kernel,draft
+chips:linux,chips:pentium,runs on,,The family it began with.,https://en.wikipedia.org/wiki/Linux_kernel,draft
+chips:linux,chips:ppc601,runs on,1999,PowerPC joined the main source with version 2.2. Most older Macs are listed.,https://en.wikipedia.org/wiki/List_of_Linux-supported_computer_architectures,draft
+chips:linux,chips:strongarm,runs on,,StrongARM is on the list of supported chips.,https://en.wikipedia.org/wiki/List_of_Linux-supported_computer_architectures,draft
+chips:linux,chips:g3,runs on,1999,PowerPC joined the main source with version 2.2. Most older Macs are listed.,https://en.wikipedia.org/wiki/List_of_Linux-supported_computer_architectures,draft
+chips:linux,chips:sh4,runs on,,People have put it on the Dreamcast.,https://en.wikipedia.org/wiki/List_of_Linux-supported_computer_architectures,draft
+chips:linux,chips:athlon,runs on,,The family it began with.,https://en.wikipedia.org/wiki/Linux_kernel,draft
+chips:linux,chips:itanium,used to run on,2001,The code came from a group of companies in 2000. It was dropped in version 6.7.,https://en.wikipedia.org/wiki/Itanium,draft
+chips:linux,chips:rad750,runs on,1999,PowerPC joined the main source with version 2.2. Most older Macs are listed.,https://en.wikipedia.org/wiki/List_of_Linux-supported_computer_architectures,draft
+chips:linux,chips:godson,runs on,,The Godson processors were designed mainly around Linux.,https://en.wikipedia.org/wiki/Loongson,draft
+chips:linux,chips:g5,runs on,1999,PowerPC joined the main source with version 2.2. Most older Macs are listed.,https://en.wikipedia.org/wiki/List_of_Linux-supported_computer_architectures,draft
+chips:linux,chips:opteron,runs on,2003,Ready before the chip was: the 64-bit version ran in 2001.,https://en.wikipedia.org/wiki/X86-64,draft
+chips:linux,chips:cell,runs on,,IBM offered a Linux kit for programming it.,https://en.wikipedia.org/wiki/Cell_(processor),draft
+chips:linux,chips:yonah,runs on,,The family it began with.,https://en.wikipedia.org/wiki/Linux_kernel,draft
+chips:linux,chips:nehalem,runs on,,The family it began with.,https://en.wikipedia.org/wiki/Linux_kernel,draft
+chips:linux,chips:bcm2835,runs on,2012,The usual system of the Raspberry Pi.,https://en.wikipedia.org/wiki/Raspberry_Pi,draft
+chips:linux,chips:elbrus,runs on,,"It runs directly on this chip, without translation.",https://en.wikipedia.org/wiki/Elbrus_2000,draft
+chips:linux,chips:u54,runs on,2017,The first four-core chip of its family that could run it.,https://en.wikipedia.org/wiki/SiFive,draft
+chips:linux,chips:zen,runs on,,The family it began with.,https://en.wikipedia.org/wiki/Linux_kernel,draft
+chips:linux,chips:graviton,runs on,,Servers with ARM chips normally run Linux.,https://en.wikipedia.org/wiki/List_of_Linux-supported_computer_architectures,draft
+chips:linux,chips:a64fx,runs on,,Servers with ARM chips normally run Linux.,https://en.wikipedia.org/wiki/List_of_Linux-supported_computer_architectures,draft
+chips:linux,chips:m1,runs on,2021,Worked out by volunteers of the Asahi Linux project.,https://en.wikipedia.org/wiki/Apple_M1,draft
+chips:linux,chips:telum,runs on,,IBM sells mainframes for Linux alone.,https://en.wikipedia.org/wiki/List_of_Linux-supported_computer_architectures,draft
+chips:plan9,chips:unix,grew out of,,,,draft
+chips:plan9,chips:i386,runs on,,One of the families it was made for.,https://en.wikipedia.org/wiki/Plan_9_from_Bell_Labs,draft
+chips:plan9,chips:i486,runs on,,One of the families it was made for.,https://en.wikipedia.org/wiki/Plan_9_from_Bell_Labs,draft
+chips:plan9,chips:alpha,used to run on,,Among its older platforms.,https://en.wikipedia.org/wiki/Plan_9_from_Bell_Labs,draft
+chips:plan9,chips:pentium,runs on,,One of the families it was made for.,https://en.wikipedia.org/wiki/Plan_9_from_Bell_Labs,draft
+chips:plan9,chips:athlon,runs on,,One of the families it was made for.,https://en.wikipedia.org/wiki/Plan_9_from_Bell_Labs,draft
+chips:plan9,chips:opteron,runs on,,One of the families it was made for.,https://en.wikipedia.org/wiki/Plan_9_from_Bell_Labs,draft
+chips:plan9,chips:yonah,runs on,,One of the families it was made for.,https://en.wikipedia.org/wiki/Plan_9_from_Bell_Labs,draft
+chips:plan9,chips:nehalem,runs on,,One of the families it was made for.,https://en.wikipedia.org/wiki/Plan_9_from_Bell_Labs,draft
+chips:plan9,chips:zen,runs on,,One of the families it was made for.,https://en.wikipedia.org/wiki/Plan_9_from_Bell_Labs,draft
+chips:solaris,chips:unix,grew out of,,,,draft
+chips:solaris,chips:i486,used to run on,1993,The version for x86 arrived in 1993. Today’s needs 64 bits.,https://en.wikipedia.org/wiki/Oracle_Solaris,draft
+chips:solaris,chips:pentium,used to run on,1993,The version for x86 arrived in 1993. Today’s needs 64 bits.,https://en.wikipedia.org/wiki/Oracle_Solaris,draft
+chips:solaris,chips:athlon,used to run on,1993,The version for x86 arrived in 1993. Today’s needs 64 bits.,https://en.wikipedia.org/wiki/Oracle_Solaris,draft
+chips:solaris,chips:opteron,runs on,2005,In 64 bits since Solaris 10.,https://en.wikipedia.org/wiki/Oracle_Solaris,draft
+chips:solaris,chips:yonah,used to run on,1993,The version for x86 arrived in 1993. Today’s needs 64 bits.,https://en.wikipedia.org/wiki/Oracle_Solaris,draft
+chips:solaris,chips:nehalem,runs on,2005,In 64 bits since Solaris 10.,https://en.wikipedia.org/wiki/Oracle_Solaris,draft
+chips:solaris,chips:zen,runs on,2005,In 64 bits since Solaris 10.,https://en.wikipedia.org/wiki/Oracle_Solaris,draft
+chips:nt,chips:i386,used to run on,1993,The first version ran on a 25 MHz 386. Windows NT 4.0 asked for a 486 in 1996.,https://en.wikipedia.org/wiki/Windows_NT,draft
+chips:nt,chips:i486,used to run on,1993,Windows NT 4.0 was the last that asked for no more than this.,https://en.wikipedia.org/wiki/Windows_NT,draft
+chips:nt,chips:alpha,used to run on,1993,"It arrived two months after the others, and ended with Windows NT 4.0.",https://en.wikipedia.org/wiki/Windows_NT_3.1,draft
+chips:nt,chips:pentium,used to run on,1993,"Windows 11 dropped 32-bit chips, and Windows 10 was the last for them.",https://en.wikipedia.org/wiki/Windows_11,draft
+chips:nt,chips:ppc601,used to run on,1995,Windows NT 3.51 ran on a few PowerPC computers that were not Macs. Windows 2000 dropped them.,https://en.wikipedia.org/wiki/Windows_NT,draft
+chips:nt,chips:athlon,used to run on,1993,"Windows 11 dropped 32-bit chips, and Windows 10 was the last for them.",https://en.wikipedia.org/wiki/Windows_11,draft
+chips:nt,chips:itanium,used to run on,2001,Windows Server 2008 R2 was the last for it.,https://en.wikipedia.org/wiki/Itanium,draft
+chips:nt,chips:opteron,runs on,,In 32 bits at first. The 64-bit editions came in 2005.,https://en.wikipedia.org/wiki/X86-64,draft
+chips:nt,chips:yonah,used to run on,1993,"Windows 11 dropped 32-bit chips, and Windows 10 was the last for them.",https://en.wikipedia.org/wiki/Windows_11,draft
+chips:nt,chips:nehalem,runs on,,In 64 bits. Windows 11 officially asks for a newer chip than this one.,https://en.wikipedia.org/wiki/Windows_11,draft
+chips:nt,chips:elbrus,partly runs on,,"The chip’s translator for x86 can start Windows 2000, XP and 7.",https://en.wikipedia.org/wiki/Elbrus_2000,draft
+chips:nt,chips:zen,runs on,,In 64 bits. Windows 11 officially asks for a newer chip than this one.,https://en.wikipedia.org/wiki/Windows_11,draft
+chips:freebsd,chips:unix,grew out of,,,,draft
+chips:freebsd,chips:i386,used to run on,1993,"It began as a system for 32-bit x86, which is now being given up.",https://en.wikipedia.org/wiki/FreeBSD,draft
+chips:freebsd,chips:i486,used to run on,1993,"It began as a system for 32-bit x86, which is now being given up.",https://en.wikipedia.org/wiki/FreeBSD,draft
+chips:freebsd,chips:alpha,used to run on,,Up to version 6.,https://en.wikipedia.org/wiki/DEC_Alpha,draft
+chips:freebsd,chips:pentium,used to run on,1993,"It began as a system for 32-bit x86, which is now being given up.",https://en.wikipedia.org/wiki/FreeBSD,draft
+chips:freebsd,chips:athlon,used to run on,1993,"It began as a system for 32-bit x86, which is now being given up.",https://en.wikipedia.org/wiki/FreeBSD,draft
+chips:freebsd,chips:itanium,used to run on,,Unsupported since 31 October 2018.,https://en.wikipedia.org/wiki/Itanium,draft
+chips:freebsd,chips:g5,runs on,,64-bit PowerPC is supported.,https://en.wikipedia.org/wiki/FreeBSD,draft
+chips:freebsd,chips:opteron,runs on,2003,Its main family today.,https://en.wikipedia.org/wiki/X86-64,draft
+chips:freebsd,chips:yonah,used to run on,1993,"It began as a system for 32-bit x86, which is now being given up.",https://en.wikipedia.org/wiki/FreeBSD,draft
+chips:freebsd,chips:nehalem,runs on,2003,Its main family today.,https://en.wikipedia.org/wiki/X86-64,draft
+chips:freebsd,chips:bcm2835,runs on,,32-bit ARM chips are supported as a second rank.,https://en.wikipedia.org/wiki/FreeBSD,draft
+chips:freebsd,chips:u54,runs on,,64-bit RISC-V is supported.,https://en.wikipedia.org/wiki/FreeBSD,draft
+chips:freebsd,chips:zen,runs on,2003,Its main family today.,https://en.wikipedia.org/wiki/X86-64,draft
+chips:netbsd,chips:unix,grew out of,,,,draft
+chips:netbsd,chips:vax,runs on,,One of the few systems that still look after this machine.,https://en.wikipedia.org/wiki/NetBSD,draft
+chips:netbsd,chips:r2000,runs on,,One of its sixteen families.,https://en.wikipedia.org/wiki/NetBSD,draft
+chips:netbsd,chips:sparc,runs on,,One of its sixteen families.,https://en.wikipedia.org/wiki/NetBSD,draft
+chips:netbsd,chips:m68030,runs on,,It keeps old Amigas and their relatives running.,https://en.wikipedia.org/wiki/NetBSD,draft
+chips:netbsd,chips:i486,runs on,,One of its sixteen families.,https://en.wikipedia.org/wiki/NetBSD,draft
+chips:netbsd,chips:alpha,runs on,,One of its sixteen families.,https://en.wikipedia.org/wiki/DEC_Alpha,draft
+chips:netbsd,chips:pentium,runs on,,One of its sixteen families.,https://en.wikipedia.org/wiki/NetBSD,draft
+chips:netbsd,chips:ppc601,runs on,,One of its sixteen families.,https://en.wikipedia.org/wiki/NetBSD,draft
+chips:netbsd,chips:strongarm,runs on,,One of its sixteen families. It runs on Raspberry Pis.,https://en.wikipedia.org/wiki/NetBSD,draft
+chips:netbsd,chips:g3,runs on,,One of its sixteen families.,https://en.wikipedia.org/wiki/NetBSD,draft
+chips:netbsd,chips:sh4,runs on,,It runs on the Dreamcast.,https://en.wikipedia.org/wiki/NetBSD,draft
+chips:netbsd,chips:athlon,runs on,,One of its sixteen families.,https://en.wikipedia.org/wiki/NetBSD,draft
+chips:netbsd,chips:rad750,runs on,,One of its sixteen families.,https://en.wikipedia.org/wiki/NetBSD,draft
+chips:netbsd,chips:godson,runs on,,One of its sixteen families.,https://en.wikipedia.org/wiki/NetBSD,draft
+chips:netbsd,chips:g5,runs on,,One of its sixteen families.,https://en.wikipedia.org/wiki/NetBSD,draft
+chips:netbsd,chips:opteron,runs on,,One of its sixteen families.,https://en.wikipedia.org/wiki/NetBSD,draft
+chips:netbsd,chips:yonah,runs on,,One of its sixteen families.,https://en.wikipedia.org/wiki/NetBSD,draft
+chips:netbsd,chips:nehalem,runs on,,One of its sixteen families.,https://en.wikipedia.org/wiki/NetBSD,draft
+chips:netbsd,chips:bcm2835,runs on,,One of its sixteen families. It runs on Raspberry Pis.,https://en.wikipedia.org/wiki/NetBSD,draft
+chips:netbsd,chips:zen,runs on,,One of its sixteen families.,https://en.wikipedia.org/wiki/NetBSD,draft
+chips:win95,chips:win,grew out of,,,,draft
+chips:win95,chips:i386,used to run on,1995,"The least it asked for, and slow with it.",https://en.wikipedia.org/wiki/Windows_95,draft
+chips:win95,chips:i486,used to run on,,It needed a 386 or better.,https://en.wikipedia.org/wiki/Windows_95,draft
+chips:win95,chips:pentium,used to run on,,It needed a 386 or better.,https://en.wikipedia.org/wiki/Windows_95,draft
+chips:win95,chips:athlon,used to run on,,It needed a 386 or better.,https://en.wikipedia.org/wiki/Windows_95,draft
+chips:win95,chips:yonah,used to run on,,It needed a 386 or better.,https://en.wikipedia.org/wiki/Windows_95,draft
+chips:win95,chips:elbrus,partly runs on,,The chip’s translator for x86 can start it.,https://en.wikipedia.org/wiki/Elbrus_2000,draft
+chips:palm,chips:m68000,partly runs on,1996,"It ran on Motorola’s DragonBall, a small relative of this chip, until version 5.",https://en.wikipedia.org/wiki/Palm_OS,draft
+chips:zos,chips:os360,grew out of,,,,draft
+chips:zos,chips:telum,runs on,,Mainframes with this chip run it.,https://en.wikipedia.org/wiki/Z/OS,draft
+chips:macosx,chips:nextstep,grew out of,,,,draft
+chips:macosx,chips:g3,used to run on,2001,Mac OS X 10.4 was the last for it.,https://en.wikipedia.org/wiki/MacOS,draft
+chips:macosx,chips:g5,used to run on,,Mac OS X 10.5 was the last for PowerPC.,https://en.wikipedia.org/wiki/MacOS,draft
+chips:macosx,chips:yonah,used to run on,2006,The first Intel Macs had this chip. Mac OS X 10.6 was the last for 32 bits.,https://en.wikipedia.org/wiki/Mac_transition_to_Intel_processors,draft
+chips:macosx,chips:m1,runs on,2020,macOS Big Sur was the first version for Apple’s own chips.,https://en.wikipedia.org/wiki/MacOS_Big_Sur,draft
+chips:macosx,chips:m4,runs on,2024,It came to Macs a few months after the iPad.,https://en.wikipedia.org/wiki/Apple_M4,draft
+chips:ios,chips:macosx,grew out of,,,,draft
+chips:ios,chips:a4,used to run on,2010,iOS 7 was the last for it.,https://en.wikipedia.org/wiki/Apple_A4,draft
+chips:ios,chips:a7,used to run on,2013,iOS 12 was the last for it. Small repairs still came out in 2026.,https://en.wikipedia.org/wiki/Apple_A7,draft
+chips:ios,chips:m1,partly runs on,,"iPadOS, which split from iOS in 2019, does.",https://en.wikipedia.org/wiki/Apple_M1,draft
+chips:ios,chips:m4,partly runs on,,"iPadOS, which split from iOS in 2019, does.",https://en.wikipedia.org/wiki/Apple_M4,draft
+chips:android,chips:linux,grew out of,,,,draft
+chips:chromeos,chips:linux,grew out of,,,,draft
