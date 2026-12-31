@@ -35,7 +35,7 @@ const people = () => {
   }
   return out;
 };
-const films = () => load(['films/data.js', 'films/marvel-bsg.js', 'films/more-series.js', 'films/connect-data.js'], '[BSG,STARWARS,BTTF,TERM,MCU,BLADERUNNER,APES,ALIEN,AVATAR,JURASSIC,TRON,TREK,MATRIX,DUNE]');
+const films = () => load(['films/data.js', 'films/marvel-bsg.js', 'films/more-series.js', 'films/diehard-halo.js', 'films/connect-data.js'], '[BSG,STARWARS,BTTF,TERM,MCU,BLADERUNNER,APES,ALIEN,AVATAR,JURASSIC,TRON,TREK,MATRIX,DUNE,DIEHARD,HALO]');
 const engines = () => { const out = []; const walk = d => fs.readdirSync(path.join(root, d), { withFileTypes: true }).forEach(x => x.isDirectory() ? walk(d + x.name + '/') : /(app|hub|lab|index)\.(js|html)$/.test(x.name) && out.push(d + x.name)); walk(''); return out; };
 
 if (args[0] == '--at') {

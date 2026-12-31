@@ -30,7 +30,7 @@ Run independent searches together. Prefer the first kind of source; use a second
 |:--|:--|:--|
 | Space | Did each open mission end, land, arrive or get extended? Did each plan launch, slip or get cancelled? What else launched that belongs beside these? | NASA, ESA, JAXA, CNSA, ISRO or the operator's own mission page; NSSDCA |
 | Crowns | Is each ruler still reigning? Any death, abdication, marriage or change of title? Has a child of someone listed turned 18? | the royal household's own site; an established news agency; Britannica |
-| Films | Did each film marked not out yet come out, and when? Any new entry in the fourteen series? | the studio or distributor; the BFI or AFI catalogue |
+| Films | Did each film marked not out yet come out, and when? Any new entry in the sixteen series? | the studio or distributor; the BFI or AFI catalogue |
 | London | Did anything listed close, or a landmark open? | the place's own site; TfL; Historic England |
 | Chips and systems | Has a system dropped a chip it is said to run on (`until`), or gained one? Did a new system, processor, AI chip or quantum processor come out that belongs beside these? Has a system had a major release that is not in `VERS`? Has a size or speed been published for a chip that has none? | the system's own release notes and list of supported hardware; the maker's page; Wikipedia |
 | Thinking machines | Has a price in `PRICE` changed? Was a model switched off? Did a maker on the tapes bring out a model that matters, in words, pictures, sound or video? Has Epoch AI changed a score or a training figure? Then change `CHECKED` | the maker's own price list and announcement; Epoch AI's data files; Wikipedia |

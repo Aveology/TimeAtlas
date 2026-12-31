@@ -456,3 +456,54 @@ films:dune/dp,films,series or show,Dune: Prophecy,2024,2024,,,story year 13188,D
 films:dune.sci.u1,films,real science,Oregon’s moving dunes,1957,,,,,Dune,Frank Herbert went to report on a US government project that planted grass to stop sand dunes swallowing roads in Oregon. It grew into the novel Dune.,,draft
 films:dune.sci.u2,films,real science,Arrakis on Titan,2010,,,,,Dune,The body that names features in space called a plain on Saturn’s moon Titan “Arrakis Planitia”. Titan’s plains are all named after planets in the Dune books.,,draft
 films:dune.sci.u3,films,real science,A working stillsuit idea,2024,,,,,Dune,"Cornell University researchers built a prototype that turns urine into drinking water inside a spacesuit, and credited the Fremen suits as the inspiration.",,draft
+films:diehard,films,series,Die Hard,1988,2013,,,,Die Hard,"Set in our calendar, each film in or near its release year. The first two take place at Christmas, and the fourth around Independence Day.",,draft
+films:diehard.joh,films,character,John McClane,,,,,,Die Hard,,,draft
+films:diehard.hol,films,character,Holly,,,,,,Die Hard,,,draft
+films:diehard.pow,films,character,Al Powell,,,,,,Die Hard,,,draft
+films:diehard.han,films,character,Hans Gruber,,,,,,Die Hard,,,draft
+films:diehard.kar,films,character,Karl,,,,,,Die Hard,,,draft
+films:diehard.tho,films,character,Thornburg,,,,,,Die Hard,,,draft
+films:diehard.stu,films,character,Colonel Stuart,,,,,,Die Hard,,,draft
+films:diehard.gra,films,character,Major Grant,,,,,,Die Hard,,,draft
+films:diehard.esp,films,character,Esperanza,,,,,,Die Hard,,,draft
+films:diehard.zeu,films,character,Zeus,,,,,,Die Hard,,,draft
+films:diehard.sim,films,character,Simon,,,,,,Die Hard,,,draft
+films:diehard.far,films,character,Matt Farrell,,,,,,Die Hard,,,draft
+films:diehard.gab,films,character,Thomas Gabriel,,,,,,Die Hard,,,draft
+films:diehard.mai,films,character,Mai Linh,,,,,,Die Hard,,,draft
+films:diehard.luc,films,character,Lucy McClane,,,,,,Die Hard,,,draft
+films:diehard.jac,films,character,Jack McClane,,,,,,Die Hard,,,draft
+films:diehard.kom,films,character,Komarov,,,,,,Die Hard,,,draft
+films:diehard.iri,films,character,Irina,,,,,,Die Hard,,,draft
+films:diehard/dh1,films,film,Die Hard,1988,1988,,,story year 1988,Die Hard,"A New York policeman visits his wife’s office party in Los Angeles, and is in the washroom when the building is taken.",,draft
+films:diehard/dh2,films,film,Die Hard 2,1990,1990,,,story year 1990,Die Hard,"Christmas again, two years later. This time it is an airport in the snow, with Holly in the air above it.",,draft
+films:diehard/dh3,films,film,Die Hard with a Vengeance,1995,1995,,,story year 1995,Die Hard,"A voice on the telephone makes McClane run across New York, solving riddles to stop bombs.",,draft
+films:diehard/dh4,films,film,Live Free or Die Hard,2007,2007,,,story year 2007,Die Hard,"Asked to pick up one young hacker, McClane finds that somebody is switching off the country. Outside North America it is called Die Hard 4.0.",,draft
+films:diehard/dh5,films,film,A Good Day to Die Hard,2013,2013,,,story year 2013,Die Hard,"McClane flies to Moscow to help his son, who does not want to be helped.",,draft
+films:diehard.sci.fs1,films,real science,Hackers switch off the lights,2015,,,,,Die Hard,"On 23 December 2015 hackers got into the systems of three electricity companies in Ukraine and cut off about 230,000 customers for between one and six hours. The film came out eight years earlier. In life, nobody has switched off a whole country in an afternoon.",,draft
+films:halo,films,series,Halo,2010,2024,,,,Halo,"Set in our calendar, in the 26th century. The games came first, in 2001, and are not on this timeline. The television series is a separate version of events that its makers call the Silver Timeline. Halo Legends is placed roughly.",,draft
+films:halo.chi,films,character,Master Chief,,,,,,Halo,,,draft
+films:halo.hal,films,character,Dr Halsey,,,,,,Halo,,,draft
+films:halo.cor,films,character,Cortana,,,,,,Halo,,,draft
+films:halo.cov,films,character,The Covenant,,,,,,Halo,,,draft
+films:halo.mak,films,character,Makee,,,,,,Halo,,,draft
+films:halo.kwa,films,character,Kwan Ha,,,,,,Halo,,,draft
+films:halo.sor,films,character,Soren,,,,,,Halo,,,draft
+films:halo.kai,films,character,Kai,,,,,,Halo,,,draft
+films:halo.key,films,character,Captain Keyes,,,,,,Halo,,,draft
+films:halo.ack,films,character,Ackerson,,,,,,Halo,,,draft
+films:halo.arb,films,character,The Arbiter,,,,,,Halo,,,draft
+films:halo.sam,films,character,Sam,,,,,,Halo,,,draft
+films:halo.fal,films,character,Fal,,,,,,Halo,,,draft
+films:halo.las,films,character,Lasky,,,,,,Halo,,,draft
+films:halo.chy,films,character,Chyler Silva,,,,,,Halo,,,draft
+films:halo.loc,films,character,Locke,,,,,,Halo,,,draft
+films:halo.aik,films,character,Colonel Aiken,,,,,,Halo,,,draft
+films:halo.mac,films,character,Macer,,,,,,Halo,,,draft
+films:halo/hfr,films,series or show,The Fall of Reach,2015,2015,,,story year 2517,Halo,An animated series about how a six-year-old called John was turned into the Master Chief.,,draft
+films:halo/hfd,films,series or show,Forward Unto Dawn,2012,2012,,,story year 2526,Halo,"A cadet who is not sure that he wants to be a soldier has no time left to decide. Five short parts, made to introduce the fourth game.",,draft
+films:halo/hs1,films,series or show,"Halo, Season 1",2022,2022,,,story year 2552,Halo,"The television series. A soldier who has been taught to feel nothing touches an old object, and begins to remember.",,draft
+films:halo/hs2,films,series or show,"Halo, Season 2",2024,2024,,,story year 2553,Halo,"The Covenant comes for Reach, the planet humanity cannot afford to lose, and those in charge already know.",,draft
+films:halo/hnf,films,series or show,Nightfall,2014,2014,,,story year 2556,Halo,A weapon that kills only humans leads two rival teams to a piece of a broken Halo.,,draft
+films:halo/hle,films,film,Halo Legends,2010,2010,,,story year 2553,Halo,"Seven short animated films by Japanese studios. They jump about in time, and one of them is a joke.",,draft
+films:halo.sci.ca1,films,real science,Cortana moves to our phones,2014,,,,,Halo,"On 2 April 2014 Microsoft, which owns Halo, launched a voice assistant named after the AI in the games. It could set reminders and answer questions, which is a good deal less than the original.",,draft

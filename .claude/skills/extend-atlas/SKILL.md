@@ -46,7 +46,7 @@ Map positions for music and inventions: `node tools/status.js --at LONGITUDE,LAT
 
 **Film in a series that is here:** add an item with `mk()` beside its neighbours. The formats are explained at the top of `films/data.js` and `films/marvel-bsg.js`. `rel` is the release year and `y0` the story year. Name characters in `chars` before using them, and check that `from` and `to` point at real events. Use a drawing (`mo`) and scene that exist in `films/art.js`, or draw an original one. No stills, logos, likenesses or quoted dialogue. Tell the plot in your own words.
 
-**New film series:** also add it to `BUILT` in `films/app.js`, to the film lists in `tools/export.js` and `tools/status.js`, to `RING` in `films/connect-data.js`, and correct “fourteen” wherever it counts series (`films/index.html`, `data/topics.json`, `README.md`).
+**New film series:** also add it to `BUILT` in `films/app.js`, to the film lists in `tools/export.js` and `tools/status.js`, to `RING` in `films/connect-data.js`, and correct “sixteen” wherever it counts series (`films/index.html`, `data/topics.json`, `README.md`).
 
 Then add doors to other topics in `bridges.txt` where a true and interesting one exists.
 
