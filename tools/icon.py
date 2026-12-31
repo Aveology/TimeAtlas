@@ -8,7 +8,7 @@ import numpy as np
 from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parent.parent
-COLOURS = ['#e2452d', '#f2b632', '#4d8dff', '#8f5bff', '#2fae5f', '#ff8fb3', '#d9ff4f', '#12a594', '#c9b6ff', '#fff4e4']
+COLOURS = ['#e2452d', '#f2b632', '#4d8dff', '#8f5bff', '#2fae5f', '#ff8fb3', '#d9ff4f', '#12a594', '#c9b6ff', '#fff4e4', '#ff9a52']
 OCEAN, LON, LAT, SEAM, SMOOTH = '#1d1238', -20, 22, .035, 4
 # geo.js is close to the Natural Earth projection centred on 20 degrees east. These were fitted to known coastlines, to within two degrees.
 CENTRE = 20

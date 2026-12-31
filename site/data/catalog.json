@@ -130,6 +130,22 @@
    }
   },
   {
+   "id": "energy",
+   "name": "Energy",
+   "line": "A river of wood, coal, oil, wind and sun: where our energy comes from, and where it all goes.",
+   "ask": "How far does a shower drive a car?",
+   "things": 115,
+   "links": 66,
+   "checked": 0,
+   "dated": 91,
+   "placed": 0,
+   "kinds": {
+    "way to make energy": 26,
+    "turning point": 73,
+    "everyday use": 16
+   }
+  },
+  {
    "id": "space",
    "name": "Space",
    "line": "Every step off this planet, on a turning solar system.",
@@ -161,7 +177,7 @@
    }
   }
  ],
- "bridges": 218,
- "things": 2928,
- "links": 4960
+ "bridges": 237,
+ "things": 3043,
+ "links": 5026
 }

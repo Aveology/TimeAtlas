@@ -1,0 +1,27 @@
+{
+"about": "Every outside source this project really uses, with its licence. Written by hand. tools/export.js turns it into the Sources page and SOURCES.md, and adds up the entries that name a source of their own.",
+"sources": [
+{"id":"wikipedia","name":"Wikipedia","by":"Wikipedia contributors","url":"https://en.wikipedia.org/","licence":"CC BY-SA 4.0","terms":"https://creativecommons.org/licenses/by-sa/4.0/","used":"Dates and facts for single entries. Each entry links to the article it was written from. The sentences here are our own.","topics":["chips","minds","energy","films","crowns"]},
+{"id":"halopedia","name":"Halopedia","by":"Halopedia contributors","url":"https://www.halopedia.org/","licence":"CC BY-SA 4.0","terms":"https://creativecommons.org/licenses/by-sa/4.0/","used":"The plots of Halo: Nightfall and the animated The Fall of Reach, told in our own words.","topics":["films"]},
+{"id":"owid","name":"Our World in Data","by":"Hannah Ritchie, Pablo Rosado, Max Roser and others. Original data: Energy Institute, Statistical Review of World Energy (2026); Vaclav Smil, Energy Transitions (2017); US Energy Information Administration; Ember","url":"https://ourworldindata.org/energy","licence":"CC BY 4.0","terms":"https://creativecommons.org/licenses/by/4.0/","used":"The river of energy since 1800, what each country uses, how electricity is made, and deaths for each unit of electricity. Rounded, and thinned to every fifth year for countries.","topics":["energy"]},
+{"id":"unsd","name":"Energy Statistics Pocketbook 2025","by":"United Nations Statistics Division","url":"https://unstats.un.org/unsd/energystats/pubs/documents/2025pb-web.pdf","licence":"© United Nations. Figures quoted with credit","terms":"https://www.un.org/en/about-us/terms-of-use","used":"What each fuel was used for in 2022, from table 78.","topics":["energy"]},
+{"id":"ipcc","name":"Climate Change 2014, Working Group III, Annex III","by":"Intergovernmental Panel on Climate Change, as listed by Wikipedia","url":"https://en.wikipedia.org/wiki/Life-cycle_greenhouse_gas_emissions_of_energy_sources","licence":"Figures quoted with credit","terms":"","used":"Grams of carbon dioxide for each unit of electricity.","topics":["energy"]},
+{"id":"epoch","name":"Data on AI models, Capabilities & benchmarking, and Data on machine learning hardware","by":"Epoch AI","url":"https://epoch.ai/data","licence":"CC BY 4.0","terms":"https://creativecommons.org/licenses/by/4.0/","used":"How much training AI models took, their scores in tests, and many speeds and sizes of graphics and AI chips. Scores are rounded.","topics":["minds","chips"]},
+{"id":"merdith","name":"Plate model for “Extending full-plate tectonic models into deep time”","by":"Andrew Merdith and others, 2021","url":"https://doi.org/10.5281/zenodo.4485738","licence":"CC BY 4.0","terms":"https://creativecommons.org/licenses/by/4.0/","used":"The moving continents of the last 540 million years, simplified.","topics":["life"]},
+{"id":"naturalearth","name":"Natural Earth","by":"Natural Earth contributors","url":"https://www.naturalearthdata.com/","licence":"Public domain","terms":"https://www.naturalearthdata.com/about/terms-of-use/","used":"The shapes of the countries, and the land on the icon.","topics":["crowns"]},
+{"id":"fonts","name":"Alegreya Sans, Barlow, Big Shoulders Display, Caprasimo, Chakra Petch, Courier Prime, Dela Gothic One, Figtree, Hammersmith One, Michroma, Philosopher, Rakkas, Righteous, Shrikhand and Unbounded","by":"Their designers, named in the licence files beside the fonts","url":"https://github.com/Aveology/TimeAtlas/tree/main/site/fonts","licence":"SIL Open Font License 1.1","terms":"https://openfontlicense.org/","used":"All the lettering.","topics":["crowns","films","music","life","myths","inventions","chips","minds","energy","space","london"]}
+],
+"how": {
+"crowns":"Most of it was written from general knowledge, without keeping a list of sources. The reigning families were checked against Wikipedia’s list of current monarchies.",
+"films":"The plots of the older series were written from general knowledge and are told in our own words. Die Hard and Halo were written from Wikipedia and Halopedia. The real science beside the films mostly has its own sources, listed below. Film titles belong to their owners, and this project has no connection with them.",
+"music":"Written from general knowledge, without keeping a list of sources. The beats and sounds are made by this page and copy no recording.",
+"life":"The creatures and dates were written from general knowledge, without keeping a list of sources. The moving continents come from a published plate model.",
+"myths":"Written from general knowledge, without keeping a list of sources. Each story has many tellings, and this is one.",
+"inventions":"Written from general knowledge, without keeping a list of sources.",
+"chips":"Every entry was written from a source and links to it.",
+"minds":"Every entry was written from a source and links to it. Prices come from the makers’ own price lists.",
+"energy":"Almost every entry was written from a source and links to it. Two everyday uses are sums, and they show their working.",
+"space":"Written from general knowledge, without keeping a list of sources.",
+"london":"Written from general knowledge, without keeping a list of sources. The Thames, the lost rivers and the Tube lines were drawn by hand and are rough."
+}
+}

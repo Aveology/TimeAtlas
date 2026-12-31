@@ -35,7 +35,7 @@ jobs:
           "$T/apksigner" verify --print-certs app/android/out/*.apk
           "$T/aapt2" dump badging app/android/out/*.apk | grep -E "^package|^application:|dkVersion"
           unzip -l app/android/out/*.apk > list
-          for t in index.html crowns/index.html films/index.html music/index.html life/index.html myths/index.html inventions/index.html chips/index.html minds/index.html space/index.html london/index.html lab/index.html; do grep -q "assets/public/$t" list || { echo "::error::$t is missing from the APK"; exit 1; }; done
+          for t in index.html crowns/index.html films/index.html music/index.html life/index.html myths/index.html inventions/index.html chips/index.html minds/index.html energy/index.html space/index.html london/index.html lab/index.html sources/index.html; do grep -q "assets/public/$t" list || { echo "::error::$t is missing from the APK"; exit 1; }; done
       - uses: actions/upload-artifact@v7
         with: { name: time-atlas-android, path: app/android/out/*.apk, if-no-files-found: error }
   desktop:

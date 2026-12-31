@@ -7,10 +7,11 @@ Made by `node tools/export.js` from each topic's own files. Do not edit the CSV 
 - `bridges.csv`: how they are joined between topics
 - `catalog.json`: counts for each topic
 - `all.js`, `doors.js`: the same data, packed for the web pages
+- `sources.js`: who made the data, from `sources.json`, for the Sources page. `SOURCES.md` is made with it
 
 The Docker version also serves all of this as JSON: see `docs/API.md` in the repository.
 
-Written by hand, and safe to edit: `bridges.txt`, `topics.json`, `countries.csv`, `accepted-links.csv`, `checked.csv`.
+Written by hand, and safe to edit: `sources.json`, `bridges.txt`, `topics.json`, `countries.csv`, `accepted-links.csv`, `checked.csv`.
 
 ## Things
 | Column | Means |
@@ -21,7 +22,7 @@ Written by hand, and safe to edit: `bridges.txt`, `topics.json`, `countries.csv`
 | lat, lon, place | where. Crowns and ideas use the middle of today's country. Artists use the home of their style, not their birthplace |
 | group | a wider heading, such as a tree, a style or a series |
 | summary | one or two sentences |
-| source, status | `draft` means written from general knowledge and not checked. `checked` means that somebody has compared it with the source |
+| source, status | `source` is the page an entry was written from, and is empty if it was written from general knowledge. `draft` means that nobody has checked it yet. `checked` means that somebody has compared it with the source |
 
 For films, `start` is the release year and `place` holds the year in which the story is set.
 

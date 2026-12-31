@@ -2,15 +2,15 @@
 
 # Time Atlas
 
-**Ten worlds that share one set of facts. Step into one, or join them up.**
+**Eleven worlds that share one set of facts. Step into one, or join them up.**
 
-<img src="docs/images/home.png" alt="The Time Atlas front page: ten tall illustrated panels for crowns, films, music, life on Earth, myths, inventions, chips and systems, thinking machines, space and London" width="100%">
+<img src="docs/images/home.png" alt="The Time Atlas front page: eleven tall illustrated panels for crowns, films, music, life on Earth, myths, inventions, chips and systems, thinking machines, energy, space and London" width="100%">
 
 </div>
 
 What did Bach do for Amy Winehouse? Are you related to a mushroom? How do you get from *Tyrannosaurus rex* to Queen Victoria?
 
-Time Atlas is an interactive way to explore big subjects through time. Each topic has its own look and its own way of moving. Underneath, they all share the same data: **2,928 things and 5,178 links between them**. So a question can start in one topic and finish in another.
+Time Atlas is an interactive way to explore big subjects through time. Each topic has its own look and its own way of moving. Underneath, they all share the same data: **3,043 things and 5,263 links between them**. So a question can start in one topic and finish in another.
 
 ## Press play
 
@@ -27,6 +27,7 @@ Every place on the London map has a date, so you can watch the city grow from on
 | <img src="docs/images/myths.png" alt="Constellations of gods, with the flood story traced between cultures"><br>**Myths and gods**<br>Fourteen cultures as constellations. Follow one story, like the great flood, across the sky. | <img src="docs/images/inventions.png" alt="A smartphone taken apart into the inventions it needed"><br>**Inventions**<br>Take a smartphone apart and find 60 earlier inventions, right back to fire and rope. |
 | <img src="docs/images/space.jpg" alt="The solar system with the paths of missions leaving Earth"><br>**Space**<br>Eighty-three missions leaving Earth, on a turning solar system. | <img src="docs/images/london.png" alt="London in 1666 with the area burnt by the Great Fire in red"><br>**London**<br>Two thousand years on one map, with the Great Fire, the lost rivers and the Tube. |
 | <img src="docs/images/chips.png" alt="Operating systems as lit windows in a dark strip, above a green circuit board of chips, with time running from left to right"><br>**Chips and systems**<br>A hundred and three chips, from cabinets to quantum: how big, how fast, and which of 37 operating systems really run on them. Each system has its major releases and what they brought. | <img src="docs/images/minds.png" alt="Eight piles showing what one dollar makes: pages of words, pictures, seconds of video, songs and speech"><br>**Thinking machines**<br>A hundred and fifty-five steps in AI, from a maze-solving mouse to models that make words, pictures, films and songs, and what a dollar buys. |
+| <img src="docs/images/energy.png" alt="A river of energy widening from the 1840s to 2025, with streams for wood, coal, oil, gas, nuclear, water, wind and sun, and turning points standing on its banks"><br>**Energy**<br>Two centuries of wood, coal, oil, atoms, wind and sun as one widening river. Then 26 ways to make or store it, 120 countries side by side, and how many days of hard work by hand go into one hot shower. | |
 
 ## Join them up
 
@@ -81,14 +82,24 @@ Two Claude Code skills come with the project: `/update-atlas` brings the data up
 
 ## How far to trust it
 
-This is a project for curiosity, not a reference work. Most entries were written from general knowledge and are still drafts. The chips and thinking machines topics were written from sources, mostly Wikipedia, and each entry links to its own. Die Hard and Halo were written from Wikipedia and Halopedia too, but nobody has reviewed them yet. AI prices and scores are a snapshot from 31 December 2026 and go out of date quickly. So far 27 of the 2,928, the reigning royal families, have been checked against a source. The collection also leans towards Europe.
+This is a project for curiosity, not a reference work. Most entries were written from general knowledge and are still drafts. **476 of the 3,043 name their own source**: chips, thinking machines and energy were written from sources, mostly Wikipedia, and so were Die Hard and Halo. Nobody has checked those a second time yet. So far 27 entries, the reigning royal families, have been reviewed against a source. AI prices and scores are a snapshot from 31 December 2026 and go out of date quickly. The collection also leans towards Europe.
 
 **Spotted a mistake, or something missing?** [Open an issue](https://github.com/Aveology/TimeAtlas/issues/new) and include a source if you have one. Corrections are the most useful thing you can send.
 
+## Who made the data
+
+Time Atlas stands on open data and open knowledge. **[Sources and licences](SOURCES.md)** lists all of it, world by world, and every panel in the site links to the same list.
+
+| Used for | Source | Licence |
+|:--|:--|:--|
+| Facts for single entries | [Wikipedia](https://en.wikipedia.org/) and [Halopedia](https://www.halopedia.org/) contributors | CC BY-SA 4.0 |
+| Energy since 1800 and by country | [Our World in Data](https://ourworldindata.org/energy), from the Energy Institute, Smil, the US EIA and Ember | CC BY 4.0 |
+| What energy is used for | [United Nations Statistics Division](https://unstats.un.org/unsd/energystats/pubs/documents/2025pb-web.pdf) | © United Nations, quoted with credit |
+| AI training, test scores and chip speeds | [Epoch AI](https://epoch.ai/data) | CC BY 4.0 |
+| Moving continents | [Merdith and others, 2021](https://doi.org/10.5281/zenodo.4485738) | CC BY 4.0 |
+| Country shapes | [Natural Earth](https://www.naturalearthdata.com/) | Public domain |
+| Lettering | 15 typefaces in [`site/fonts`](site/fonts) | SIL Open Font License 1.1 |
+
 ---
-
-<sub>Moving continents: plate model of Merdith and others (2021), CC BY 4.0. Country shapes: Natural Earth, public domain. Fonts: SIL Open Font License, see `site/fonts`.</sub>
-
-<sub>AI training figures and scores: Epoch AI, [Data on AI models](https://epoch.ai/data/ai-models) and [Capabilities & benchmarking](https://epoch.ai/benchmarks), CC BY 4.0. Scores are rounded. Many speeds and sizes of graphics and AI chips: Epoch AI, [Data on machine learning hardware](https://epoch.ai/data/machine-learning-hardware), CC BY.</sub>
 
 <sub>Film titles belong to their owners. This is an unofficial project, and all the artwork in it is original.</sub>
