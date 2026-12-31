@@ -1,4 +1,5 @@
-# Only nginx.conf and site/ go into the image
+# Only nginx.conf, api/ and site/ go into the image
 *
 !nginx.conf
+!api/
 !site/

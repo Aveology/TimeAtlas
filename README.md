@@ -56,6 +56,17 @@ python3 -m http.server -d site 8000
 
 Then open <http://localhost:8000>. It works on phones, tablets and computers.
 
+## Read the data from your own programs
+
+The Docker version has a small read-only API, with no key and no account:
+
+```bash
+curl "http://YOUR-SERVER-IP:8789/api/v1/things?topic=space&year=1969"
+curl "http://YOUR-SERVER-IP:8789/api/v1/path?from=life:trex&to=crowns:p.victoria"
+```
+
+**[All the addresses and filters](docs/API.md)**
+
 ## Data and AI projects
 
 ```bash

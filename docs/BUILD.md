@@ -11,7 +11,7 @@ GitHub builds the first three for you. Watch it under [Actions](https://github.c
 
 ## Docker
 
-Run the finished image (Intel, AMD and ARM):
+It serves the atlas and a [read-only API](API.md) for its data. Run the finished image (Intel, AMD and ARM):
 
 ```bash
 docker run -d --name time-atlas --restart unless-stopped -p 8789:80 ghcr.io/aveology/timeatlas:latest
