@@ -68,14 +68,14 @@ if (args[0] == '--at') {
     if (!space.WHO[r[4]]) bad.push(`space: ${r[0]} has an unknown agency "${r[4]}"`);
     if (+r[2] > YEAR) bad.push(`space: ${r[0]} has not launched. Put it in PLANS.`);
   });
-  const ch = load(['chips/data.js'], '{CHIPS:READ(CHIPS),SYS:READ(SYS),RUNS:READ(RUNS),FAM:READ(FAM),KIND,LANG,HOW,SRC}'), born = {};
+  const ch = load(['chips/data.js'], '{CHIPS:READ(CHIPS),SYS:READ(SYS),RUNS:READ(RUNS),FAM:READ(FAM),VERS:READ(VERS),AREA:READ(AREA),SPEED:READ(SPEED),CAN,TEAM,PACE,LANE,KIND,LANG,HOW,SRC}'), born = {};
   [...ch.CHIPS, ...ch.SYS].forEach(r => { born[r[0]] = +r[2]; });
   const sysId = new Set(ch.SYS.map(r => r[0])), chipId = new Set(ch.CHIPS.map(r => r[0])), from = s => ch.SRC[(s || '').split(':')[0]];
   ch.CHIPS.forEach(r => {
     if (r.length != 13) bad.push(`chips: ${r[0]} has ${r.length} columns, not 13`);
     if (!ch.KIND[r[3]]) bad.push(`chips: ${r[0]} has an unknown kind "${r[3]}"`);
     if (r[3] == 'cpu' && (!ch.LANG[r[8]] || !r[9])) bad.push(`chips: ${r[0]} needs a language from LANG and a level`);
-    if (!(+r[6] >= 0 && +r[6] <= 8)) bad.push(`chips: ${r[0]} needs a lane from 0 to 8`);
+    if (!ch.LANE[r[6]]) bad.push(`chips: ${r[0]} needs a lane from 0 to ${ch.LANE.length - 1}`);
   });
   ch.SYS.forEach(r => r.length == 9 || bad.push(`chips: ${r[0]} has ${r.length} columns, not 9`));
   [...ch.CHIPS.map(r => [r, r[7]]), ...ch.SYS.map(r => [r, r[6]])].forEach(([r, p]) => {
@@ -84,6 +84,16 @@ if (args[0] == '--at') {
   });
   ch.RUNS.forEach(r => { if (!sysId.has(r[0]) || !chipId.has(r[1]) || !ch.HOW[r[2]] || !from(r.at(-1))) bad.push(`chips: check the RUNS row ${r.slice(0, 3).join('|')}`); });
   ch.FAM.forEach(r => { if (!sysId.has(r[0]) || !ch.LANG[r[1]] || !ch.HOW[r[4]] || !from(r.at(-1))) bad.push(`chips: check the FAM row ${r.slice(0, 5).join('|')}`); });
+  const seen = new Set(), last = {};
+  ch.VERS.forEach(r => {
+    if (r.length != 6 || !sysId.has(r[0]) || !+r[1] || !r[2] || !r[4] || !from(r[5]) || r[3].split(' ').filter(Boolean).some(c => !ch.CAN[c])) return bad.push(`chips: check the VERS row ${r.slice(0, 4).join('|')}`);
+    if (+r[1] < born[r[0]]) bad.push(`chips: ${r[0]} ${r[2]} (${r[1]}) is older than the system (${born[r[0]]})`);
+    if (+r[1] < (last[r[0]] || 0)) bad.push(`chips: ${r[0]} ${r[2]} is out of order in VERS`);
+    last[r[0]] = +r[1];
+  });
+  ch.SYS.forEach(r => last[r[0]] || bad.push(`chips: ${r[0]} has no releases in VERS`));
+  ch.AREA.forEach(r => { if (r.length != 4 || !chipId.has(r[0]) || !(+r[1] > 0) || !from(r[3]) || seen.has(r[0])) bad.push(`chips: check the AREA row ${r.slice(0, 2).join('|')}`); seen.add(r[0]); });
+  ch.SPEED.forEach(r => { const k = r[0] + ' ' + r[1]; if (r.length != 5 || !chipId.has(r[0]) || !ch.PACE[r[1]] || !(+r[2] > 0) || !from(r[4]) || seen.has(k)) bad.push(`chips: check the SPEED row ${r.slice(0, 3).join('|')}`); seen.add(k); });
   const mi = load(['minds/data.js'], '{M:READ(MODELS),P:READ(PRICE),TAPE,MAKES,SRC}'), when = {}, src = s => mi.SRC[(s || '').split(':')[0]];
   let prev = '';
   mi.M.forEach(r => {
@@ -132,8 +142,12 @@ if (args[0] == '--at') {
   console.log('- ' + rows(load(['inventions/data.js'], 'INV')).filter(r => +r[2] >= 2010).map(r => `${r[1]} (${r[2]})`).join(', '));
   console.log('- ' + rows(load(['music/data.js'], 'GEN')).filter(r => +r[2] >= 2005).map(r => `${r[1]} (${r[2]})`).join(', '));
   head('Chips and systems: newest of each kind, and pairs still said to run (chips/data.js)');
-  const ch = load(['chips/data.js'], '{CHIPS:READ(CHIPS),SYS:READ(SYS),RUNS:READ(RUNS),FAM:READ(FAM),KIND}');
+  const ch = load(['chips/data.js'], '{CHIPS:READ(CHIPS),SYS:READ(SYS),RUNS:READ(RUNS),FAM:READ(FAM),VERS:READ(VERS),AREA:READ(AREA),SPEED:READ(SPEED),KIND}');
   Object.keys(ch.KIND).filter(k => k != 'sys').forEach(k => console.log(`- ${ch.KIND[k][0]}: ` + ch.CHIPS.filter(r => r[3] == k).slice(-3).map(r => `${r[1]} (${r[2]})`).join(', ')));
+  console.log('- Newest release listed: ' + ch.SYS.map(s => { const v = ch.VERS.filter(r => r[0] == s[0]).at(-1); return [+v[1], `${s[1]} ${v[2]} (${v[1]})`]; }).filter(v => v[0] > 2016).map(v => v[1]).join(', '));
+  const have = t => new Set(t.map(r => r[0])), dead = ch.CHIPS.filter(r => r[3] != 'quantum' && +r[2] > 1970);
+  console.log('- No size in square millimetres: ' + dead.filter(r => !have(ch.AREA).has(r[0])).map(r => r[1]).join(', '));
+  console.log('- No speed: ' + dead.filter(r => !have(ch.SPEED).has(r[0])).map(r => r[1]).join(', '));
   console.log('- Operating system: ' + ch.SYS.slice(-3).map(r => `${r[1]} (${r[2]})`).join(', '));
   ch.SYS.forEach(s => { const e = ch.RUNS.filter(r => r[0] == s[0] && ['made', 'port'].includes(r[2]) && !r[4]).map(r => r[1]), f = ch.FAM.filter(r => r[0] == s[0] && ['fam', 'port'].includes(r[4]) && !r[6]).map(r => `${r[1]} ${r[2]}-${r[3]}`); if (e.length + f.length) console.log(`- ${s[1]} [${s[0]}] still runs on: ${[...e, ...f].join(', ')}`); });
   const mi = load(['minds/data.js'], '{M:READ(MODELS),P:READ(PRICE),TAPE,CHECKED}');

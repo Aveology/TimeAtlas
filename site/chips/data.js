@@ -1,22 +1,26 @@
-/* Chips and systems. CHIPS: id | name | year first released or shown | kind | maker | lon,lat of the maker | lane on the board, 0 to 8 | grew out of | language it speaks (cpu only, see LANG) | level within that language, for the rules in FAM | size: transistors, or qubits for quantum. Empty means not found | in a few words | source
-   SYS: id | name | year first released | maker | lon,lat | lane, 0 or 1 | grew out of | in a few words | source
+/* Chips and systems. CHIPS: id | name | year first released or shown | kind | maker | lon,lat of the maker | lane on the board, see LANE | grew out of | language it speaks (cpu only, see LANG) | level within that language, for the rules in FAM | size: transistors, or qubits for quantum. Empty means not found | in a few words | source
+   SYS: id | name | year first released | maker | lon,lat | not used now | grew out of | in a few words | source
    RUNS, one system on one chip: system | chip | how (see HOW) | from | until: a year, x for “older versions only”, empty for no end found | in a few words | source
    FAM, one system on a whole family, used when RUNS has nothing: system | language | lowest level | highest level | how | from | until | in a few words | source. The first line that fits wins
+   VERS, releases of a system in order: system | year | version | what it brought (see CAN, several with spaces) | in a few words | source
+   AREA, how big a chip is: chip | square millimetres | in a few words | source
+   SPEED, the most a chip can do in a second: chip | what is counted (see PACE) | how many | in a few words | source. The four counts cannot be compared with one another
    Only processors (cpu) can start an operating system. A pair with no line in either means that no version was found, and the page says so. Never add a yes without a source.
    Levels. x86: 1 8086, 2 286, 3 386, 4 486, 5 Pentium, 6 later 32-bit, 10 and up 64-bit. ARM: 2 to 7 are the 32-bit versions, 8 and up 64-bit. 68000: 0, 30. PowerPC: 1 601, 3 G3, 5 64-bit. Others: any rising number */
 const KIND={cpu:['Processor','#ffb070'],gpu:['Graphics chip','#ff8fb8'],ai:['AI chip','#c9b6ff'],quantum:['Quantum processor','#8fe9ff'],sys:['Operating system','#fff2c9']};
+const LANE=['IBM, Motorola and kin','Intel, AMD and kin','DEC','ARM','Other processors','Graphics chips','AI chips','Quantum'];
 const LANG={i7090:'IBM 7090',s360:'System/360',pdp7:'PDP-7',pdp10:'PDP-10',ge645:'GE-645',pdp11:'PDP-11',vax:'VAX',i4004:'Intel 4004',i8008:'Intel 8008',i8080:'Intel 8080',m6800:'6800',m6502:'6502',x86:'x86',m68k:'68000',arm:'ARM',mips:'MIPS',sparc:'SPARC',alpha:'Alpha',ppc:'PowerPC',sh4:'SuperH',ia64:'Itanium',riscv:'RISC-V',e2k:'Elbrus',z:'z/Architecture'};
 /* how: label | does it run? 1 yes, .5 partly, 0 no, null not found */
 const HOW={made:['Made for it',1],port:['Has its own version',1],fam:['Has a version for this family',1],old:['Still understands it',1],cut:['Only a cut-down version',.5],sib:['Only on a close relative',.5],maybe:['In principle',.5],trans:['Through built-in translation',.5],vm:['Only as a guest of another system',0],no:['Does not run',0],else:['No version found',null]};
-const SRC={w:'https://en.wikipedia.org/wiki/',k:'https://github.com/torvalds/linux/blob/'};
+const SRC={w:'https://en.wikipedia.org/wiki/',k:'https://github.com/torvalds/linux/blob/',e:'https://epoch.ai/data/machine-learning-hardware'};
 /* systems for which a missing answer says very little */
 const NOTE={itron:'ITRON is a specification. Many makers built their own versions for their own chips, so a missing answer here says very little.',unix:'This is the Unix of Bell Labs. Its many descendants have entries of their own.'};
 const CHIPS=`
-ibm7090|IBM 7090|1959|cpu|IBM|-73.94,41.7|1||i7090|1||A room full of separate transistors, for science. In 1960 the rent was about 63,500 dollars a month.|w:IBM_7090
+ibm7090|IBM 7090|1959|cpu|IBM|-73.94,41.7|0||i7090|1|50000|A room full of separate transistors, for science. In 1960 the rent was about 63,500 dollars a month.|w:IBM_7090
 s360|IBM System/360|1964|cpu|IBM|-73.94,41.7|0||s360|1||One family of machines, small to huge, that all ran the same programs. That was a new idea.|w:IBM_System/360
 pdp7|PDP-7|1965|cpu|DEC|-71.4,42.43|2||pdp7|1||A cheap 18-bit machine. One that was hardly used at Bell Labs became the birthplace of Unix.|w:PDP-7
-ge645|GE-645|1965|cpu|General Electric|-112.07,33.45|1||ge645|1||Built with special hardware to protect and share memory, for the Multics project. Only about six sites ever ran it.|w:GE_645
-pdp10|PDP-10|1966|cpu|DEC|-71.4,42.43|3||pdp10|1||The big shared machine of early university computing, with 36-bit words.|w:PDP-10
+ge645|GE-645|1965|cpu|General Electric|-112.07,33.45|4||ge645|1||Built with special hardware to protect and share memory, for the Multics project. Only about six sites ever ran it.|w:GE_645
+pdp10|PDP-10|1966|cpu|DEC|-71.4,42.43|2||pdp10|1||The big shared machine of early university computing, with 36-bit words.|w:PDP-10
 pdp11|PDP-11|1970|cpu|DEC|-71.4,42.43|2||pdp11|1||About 600,000 were sold, and Unix grew up on it.|w:PDP-11
 i4004|Intel 4004|1971|cpu|Intel|-121.95,37.35|1||i4004|1|2250|The first microprocessor anybody could buy. It worked on four bits at a time.|w:Intel_4004
 i8008|Intel 8008|1972|cpu|Intel|-121.95,37.35|1||i8008|1|3500|Designed for a computer terminal, whose maker let Intel sell it to everybody else.|w:Intel_8008
@@ -27,94 +31,94 @@ z80|Zilog Z80|1976|cpu|Zilog|-121.89,37.34|1|i8080|i8080|2|8500|Made to run ever
 vax|VAX|1977|cpu|DEC|-71.4,42.43|2|pdp11|vax|1||The name means “virtual address extension”: programs could use more memory than the machine had.|w:VAX
 i8086|Intel 8086|1978|cpu|Intel|-121.95,37.35|1|i8080|x86|1|29000|The start of the x86 family. Programs for the 8080 could be translated for it, but did not run unchanged.|w:Intel_8086
 m68000|Motorola 68000|1979|cpu|Motorola|-97.74,30.27|0|m6800|m68k|0|68000|The brain of the first Macintosh, and of the first HP LaserJet printer. It works on 32-bit numbers, 16 bits at a time.|w:Motorola_68000
-upd7220|NEC µPD7220|1981|gpu|NEC|139.74,35.65|6||||40000|It drew lines, circles and letters by itself. NEC made it so that computers could show Japanese kanji.|w:NEC_%CE%BCPD7220
+upd7220|NEC µPD7220|1981|gpu|NEC|139.74,35.65|5||||40000|It drew lines, circles and letters by itself. NEC made it so that computers could show Japanese kanji.|w:NEC_%CE%BCPD7220
 i286|Intel 286|1982|cpu|Intel|-121.95,37.35|1|i8086|x86|2|134000|The first x86 with hardware to manage memory and keep programs apart.|w:Intel_80286
 i386|Intel 386|1985|cpu|Intel|-121.95,37.35|1|i286|x86|3|275000|The first 32-bit x86. The step that let ordinary computers run systems like Linux and Windows NT.|w:I386
-r2000|MIPS R2000|1986|cpu|MIPS Computer Systems|-122.03,37.37|4||mips|1||One of the first chips on sale built on a radical idea: do less in each step, and take more steps.|w:R2000_microprocessor
+r2000|MIPS R2000|1986|cpu|MIPS Computer Systems|-122.03,37.37|4||mips|1|110000|One of the first chips on sale built on a radical idea: do less in each step, and take more steps.|w:R2000_microprocessor
 sparc|SPARC MB86900|1986|cpu|Sun and Fujitsu|-122.08,37.39|4||sparc|7|110000|Sun designed the language and Fujitsu made the chip. Its ideas came from a university project in Berkeley.|w:SPARC
 arm2|ARM2|1986|cpu|Acorn|0.12,52.2|3||arm|2|30000|About a ninth of the transistors of a 386, and by one test twice as fast as one at 16 MHz.|w:ARM_architecture_family
-tms34010|TMS34010|1986|gpu|Texas Instruments|-96.8,32.9|6|||||The first programmable graphics chip, and the picture-maker in more than twenty-five arcade games.|w:TMS34010
+tms34010|TMS34010|1986|gpu|Texas Instruments|-96.8,32.9|5|||||The first programmable graphics chip, and the picture-maker in more than twenty-five arcade games.|w:TMS34010
 m68030|Motorola 68030|1987|cpu|Motorola|-97.74,30.27|0|m68000|m68k|30|273000|The 68000 grown up, with memory protection built in. It ran the NeXT Computer.|w:Motorola_68030
 i486|Intel 486|1989|cpu|Intel|-121.95,37.35|1|i386|x86|4|1180235|The first x86 with more than a million transistors.|w:I486
 alpha|Alpha 21064|1992|cpu|DEC|-71.4,42.43|2|vax|alpha|1|1680000|Built to replace the VAX, with 64 bits when almost everybody else had 32.|w:Alpha_21064
 pentium|Intel Pentium|1993|cpu|Intel|-121.95,37.35|1|i486|x86|5|3100000|Two instructions at once, and the first Intel processor with a name instead of a number.|w:Pentium_(original)
 ppc601|PowerPC 601|1993|cpu|Apple, IBM and Motorola|-97.74,30.27|0||ppc|1|2800000|Three rivals built a chip together to take on Intel. Apple’s Power Macintosh used it from 1994.|w:PowerPC_600
-strongarm|StrongARM|1996|cpu|DEC and ARM|-71.4,42.43|3|arm2|arm|4||The fastest chip for portable devices in its year, from the makers of the giant VAX.|w:StrongARM
-voodoo|3dfx Voodoo Graphics|1996|gpu|3dfx|-121.89,37.34|6||||1000000|It did only 3D. You still needed another card to see your desktop.|w:3dfx
+strongarm|StrongARM|1996|cpu|DEC and ARM|-71.4,42.43|3|arm2|arm|4|2500000|The fastest chip for portable devices in its year, from the makers of the giant VAX.|w:StrongARM
+voodoo|3dfx Voodoo Graphics|1996|gpu|3dfx|-121.89,37.34|5||||1000000|It did only 3D. You still needed another card to see your desktop.|w:3dfx
 g3|PowerPC 750 (G3)|1997|cpu|IBM and Motorola|-97.74,30.27|0|ppc601|ppc|3|6350000|The chip in the coloured iMacs.|w:PowerPC_7xx
-riva128|Nvidia RIVA 128|1997|gpu|Nvidia|-121.95,37.35|6|||||The chip that made Nvidia’s name, after a first try that sold badly.|w:RIVA_128
+riva128|Nvidia RIVA 128|1997|gpu|Nvidia|-121.95,37.35|5||||3500000|The chip that made Nvidia’s name, after a first try that sold badly.|w:RIVA_128
 sh4|Hitachi SH-4|1998|cpu|Hitachi|139.76,35.68|4||sh4|1|3200000|Designed for Sega’s Dreamcast games console.|w:SuperH
 athlon|AMD Athlon|1999|cpu|AMD|-122.04,37.37|1|pentium|x86|6|22000000|The first desktop processor to reach one gigahertz, and it was not from Intel.|w:Athlon
-geforce|GeForce 256|1999|gpu|Nvidia|-121.95,37.35|6|riva128|||17000000|Sold as “the world’s first GPU”, by a definition Nvidia wrote itself. It took the geometry sums away from the main processor.|w:GeForce_256
-itanium|Intel Itanium|2001|cpu|Intel and HP|-121.95,37.35|5||ia64|1||Meant to replace x86. It never sold well outside big servers, and x86 replaced it.|w:Itanium
+geforce|GeForce 256|1999|gpu|Nvidia|-121.95,37.35|5|riva128|||17000000|Sold as “the world’s first GPU”, by a definition Nvidia wrote itself. It took the geometry sums away from the main processor.|w:GeForce_256
+itanium|Intel Itanium|2001|cpu|Intel and HP|-121.95,37.35|4||ia64|1||Meant to replace x86. It never sold well outside big servers, and x86 replaced it.|w:Itanium
 rad750|RAD750|2001|cpu|BAE Systems|-77.48,38.75|0|g3|ppc|3|10400000|A G3 hardened against radiation. It drives rovers on Mars.|w:RAD750
-godson|Godson-1|2002|cpu|Chinese Academy of Sciences|116.33,39.98|4|r2000|mips|32||The first of the Loongson processors, China’s own line. It spoke a version of MIPS.|w:Loongson
+godson|Godson-1|2002|cpu|Chinese Academy of Sciences|116.33,39.98|4|r2000|mips|32|22000000|The first of the Loongson processors, China’s own line. It spoke a version of MIPS.|w:Loongson
 g5|PowerPC 970 (G5)|2002|cpu|IBM|-73.94,41.7|0|g3|ppc|5||The 64-bit chip in Apple’s Power Mac G5. Three years later Apple said that it was leaving for Intel.|w:PowerPC_970
-r300|ATI R300|2002|gpu|ATI|-79.38,43.84|6||||107000000|A Canadian company’s chip, and the first for home computers to handle everything in Direct3D 9.|w:Radeon_R300_series
+r300|ATI R300|2002|gpu|ATI|-79.38,43.84|5||||107000000|A Canadian company’s chip, and the first for home computers to handle everything in Direct3D 9.|w:Radeon_R300_series
 opteron|AMD Opteron|2003|cpu|AMD|-122.04,37.37|1|athlon|x86|10|105900000|The first x86 chip with 64 bits. It still wakes up behaving like an 8086.|w:Opteron
-xenos|Xenos|2005|gpu|ATI|-79.38,43.84|6|r300|||232000000|The graphics chip of the Xbox 360. Its cores could switch between shapes and colours as needed, which later became normal.|w:Xenos_(graphics_chip)
+xenos|Xenos|2005|gpu|ATI|-79.38,43.84|5|r300|||232000000|The graphics chip of the Xbox 360. Its cores could switch between shapes and colours as needed, which later became normal.|w:Xenos_(graphics_chip)
 cell|Cell|2006|cpu|Sony, Toshiba and IBM|139.74,35.63|0|g5|ppc|6|250000000|One ordinary PowerPC core with helpers around it, for the PlayStation 3. Fast, and hard to program.|w:Cell_(processor)
 yonah|Intel Core Duo|2006|cpu|Intel|-121.95,37.35|1|pentium|x86|6|151000000|The chip in the first Intel Macs. It still had only 32 bits.|w:Yonah_(microprocessor)
-g80|Nvidia G80|2006|gpu|Nvidia|-121.95,37.35|6|geforce|||681000000|Nvidia’s first design with one kind of core for every job, in the GeForce 8 cards.|w:Tesla_(microarchitecture)
+g80|Nvidia G80|2006|gpu|Nvidia|-121.95,37.35|5|geforce|||681000000|Nvidia’s first design with one kind of core for every job, in the GeForce 8 cards.|w:Tesla_(microarchitecture)
 nehalem|Intel Core i7|2008|cpu|Intel|-121.95,37.35|1|yonah|x86|11|731000000|The first Core i7, code name Nehalem, after a river in Oregon.|w:Nehalem_(microarchitecture)
 a4|Apple A4|2010|cpu|Apple|-122.03,37.32|3|strongarm|arm|7||Apple’s first chip designed in-house, for the first iPad and the iPhone 4.|w:Apple_A4
-gf110|Nvidia GTX 580|2010|gpu|Nvidia|-121.95,37.35|6|g80|||3000000000|A card for games. Two of them trained AlexNet in under a week in 2012, and AI research changed direction.|w:AlexNet
-dwave1|D-Wave One|2011|quantum|D-Wave|-122.98,49.25|8||||128|The first quantum computer on sale. It can solve only one kind of puzzle, and experts argued about whether it was quantum enough.|w:D-Wave_Systems
+gf110|Nvidia GTX 580|2010|gpu|Nvidia|-121.95,37.35|5|g80|||3000000000|A card for games. Two of them trained AlexNet in under a week in 2012, and AI research changed direction.|w:AlexNet
+dwave1|D-Wave One|2011|quantum|D-Wave|-122.98,49.25|7||||128|The first quantum computer on sale. It can solve only one kind of puzzle, and experts argued about whether it was quantum enough.|w:D-Wave_Systems
 bcm2835|Broadcom BCM2835|2012|cpu|Broadcom|-117.83,33.68|3|strongarm|arm|6||The chip of the first Raspberry Pi, a computer meant for teaching that people put into everything.|w:Raspberry_Pi
 a7|Apple A7|2013|cpu|Apple|-122.03,37.32|3|a4|arm|8|1000000000|The first 64-bit chip in a phone.|w:Apple_A7
-truenorth|IBM TrueNorth|2014|ai|IBM|-121.8,37.21|7||||5400000000|A million imitation nerve cells that use hardly any power. An experiment that was never sold widely.|w:Cognitive_computer
-tpu1|Google TPU v1|2015|ai|Google|-122.08,37.42|7|||||It does one thing, multiplying large grids of small numbers. Google used it for over a year before telling anybody.|w:Tensor_Processing_Unit
-elbrus|Elbrus-8S|2016|cpu|MCST|37.62,55.75|5||e2k|1||A Russian design with its own language, and a translator that lets it run software for x86.|w:Elbrus-8S
-u54|SiFive U54-MC|2017|cpu|SiFive|-121.95,37.35|5||riscv|1||Reported as the first four-core 64-bit chip for RISC-V, a language that anybody may use without paying.|w:SiFive
+truenorth|IBM TrueNorth|2014|ai|IBM|-121.8,37.21|6||||5400000000|A million imitation nerve cells that use hardly any power. An experiment that was never sold widely.|w:Cognitive_computer
+tpu1|Google TPU v1|2015|ai|Google|-122.08,37.42|6|||||It does one thing, multiplying large grids of small numbers. Google used it for over a year before telling anybody.|w:Tensor_Processing_Unit
+elbrus|Elbrus-8S|2016|cpu|MCST|37.62,55.75|4||e2k|1||A Russian design with its own language, and a translator that lets it run software for x86.|w:Elbrus-8S
+u54|SiFive U54-MC|2017|cpu|SiFive|-121.95,37.35|4||riscv|1||Reported as the first four-core 64-bit chip for RISC-V, a language that anybody may use without paying.|w:SiFive
 zen|AMD Ryzen (Zen)|2017|cpu|AMD|-121.95,37.35|1|opteron|x86|12|4800000000|A completely new design, not a repair of the one before.|w:Zen_(first_generation)
-gv100|Nvidia Volta|2017|gpu|Nvidia|-121.95,37.35|6|gf110|||21100000000|The first Nvidia chip with cores made only for AI.|w:Volta_(microarchitecture)
-tpu2|Google TPU v2|2017|ai|Google|-122.08,37.42|7|tpu1||||The first could only use what a network had learnt. This one could do the learning too.|w:Tensor_Processing_Unit
-loihi|Intel Loihi|2017|ai|Intel|-121.95,37.35|7|||||A chip that imitates nerve cells, lent to universities to see what it is good for.|w:Cognitive_computer
-dwave2000|D-Wave 2000Q|2017|quantum|D-Wave|-122.98,49.25|8|dwave1|||2000|Many qubits, but of a kind that settles into an answer. They cannot be compared with those of Google or IBM.|w:List_of_quantum_processors
+gv100|Nvidia Volta|2017|gpu|Nvidia|-121.95,37.35|5|gf110|||21100000000|The first Nvidia chip with cores made only for AI.|w:Volta_(microarchitecture)
+tpu2|Google TPU v2|2017|ai|Google|-122.08,37.42|6|tpu1||||The first could only use what a network had learnt. This one could do the learning too.|w:Tensor_Processing_Unit
+loihi|Intel Loihi|2017|ai|Intel|-121.95,37.35|6|||||A chip that imitates nerve cells, lent to universities to see what it is good for.|w:Cognitive_computer
+dwave2000|D-Wave 2000Q|2017|quantum|D-Wave|-122.98,49.25|7|dwave1|||2000|Many qubits, but of a kind that settles into an answer. They cannot be compared with those of Google or IBM.|w:List_of_quantum_processors
 graviton|AWS Graviton|2018|cpu|Amazon|-122.33,47.61|3|a7|arm|9||Amazon rents out computers, and began to design processors of its own for them.|w:AWS_Graviton
-tu102|Nvidia Turing|2018|gpu|Nvidia|-121.95,37.35|6|gv100|||18600000000|It could follow rays of light as a game was played, for real reflections and shadows.|w:GeForce_RTX_20_series
-tpu3|Google TPU v3|2018|ai|Google|-122.08,37.42|7|tpu2||||The third in four years.|w:Tensor_Processing_Unit
-gc2|Graphcore Colossus|2018|ai|Graphcore|-2.59,51.45|7||||23600000000|A British chip that keeps the whole AI model inside itself.|w:Graphcore
-ascend|Huawei Ascend 910|2018|ai|Huawei|114.06,22.54|7|||||China’s answer to the big training chips, designed by Huawei’s HiSilicon.|w:HiSilicon
-bristlecone|Google Bristlecone|2018|quantum|Google|-119.7,34.42|8||||72|More qubits than its famous successor.|w:List_of_quantum_processors
+tu102|Nvidia Turing|2018|gpu|Nvidia|-121.95,37.35|5|gv100|||18600000000|It could follow rays of light as a game was played, for real reflections and shadows.|w:GeForce_RTX_20_series
+tpu3|Google TPU v3|2018|ai|Google|-122.08,37.42|6|tpu2||||The third in four years.|w:Tensor_Processing_Unit
+gc2|Graphcore Colossus|2018|ai|Graphcore|-2.59,51.45|6||||23600000000|A British chip that keeps the whole AI model inside itself.|w:Graphcore
+ascend|Huawei Ascend 910|2018|ai|Huawei|114.06,22.54|6|||||China’s answer to the big training chips, designed by Huawei’s HiSilicon.|w:HiSilicon
+bristlecone|Google Bristlecone|2018|quantum|Google|-119.7,34.42|7||||72|More qubits than its famous successor.|w:List_of_quantum_processors
 a64fx|Fujitsu A64FX|2019|cpu|Fujitsu|139.65,35.58|3|a7|arm|9|8786000000|It powers Fugaku in Japan, the fastest supercomputer in the world from 2020 to 2022.|w:Fujitsu_A64FX
-edgetpu|Google Edge TPU|2019|ai|Google|-122.08,37.42|7|tpu1||||A tiny TPU for cameras and gadgets. It works with a small computer such as a Raspberry Pi.|w:Tensor_Processing_Unit
-wse1|Cerebras WSE|2019|ai|Cerebras|-122.04,37.37|7||||1200000000000|Other makers cut a silicon wafer into many chips. This company left it whole.|w:Cerebras
-ibmq|IBM Q System One|2019|quantum|IBM|-73.94,41.7|8||||20|The first quantum computer of its type made for business, in a sealed glass cube.|w:IBM_Q_System_One
-sycamore|Google Sycamore|2019|quantum|Google|-119.7,34.42|8|bristlecone|||53|Google claimed the first evidence that a quantum computer could beat ordinary ones at a task. Others disputed the size of the gap.|w:Sycamore_processor
+edgetpu|Google Edge TPU|2019|ai|Google|-122.08,37.42|6|tpu1||||A tiny TPU for cameras and gadgets. It works with a small computer such as a Raspberry Pi.|w:Tensor_Processing_Unit
+wse1|Cerebras WSE|2019|ai|Cerebras|-122.04,37.37|6||||1200000000000|Other makers cut a silicon wafer into many chips. This company left it whole.|w:Cerebras
+ibmq|IBM Q System One|2019|quantum|IBM|-73.94,41.7|7||||20|The first quantum computer of its type made for business, in a sealed glass cube.|w:IBM_Q_System_One
+sycamore|Google Sycamore|2019|quantum|Google|-119.7,34.42|7|bristlecone|||53|Google claimed the first evidence that a quantum computer could beat ordinary ones at a task. Others disputed the size of the gap.|w:Sycamore_processor
 m1|Apple M1|2020|cpu|Apple|-122.03,37.32|3|a7|arm|9|16000000000|A distant descendant of Acorn’s chip, with processor and graphics on one piece of silicon.|w:Apple_M1
-ga100|Nvidia A100|2020|gpu|Nvidia|-121.95,37.35|6|gv100|||54200000000|More than twice the transistors of Volta, three years later.|w:Ampere_(microarchitecture)
-navi21|AMD Navi 21|2020|gpu|AMD|-121.95,37.35|6|r300|||26800000000|AMD bought ATI, and this is where that family had got to by 2020.|w:Transistor_count
-advantage|D-Wave Advantage|2020|quantum|D-Wave|-122.98,49.25|8|dwave2000|||5000|The most qubits here, though of the kind that solves only one type of puzzle.|w:List_of_quantum_processors
-jiuzhang|Jiuzhang|2020|quantum|USTC|117.26,31.84|8|||||Made of light, not metal: up to 76 photons at a time. It is named after a Chinese mathematics book about two thousand years old.|w:Jiuzhang_(quantum_computer)
+ga100|Nvidia A100|2020|gpu|Nvidia|-121.95,37.35|5|gv100|||54200000000|More than twice the transistors of Volta, three years later.|w:Ampere_(microarchitecture)
+navi21|AMD Navi 21|2020|gpu|AMD|-121.95,37.35|5|r300|||26800000000|AMD bought ATI, and this is where that family had got to by 2020.|w:Transistor_count
+advantage|D-Wave Advantage|2020|quantum|D-Wave|-122.98,49.25|7|dwave2000|||5000|The most qubits here, though of the kind that solves only one type of puzzle.|w:List_of_quantum_processors
+jiuzhang|Jiuzhang|2020|quantum|USTC|117.26,31.84|7|||||Made of light, not metal: up to 76 photons at a time. It is named after a Chinese mathematics book about two thousand years old.|w:Jiuzhang_(quantum_computer)
 telum|IBM Telum|2021|cpu|IBM|-73.94,41.7|0|s360|z|1|45000000000|The great-grandchild of System/360. It can check a payment for fraud with AI while the payment is happening. The size is for a pair of chips.|w:IBM_Telum
-tpu4|Google TPU v4|2021|ai|Google|-122.08,37.42|7|tpu3||||It came three years after the one before.|w:Tensor_Processing_Unit
-wse2|Cerebras WSE-2|2021|ai|Cerebras|-122.04,37.37|7|wse1|||2600000000000|850,000 cores on one piece of silicon.|w:Cerebras
-eagle|IBM Eagle|2021|quantum|IBM|-73.94,41.7|8|ibmq|||127|IBM’s first with more than a hundred qubits.|w:IBM_Eagle
-zuchongzhi|Zuchongzhi 2.1|2021|quantum|USTC|117.26,31.84|8||||66|Named after a Chinese mathematician of the fifth century who worked out pi.|w:List_of_quantum_processors
-h100|Nvidia H100|2022|gpu|Nvidia|-121.95,37.35|6|ga100|||80000000000|Named after Grace Hopper, a pioneer of programming languages, and made for data centres.|w:Hopper_(microarchitecture)
-arc|Intel Arc|2022|gpu|Intel|-121.95,37.35|6|||||A maker of processors launched its own line of separate graphics cards.|w:Intel_Arc
-mtt|Moore Threads S80|2022|gpu|Moore Threads|116.4,39.9|6|||||A gaming card from a Beijing company founded by the former head of Nvidia in China.|w:Moore_Threads
-osprey|IBM Osprey|2022|quantum|IBM|-73.94,41.7|8|eagle|||433|It has to be kept at about a fiftieth of a degree above absolute zero.|w:IBM_Osprey
-aquila|QuEra Aquila|2022|quantum|QuEra|-71.06,42.36|8||||256|Its qubits are single atoms held in place by light. Anybody can rent time on it.|w:QuEra
-borealis|Xanadu Borealis|2022|quantum|Xanadu|-79.38,43.65|8||||216|A Canadian quantum computer that works with light.|w:List_of_quantum_processors
-mi300|AMD Instinct MI300A|2023|gpu|AMD|-121.95,37.35|6|navi21|||146000000000|Processor cores and graphics cores in one package, so this one can be its own host. Here it counts as a graphics chip.|w:AMD_Instinct
-tpu5|Google TPU v5p|2023|ai|Google|-122.08,37.42|7|tpu4||||From here on each generation came in more than one kind.|w:Tensor_Processing_Unit
-h2|Quantinuum H2|2023|quantum|Quantinuum|-105.09,39.91|8||||56|Charged atoms that shuttle around a track. It began with 32 and grew to 56 in 2024. Few qubits, but good ones.|w:Quantinuum
-condor|IBM Condor|2023|quantum|IBM|-73.94,41.7|8|osprey|||1121|Over a thousand qubits, and not as good as a smaller chip shown on the same day.|w:IBM_Condor
-heron|IBM Heron|2023|quantum|IBM|-73.94,41.7|8|eagle|||133|The smaller chip. Fewer errors turned out to matter more than more qubits.|w:IBM_Heron
-atomc|Atom Computing|2023|quantum|Atom Computing|-122.27,37.87|8||||1180|A grid of 1,225 places for single atoms, of which 1,180 were filled.|w:List_of_quantum_processors
+tpu4|Google TPU v4|2021|ai|Google|-122.08,37.42|6|tpu3||||It came three years after the one before.|w:Tensor_Processing_Unit
+wse2|Cerebras WSE-2|2021|ai|Cerebras|-122.04,37.37|6|wse1|||2600000000000|850,000 cores on one piece of silicon.|w:Cerebras
+eagle|IBM Eagle|2021|quantum|IBM|-73.94,41.7|7|ibmq|||127|IBM’s first with more than a hundred qubits.|w:IBM_Eagle
+zuchongzhi|Zuchongzhi 2.1|2021|quantum|USTC|117.26,31.84|7||||66|Named after a Chinese mathematician of the fifth century who worked out pi.|w:List_of_quantum_processors
+h100|Nvidia H100|2022|gpu|Nvidia|-121.95,37.35|5|ga100|||80000000000|Named after Grace Hopper, a pioneer of programming languages, and made for data centres.|w:Hopper_(microarchitecture)
+arc|Intel Arc|2022|gpu|Intel|-121.95,37.35|5||||21700000000|A maker of processors launched its own line of separate graphics cards.|w:Intel_Arc
+mtt|Moore Threads S80|2022|gpu|Moore Threads|116.4,39.9|5|||||A gaming card from a Beijing company founded by the former head of Nvidia in China.|w:Moore_Threads
+osprey|IBM Osprey|2022|quantum|IBM|-73.94,41.7|7|eagle|||433|It has to be kept at about a fiftieth of a degree above absolute zero.|w:IBM_Osprey
+aquila|QuEra Aquila|2022|quantum|QuEra|-71.06,42.36|7||||256|Its qubits are single atoms held in place by light. Anybody can rent time on it.|w:QuEra
+borealis|Xanadu Borealis|2022|quantum|Xanadu|-79.38,43.65|7||||216|A Canadian quantum computer that works with light.|w:List_of_quantum_processors
+mi300|AMD Instinct MI300A|2023|gpu|AMD|-121.95,37.35|5|navi21|||146000000000|Processor cores and graphics cores in one package, so this one can be its own host. Here it counts as a graphics chip.|w:AMD_Instinct
+tpu5|Google TPU v5p|2023|ai|Google|-122.08,37.42|6|tpu4||||From here on each generation came in more than one kind.|w:Tensor_Processing_Unit
+h2|Quantinuum H2|2023|quantum|Quantinuum|-105.09,39.91|7||||56|Charged atoms that shuttle around a track. It began with 32 and grew to 56 in 2024. Few qubits, but good ones.|w:Quantinuum
+condor|IBM Condor|2023|quantum|IBM|-73.94,41.7|7|osprey|||1121|Over a thousand qubits, and not as good as a smaller chip shown on the same day.|w:IBM_Condor
+heron|IBM Heron|2023|quantum|IBM|-73.94,41.7|7|eagle|||133|The smaller chip. Fewer errors turned out to matter more than more qubits.|w:IBM_Heron
+atomc|Atom Computing|2023|quantum|Atom Computing|-122.27,37.87|7||||1180|A grid of 1,225 places for single atoms, of which 1,180 were filled.|w:List_of_quantum_processors
 m4|Apple M4|2024|cpu|Apple|-122.03,37.32|3|m1|arm|9|28000000000|It appeared first in an iPad, not in a Mac.|w:Apple_M4
-blackwell|Nvidia Blackwell|2024|gpu|Nvidia|-121.95,37.35|6|h100|||208000000000|Named after the mathematician David Blackwell. The size counts the parts of one package together.|w:Blackwell_(microarchitecture)
-wse3|Cerebras WSE-3|2024|ai|Cerebras|-122.04,37.37|7|wse2|||4000000000000|Four trillion transistors. The first microprocessor had 2,250.|w:Cerebras
-trillium|Google Trillium|2024|ai|Google|-122.08,37.42|7|tpu5||||The sixth TPU, and the first to have a name.|w:Tensor_Processing_Unit
-willow|Google Willow|2024|quantum|Google|-119.7,34.42|8|sycamore|||105|Google claims that it did in five minutes what would take a supercomputer ten septillion years. The task has no practical use yet.|w:Willow_processor
-zuchongzhi3|Zuchongzhi 3.0|2024|quantum|USTC|117.26,31.84|8|zuchongzhi|||105|Shown in the same month as Willow, with the same number of qubits.|w:List_of_quantum_processors
-ironwood|Google Ironwood|2025|ai|Google|-122.08,37.42|7|trillium||||The seventh TPU. Up to 9,216 of them work as one machine.|w:Tensor_Processing_Unit
-majorana|Microsoft Majorana 1|2025|quantum|Microsoft|-122.12,47.67|8||||8|A bet on a different kind of qubit. It has met with a good deal of doubt.|w:Majorana_1
-helios|Quantinuum Helios|2025|quantum|Quantinuum|-105.09,39.91|8|h2|||98|Charged atoms wait in a ring, and are sent out along two legs to work.|w:List_of_quantum_processors
-rubin|Nvidia Rubin|2026|gpu|Nvidia|-121.95,37.35|6|blackwell||||In full production from May 2026, and working in data centres by September.|w:Rubin_(microarchitecture)
-tpu8|Google TPU 8t|2026|ai|Google|-122.08,37.42|7|ironwood||||The first generation split in two: this one for learning and the 8i for answering. Both have Google’s own ARM processors as hosts.|w:Tensor_Processing_Unit
+blackwell|Nvidia Blackwell|2024|gpu|Nvidia|-121.95,37.35|5|h100|||208000000000|Named after the mathematician David Blackwell. The size counts the parts of one package together.|w:Blackwell_(microarchitecture)
+wse3|Cerebras WSE-3|2024|ai|Cerebras|-122.04,37.37|6|wse2|||4000000000000|Four trillion transistors. The first microprocessor had 2,250.|w:Cerebras
+trillium|Google Trillium|2024|ai|Google|-122.08,37.42|6|tpu5||||The sixth TPU, and the first to have a name.|w:Tensor_Processing_Unit
+willow|Google Willow|2024|quantum|Google|-119.7,34.42|7|sycamore|||105|Google claims that it did in five minutes what would take a supercomputer ten septillion years. The task has no practical use yet.|w:Willow_processor
+zuchongzhi3|Zuchongzhi 3.0|2024|quantum|USTC|117.26,31.84|7|zuchongzhi|||105|Shown in the same month as Willow, with the same number of qubits.|w:List_of_quantum_processors
+ironwood|Google Ironwood|2025|ai|Google|-122.08,37.42|6|trillium||||The seventh TPU. Up to 9,216 of them work as one machine.|w:Tensor_Processing_Unit
+majorana|Microsoft Majorana 1|2025|quantum|Microsoft|-122.12,47.67|7||||8|A bet on a different kind of qubit. It has met with a good deal of doubt.|w:Majorana_1
+helios|Quantinuum Helios|2025|quantum|Quantinuum|-105.09,39.91|7|h2|||98|Charged atoms wait in a ring, and are sent out along two legs to work.|w:List_of_quantum_processors
+rubin|Nvidia Rubin|2026|gpu|Nvidia|-121.95,37.35|5|blackwell|||336000000000|In full production from May 2026, and working in data centres by September.|w:Rubin_(microarchitecture)
+tpu8|Google TPU 8t|2026|ai|Google|-122.08,37.42|6|ironwood||||The first generation split in two: this one for learning and the 8i for answering. Both have Google’s own ARM processors as hosts.|w:Tensor_Processing_Unit
 `;
 const SYS=`
 ctss|CTSS|1961|MIT|-71.09,42.36|1||The first system to let many people use one computer at once.|w:Compatible_Time-Sharing_System
@@ -154,6 +158,310 @@ android|Android|2008|Google|-122.08,37.42|1|linux|The most used operating system
 chromeos|ChromeOS|2011|Google|-122.08,37.42|1|linux|A laptop system that is mostly a web browser.|w:ChromeOS
 harmony|HarmonyOS|2019|Huawei|114.06,22.54|1||At first it was built on Android’s code. The version launched in 2024 left Android and Linux behind.|w:HarmonyOS
 fuchsia|Fuchsia|2021|Google|-122.08,37.42|0||Not built on Linux, unlike Google’s others. Its first product was a small kitchen screen that was already in people’s homes.|w:Fuchsia_(operating_system)
+`;
+/* what a release brought: label | group. The groups give the colours in the Systems view */
+const CAN={share:['Many people at once','work'],multi:['Several programs at once','work'],vm:['Virtual memory','work'],smp:['Several processors at once','work'],files:['Folders inside folders','work'],safe:['Programs kept apart','safe'],gui:['Windows and a pointer','show'],touch:['Touch or stylus','show'],media:['Sound, film and lettering','show'],net:['Networks','link'],store:['A shop for programs','link'],port:['More kinds of chip','chip'],wide:['64-bit','chip'],virt:['Other systems inside it','chip'],ai:['AI built in','ai']};
+const TEAM={work:['Getting work done','#ffb070'],safe:['Safety','#ff8fb8'],show:['What people see and touch','#ffe45c'],link:['Connections','#8fe9ff'],chip:['Kinds of chip','#a6f09a'],ai:['AI','#c9b6ff']};
+/* what a speed counts: name | in a few words */
+const PACE={i:['Instructions','Any one step of a program: an addition, a comparison, fetching a number. The usual measure for processors.'],f:['Exact sums','Sums on numbers with a decimal point, kept to about seven figures (32-bit). Used for graphics and science.'],h:['Rough sums','Sums on shorter numbers, kept to about three figures (16-bit). Good enough for AI, and much quicker.'],b:['Very rough sums','Sums on tiny numbers (8-bit). Used for running an AI model that has already been trained.']};
+const VERS=`
+ctss|1961|First showing|share|Shown at MIT in November, on a changed IBM 709. Several people could work at one computer, each at a typewriter.|w:Compatible_Time-Sharing_System
+ctss|1962|On the IBM 7090||Moved to a specially changed 7090, and later to a 7094 known as the blue machine.|w:Compatible_Time-Sharing_System
+os360|1966|PCP and MFT|multi|The first kind ran one job at a time. MFT ran a fixed number of them side by side.|w:OS/360_and_successors
+os360|1967|MVT|multi|The number of jobs could now change as the work did.|w:OS/360_and_successors
+os360|1972|OS/VS1 and SVS|vm|Virtual memory arrived with the System/370, so programs could act as if the machine had more memory than it did.|w:OS/360_and_successors
+os360|1974|MVS|vm|Every job got a whole address space to itself.|w:OS/360_and_successors
+os360|1995|OS/390||The last name before z/OS.|w:OS/360_and_successors
+multics|1969|First use at MIT|share files vm|Folders inside folders, which nearly every system since has copied. Memory and files were treated as one thing.|w:Multics
+multics|2000|The last one stops||The last Multics machine, at a defence department in Halifax, Canada, was switched off on 30 October.|w:Multics
+multics|2007|Given away||Its code was released free. It runs again, inside a program that imitates the old machine.|w:Multics
+unix|1969|First version|multi|Begun by Ken Thompson on a little-used PDP-7.|w:Unix
+unix|1973|Version 4|port|Rewritten in the language C, which made it possible to move Unix to other machines.|w:Unix
+unix|1979|Version 7||The ancestor of most later kinds, with the Bourne shell for typing commands.|w:Version_7_Unix
+unix|1983|4.2BSD|net|Berkeley’s Unix. Its networking code was used far beyond Unix.|w:Berkeley_Software_Distribution
+unix|1983|System V||AT&T’s first version for general sale. For years this and Berkeley’s were rivals.|w:UNIX_System_V
+cpm|1974|CP/M||One person, one program, one floppy disk. The same programs ran on many makers’ machines.|w:CP/M
+cpm|1979|MP/M|share multi|A version that let several people use one small computer.|w:CP/M
+cpm|1981|CP/M-86|port|For the 16-bit Intel 8086. MS-DOS had already got there.|w:CP/M
+cpm|1983|CP/M Plus||The last 8-bit version. It could reach more memory by switching between banks.|w:CP/M
+tops20|1976|TOPS-20|share|Pressing one key finished a command for you, and another explained it.|w:TOPS-20
+tops20|1988|7.1||The last release.|w:TOPS-20
+appledos|1978|DOS 3.1||The first to be sold. It let an Apple II use a floppy disk.|w:Apple_DOS
+appledos|1980|DOS 3.3||The last major version, which fitted more on each disk.|w:Apple_DOS
+appledos|1983|ProDOS|files|Its replacement, with folders inside folders.|w:Apple_ProDOS
+vms|1978|V1.0|share multi vm|Built with the VAX, around virtual memory: that is the V and the M.|w:OpenVMS
+vms|1984|V4.0|smp|VAXclusters: several machines working as one.|w:OpenVMS
+vms|1992|AXP V1.0|port wide|The first version for the 64-bit Alpha.|w:OpenVMS
+vms|2005|V8.2|port|The first full release for Itanium.|w:OpenVMS
+vms|2022|V9.2|port|For ordinary 64-bit PC processors, after two years of trial versions.|w:OpenVMS
+xenix|1981|For the Z8001|share multi|The first customers got it on a 16-bit Zilog chip.|w:Xenix
+xenix|1982|For the 8086|port|Fitted on a chip with nothing to keep programs out of each other’s memory.|w:Xenix
+xenix|1987|Handed to SCO||Microsoft passed it to a company called the Santa Cruz Operation. No other Unix was used by more businesses then.|w:Xenix
+msdos|1981|1.0||One program at a time, and no folders.|w:MS-DOS
+msdos|1983|2.0|files|Folders, hard disks, and drivers that anybody could add.|w:MS-DOS
+msdos|1985|3.0 and 3.1|net|Larger disks, and then files and printers shared over a network.|w:MS-DOS
+msdos|1988|4.0||Disk areas larger than 32 megabytes.|w:MS-DOS
+msdos|1991|5.0||A proper text editor, and many repairs.|w:MS-DOS
+msdos|1994|6.22||The last one sold by itself. After this it lived inside Windows.|w:MS-DOS
+qnx|1982|First version|multi|A microkernel: the core does as little as it can, and leaves the rest to ordinary programs.|w:QNX
+qnx|2001|Neutrino|smp port|A new kernel, for more kinds of chip.|w:QNX
+qnx|2017|SDP 7.0|wide|64-bit Intel and ARM.|w:QNX
+qnx|2023|SDP 8.0||Another new kernel, 64-bit only.|w:QNX
+macos9|1984|System 1|gui|Windows, menus, icons and a mouse, but one program at a time.|w:Classic_Mac_OS
+macos9|1987|System 5|multi|MultiFinder kept several programs open together.|w:Classic_Mac_OS
+macos9|1991|System 7|vm media|Virtual memory, TrueType letters, QuickTime films and shared files.|w:System_7
+macos9|1994|7.1.2|port|The first for PowerPC. Older programs were translated as they ran.|w:Classic_Mac_OS
+macos9|1997|Mac OS 8||A new look, and a file window that could do several things at once.|w:Mac_OS_8
+macos9|1999|Mac OS 9|share|The last. One faulty program could still bring down the whole computer.|w:Mac_OS_9
+itron|1985|ITRON/86||NEC’s version, the first one made.|w:TRON_project
+itron|1987|ITRON1|multi|The first published rules, which any maker could follow.|w:ITRON_project
+itron|1989|ITRON2 and µITRON2|port|One for large chips, and one small enough for the simplest.|w:ITRON_project
+itron|1993|µITRON 3.0||One set of rules in levels, from tiny systems to large.|w:ITRON_project
+itron|1999|µITRON 4.0||Made it easier to move programs between different makers’ versions.|w:ITRON_project
+win|1985|Windows 1|gui|Windows sat side by side, like tiles.|w:Windows_1.0
+win|1987|Windows 2|gui|Windows could overlap. Word and Excel came to it.|w:Windows_2.0
+win|1990|Windows 3.0|multi vm|Protected mode let it run several programs at once, and it became a success.|w:Windows_3.0
+win|1992|Windows 3.1|media|TrueType letters, sound and screensavers.|w:Windows_3.1
+win|1993|For Workgroups 3.11|net|Shared files, fax and a shared calendar.|w:Windows_3.1
+amiga|1985|1.0|gui multi media|Several programs at once, in colour. But no wall between one program’s memory and the next.|w:AmigaOS
+amiga|1990|2.0|gui|One look for every program, and rules for how they should behave.|w:AmigaOS
+amiga|2006|4.0|port|Rebuilt for PowerPC by another company.|w:AmigaOS
+amiga|2021|3.2||A new version for the original 68000 chips, 36 years on.|w:AmigaOS
+minix|1987|1.0|share multi|Printed in a textbook, so students could read all of it.|w:MINIX
+minix|1997|2.0||Followed the common rules for Unix-like systems.|w:MINIX
+minix|2005|MINIX 3|safe|Now meant to be used and not just studied: if a part fails, it is restarted. It has also run inside Intel chips, in the part that manages the computer.|w:MINIX
+os2|1987|1.0|multi safe|Several programs at once, each kept apart, but only typed commands.|w:OS/2
+os2|1988|1.1|gui|Got its windows.|w:OS/2
+os2|1992|2.0||The first 32-bit version, made by IBM alone. It could run DOS and Windows programs.|w:OS/2
+os2|1994|Warp 3|net|Aimed at homes, with a way onto the internet in the box.|w:OS/2
+os2|1996|Warp 4|media|Could be spoken to.|w:OS/2
+os2|2001|4.52||The last from IBM. Other companies still sell descendants.|w:OS/2
+riscos|1987|Arthur|gui|Shipped with the first computers built around an ARM chip.|w:RISC_OS
+riscos|1989|RISC OS 2|multi|Several programs at once, as long as each was polite enough to take turns.|w:RISC_OS
+riscos|1991|RISC OS 3||Many additions, with the A5000 computer.|w:RISC_OS
+riscos|2018|Open source||Version 5 became free to change and share. It runs on the Raspberry Pi.|w:RISC_OS
+vxworks|1987|First version|multi|For machines that must answer in time, every time.|w:VxWorks
+vxworks|2016|VxWorks 7|wide|Rebuilt in separate parts, with 64-bit support added in the same decade.|w:VxWorks
+nextstep|1989|1.0|gui multi safe media|Programs built from ready-made parts. The first web browser was written on it.|w:NeXTSTEP
+nextstep|1992|3.0|net|Parts of a program could talk to each other across a network.|w:NeXTSTEP
+nextstep|1993|3.1|port|For ordinary Intel PCs too. One program file could hold versions for several chips.|w:NeXTSTEP
+nextstep|1995|3.3|port|The last, on four families of chip. Apple bought the company soon after.|w:NeXTSTEP
+linux|1991|0.01|share multi|A kernel only: the core of a system, for one kind of PC.|w:Linux_kernel
+linux|1994|1.0|net|The first called finished.|w:Linux_kernel_version_history
+linux|1996|2.0|smp port|Several processors at once.|w:Linux_kernel
+linux|1999|2.2|port wide|Added the 68000 and PowerPC, and more 64-bit chips.|w:Linux_kernel
+linux|2001|2.4||USB, and support for Itanium.|w:Linux_kernel
+linux|2003|2.6||A series that lasted more than seven years, taking in new things as it went.|w:Linux_kernel
+linux|2007|2.6.20|virt|KVM: Linux could now run other systems inside itself.|w:Linux_kernel_version_history
+linux|2022|6.1||The first parts written in Rust, a language that rules out many mistakes with memory.|w:Linux_kernel_version_history
+linux|2024|6.12||Can promise to answer in time, on Intel, ARM and RISC-V, which robots and machines need.|w:Linux_kernel_version_history
+plan9|1992|First edition|share multi net|For universities. Everything is a file, even a window or another computer.|w:Plan_9_from_Bell_Labs
+plan9|1995|Second edition||The first that anybody could buy.|w:Plan_9_from_Bell_Labs
+plan9|2002|Fourth edition||Free to share.|w:Plan_9_from_Bell_Labs
+plan9|2021|Handed over||Given to a foundation, under a very free licence.|w:Plan_9_from_Bell_Labs
+solaris|1992|2.0|share multi net|Sun’s new Unix, joined with AT&T’s.|w:Oracle_Solaris
+solaris|1998|7|wide|64-bit, on Sun’s own chips.|w:Oracle_Solaris
+solaris|2005|10|virt|Zones split one machine into many. DTrace could watch a running system without stopping it.|w:Oracle_Solaris
+solaris|2011|11||The first big one after Oracle bought Sun.|w:Oracle_Solaris
+solaris|2018|11.4||The last large release. Small updates still come.|w:Oracle_Solaris
+nt|1993|NT 3.1|multi safe vm smp port gui|A new start: programs kept apart, and versions for three families of chip.|w:Windows_NT
+nt|1996|NT 4.0|gui|Took on the look of Windows 95.|w:Windows_NT
+nt|2000|Windows 2000|net|Active Directory, to look after a whole company’s computers.|w:Windows_2000
+nt|2001|Windows XP||The first for homes as well as offices. A 64-bit version for ordinary PCs came in 2005.|w:Windows_XP
+nt|2007|Vista|safe|Began asking before a program could change the system.|w:Windows_Vista
+nt|2009|Windows 7|touch|A better liked Vista, with support for several fingers on the screen.|w:Windows_7
+nt|2012|Windows 8|touch store port|Built around touch, with a shop for programs. Windows RT ran on ARM.|w:Windows_8
+nt|2015|Windows 10|virt|Later updates let Linux programs run inside it.|w:Windows_10
+nt|2021|Windows 11|wide|64-bit only, and choosy about which computers may have it.|w:Windows_11
+nt|2023|Copilot|ai|An AI helper on the taskbar.|w:Windows_11
+freebsd|1993|1.0|share multi net|Berkeley’s Unix on a home PC.|w:FreeBSD
+freebsd|2000|4.0|virt|Jails: closed boxes inside one system, each like a small computer of its own.|w:FreeBSD
+freebsd|2003|5.0|smp wide port|Better with several processors, and ready for 64-bit chips.|w:FreeBSD_version_history
+freebsd|2008|7.0||Gained ZFS, a file system that notices when stored data has gone bad.|w:FreeBSD_version_history
+freebsd|2014|10.0|virt|Could run whole other systems, with its own bhyve.|w:FreeBSD_version_history
+freebsd|2025|15.0||Released on 2 December.|w:FreeBSD_version_history
+netbsd|1993|0.8|share multi net|Began because its authors wanted to go faster than the project they had left.|w:NetBSD
+netbsd|1994|1.0|port|The first for several families of chip.|w:NetBSD
+netbsd|2004|2.0|smp|Several processors at once.|w:NetBSD
+netbsd|2020|9.0|virt|Runs other systems inside itself, at nearly full speed.|w:NetBSD
+netbsd|2024|10.0||Makes better use of chips whose cores are not all alike.|w:NetBSD
+win95|1995|Windows 95|gui multi|The taskbar, the Start menu and long file names.|w:Windows_95
+win95|1998|Windows 98||Better USB, and DVD players.|w:Windows_98
+win95|2000|Windows Me||The last on top of MS-DOS. It could put the system back as it had been.|w:Windows_Me
+beos|1995|First showing|gui multi safe smp media|Built from the start for machines with more than one processor.|w:BeOS
+beos|1998|R3|port|The first for Intel chips as well as PowerPC.|w:BeOS
+beos|2000|R5||A free edition could be started from inside Windows. A project called Haiku carries on the idea.|w:BeOS
+palm|1996|1.0|touch|A diary, addresses, notes and a to-do list, worked with a stylus.|w:Palm_OS
+palm|1997|2.0|net|Email, and a connection to the internet.|w:Palm_OS
+palm|1998|3.0||Two Palms could beam things to each other by infrared.|w:Palm_OS
+palm|2001|4.0||Memory cards.|w:Palm_OS
+palm|2002|5.0|port|Moved to ARM. Older programs were translated as they ran.|w:Palm_OS
+symbian|1997|EPOC32|multi safe|For Psion’s pocket computers.|w:Symbian
+symbian|2001|6.0||The first open to anybody’s programs. Nokia’s 9210 used it.|w:Symbian
+symbian|2005|9.1|safe|Programs had to be signed, to keep harmful ones out.|w:Symbian
+symbian|2010|Symbian^3|touch|Home screens, and several fingers at once. Its code was opened to all that year.|w:Symbian
+symbian|2012|Belle||The last large update.|w:Symbian
+zos|2001|1.1|share multi vm wide|Mainframes became 64-bit, and still ran programs from the 1960s.|w:Z/OS
+zos|2025|3.2||The newest here.|w:Z/OS
+macosx|2001|10.0|gui multi safe vm|The NeXT system in new clothes. One failing program no longer took the rest with it.|w:MacOS_version_history
+macosx|2005|10.4 Tiger|port|Spotlight search. The first to run on Intel chips, early the next year.|w:MacOS_version_history
+macosx|2007|10.5 Leopard|wide|One system for PowerPC and Intel, with automatic backups.|w:MacOS_version_history
+macosx|2009|10.6 Snow Leopard|store|Intel only. An update brought the Mac App Store.|w:MacOS_version_history
+macosx|2020|11 Big Sur|port|For Apple’s own chips. Programs for Intel were translated.|w:MacOS_version_history
+macosx|2024|15 Sequoia|ai|Writing and picture tools, called Apple Intelligence.|w:MacOS_version_history
+macosx|2026|27 Golden Gate||The first with no version for Intel chips.|w:MacOS_version_history
+ios|2007|iPhone OS 1|gui touch multi|Worked with fingers alone. Only Apple’s own programs.|w:IOS
+ios|2008|iPhone OS 2|store|The App Store opened.|w:IOS_version_history
+ios|2010|iOS 4|multi|Other people’s programs could carry on in the background.|w:IOS_version_history
+ios|2013|iOS 7|wide|64-bit, to go with Apple’s A7 chip.|w:IOS
+ios|2024|iOS 18|ai|Apple Intelligence, on the newest phones.|w:IOS_version_history
+ios|2026|iOS 27||The newest here.|w:IOS
+android|2008|1.0|gui touch store multi|Released in September with a shop for programs.|w:Android_version_history
+android|2009|1.5 Cupcake||Keyboards on the screen, and small live panels called widgets.|w:Android_version_history
+android|2011|3.0 Honeycomb||Made for tablets.|w:Android_version_history
+android|2014|5.0 Lollipop|wide|64-bit, a new look, and a faster way of running programs.|w:Android_version_history
+android|2017|8.0 Oreo||Split into layers, so that phone makers could update more quickly.|w:Android_version_history
+android|2026|17||The newest here, released on 16 June.|w:Android_version_history
+chromeos|2011|First laptops|gui multi net|A browser, and hardly anything else.|w:ChromeOS
+chromeos|2016|Android apps|store|Some models could use Google’s shop for phone programs.|w:ChromeOS
+chromeos|2018|Linux programs|virt|A closed box inside it can hold ordinary Linux programs.|w:ChromeOS
+chromeos|2022|Flex||A version for old PCs and Macs.|w:ChromeOS
+harmony|2019|1.0||On a television first.|w:HarmonyOS
+harmony|2021|2.0|gui touch store|Phones and tablets. It could still run Android programs.|w:HarmonyOS
+harmony|2024|NEXT|safe|A kernel of its own. No Android, no Linux, and no Android programs.|w:HarmonyOS_NEXT
+harmony|2025|6||Came with a new phone in November.|w:HarmonyOS
+harmony|2026|7||The newest here.|w:HarmonyOS
+fuchsia|2021|First product|gui touch multi safe|Programs get only the rights they are handed. It replaced the system on Google’s kitchen screen.|w:Fuchsia_(operating_system)
+fuchsia|2026|F31||The newest here.|w:Fuchsia_(operating_system)
+`;
+const AREA=`
+i4004|12||w:Transistor_count
+i8008|14||w:Transistor_count
+i8080|20||w:Intel_8080
+m6800|16||w:Transistor_count
+m6502|21||w:Transistor_count
+z80|18||w:Transistor_count
+i8086|33||w:Transistor_count
+m68000|44||w:Transistor_count
+i286|49||w:Transistor_count
+i386|104||w:Transistor_count
+arm2|30.25||w:Transistor_count
+r2000|80||w:R2000_microprocessor
+m68030|102||w:Transistor_count
+i486|173||w:Transistor_count
+alpha|233.52||w:Alpha_21064
+pentium|294||w:Transistor_count
+ppc601|121||w:Transistor_count
+strongarm|49.92||w:StrongARM
+riva128|90||w:Transistor_count
+sh4|57.76||w:Transistor_count
+athlon|184||w:Athlon
+geforce|139||w:GeForce_256
+rad750|130||w:RAD750
+godson|71.4||w:Loongson
+r300|218||w:Transistor_count
+xenos|182||w:Transistor_count
+cell|221||w:Transistor_count
+g80|480||w:Transistor_count
+nehalem|263||w:Nehalem_(microarchitecture)
+a4|53.3||w:Apple_A4
+gf110|520||e:
+a7|102||w:Apple_A7
+tpu1|331||w:Tensor_Processing_Unit
+zen|192||w:Transistor_count
+gv100|815||e:
+tu102|754||e:
+gc2|800|About.|w:Transistor_count
+ascend|456|The part that calculates. With its memory and helpers it covers 1,228.|w:HiSilicon
+wse1|46225|Nearly the whole of a round silicon wafer.|w:Transistor_count
+m1|119||w:Transistor_count
+ga100|826||w:Transistor_count
+navi21|520||w:Transistor_count
+telum|1060|Two chips in one package, which the number of transistors counts too.|w:Transistor_count
+wse2|46225|Nearly the whole of a round silicon wafer.|w:Transistor_count
+h100|814||w:Transistor_count
+arc|406||w:Intel_Arc
+mi300|1017|Several chips joined together.|w:Transistor_count
+wse3|46225|Nearly the whole of a round silicon wafer.|w:Cerebras
+`;
+const SPEED=`
+s360|i|34500|The slowest one announced in 1964. A much larger one of 1967 could reach 16.6 million.|w:IBM_System/360
+pdp7|i|250000|Worked out from the time one addition took: 4 millionths of a second.|w:PDP-7
+pdp10|i|476000|Worked out from the time one addition took: 2.1 millionths of a second.|w:PDP-10
+i4004|i|92000||w:Instructions_per_second
+i8080|i|290000||w:Instructions_per_second
+m6502|i|430000|At 1 MHz.|w:Instructions_per_second
+z80|i|580000|At 4 MHz.|w:Instructions_per_second
+vax|i|1000000|The first model, the 11/780, which others were long measured against.|w:Instructions_per_second
+i8086|i|330000||w:Instructions_per_second
+m68000|i|1400000||w:Instructions_per_second
+i286|i|1280000|At 12 MHz.|w:Instructions_per_second
+i386|i|2150000|At 16 MHz.|w:Instructions_per_second
+r2000|i|8000000||w:Instructions_per_second
+sparc|i|10000000||w:Instructions_per_second
+arm2|i|4000000||w:Instructions_per_second
+m68030|i|18000000|At 50 MHz.|w:Instructions_per_second
+i486|i|8700000|At 25 MHz.|w:Instructions_per_second
+alpha|i|86000000|At 150 MHz.|w:Instructions_per_second
+pentium|i|188000000|At 100 MHz, a slightly later version.|w:Instructions_per_second
+ppc601|i|157700000||w:Instructions_per_second
+strongarm|i|270000000||w:Instructions_per_second
+g3|i|525000000||w:Instructions_per_second
+sh4|i|360000000||w:Instructions_per_second
+athlon|i|3561000000|At 1.2 GHz, a slightly later version.|w:Instructions_per_second
+rad750|i|266000000|Slow on purpose: it is built to survive radiation in space.|w:RAD750
+nehalem|i|82300000000|Four cores together.|w:Instructions_per_second
+zen|i|304510000000|Eight cores together.|w:Instructions_per_second
+ibm7090|f|100000|About. Its numbers had 36 bits.|w:IBM_7090
+geforce|f|960000000||w:GeForce_256
+xenos|f|240000000000||w:Xenos_(graphics_chip)
+cell|f|204800000000|Eight helper cores at 25.6 billion each. A PlayStation 3 used fewer.|w:Cell_(processor)
+g80|f|345600000000||w:List_of_Nvidia_graphics_processing_units
+gf110|f|1581000000000||e:
+bcm2835|f|24000000000|In its graphics part.|w:Raspberry_Pi
+elbrus|f|250000000000||w:Elbrus-8S
+gv100|f|15670000000000||e:
+tpu2|f|3000000000000||e:
+tu102|f|13450000000000||e:
+a64fx|f|5400000000000||w:Fujitsu_A64FX
+m1|f|2600000000000|In its graphics part.|w:Apple_M1
+ga100|f|19490000000000||e:
+navi21|f|23040000000000|For short bursts.|w:List_of_AMD_graphics_processing_units
+arc|f|19660000000000|For short bursts.|w:Intel_Arc
+h100|f|66910000000000||e:
+mi300|f|122600000000000||e:
+blackwell|f|62080000000000||e:
+tpu2|h|46000000000000||e:
+gv100|h|125000000000000||e:
+tu102|h|113800000000000||e:
+gc2|h|100000000000000|Given as 100 to 125 trillion.|w:Graphcore
+ascend|h|256000000000000||e:
+tpu3|h|123000000000000||e:
+a64fx|h|10800000000000||w:Fujitsu_A64FX
+ga100|h|312000000000000||e:
+tpu4|h|275000000000000||e:
+h100|h|989500000000000||e:
+mi300|h|980600000000000||e:
+tpu5|h|459000000000000||e:
+blackwell|h|2250000000000000||e:
+trillium|h|918000000000000||e:
+ironwood|h|2307000000000000||e:
+rubin|h|4000000000000000||e:
+tpu1|b|92000000000000||e:
+edgetpu|b|4000000000000|For 2 watts of electricity.|w:Tensor_Processing_Unit
+ascend|b|512000000000000||e:
+tu102|b|227700000000000||e:
+ga100|b|624000000000000||e:
+tpu4|b|275000000000000||e:
+h100|b|1979000000000000||e:
+mi300|b|1961200000000000||e:
+tpu5|b|918000000000000||e:
+m4|b|38000000000000|In its AI part. Apple does not say here how exact the numbers are.|w:Apple_M4
+blackwell|b|4500000000000000||e:
+trillium|b|1836000000000000||e:
+ironwood|b|4614000000000000||e:
+rubin|b|17500000000000000||e:
+tpu8|b|5976900000000000||e:
 `;
 const RUNS=`
 ctss|ibm7090|made|1962||Shown first on an IBM 709 in 1961. A specially changed 7090 replaced that in 1962, and a 7094 after it.|w:Compatible_Time-Sharing_System

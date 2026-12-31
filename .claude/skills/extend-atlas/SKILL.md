@@ -37,7 +37,7 @@ The first line of each data file explains its columns. Ids are short, lower case
 | Inventions | `inventions/data.js`, `INV` | `POS`: `[x, y, map x, map y]`. `x` runs in date order, 46 apart. Everything it needs must be older |
 | Life | `life/data.js` | a parent line that branched off earlier |
 | Myths | `myths/data.js` | a god: `STAR`, as an offset from its culture. A culture: also a place in the sky, a year and a note for the timeline. A story: `TALES`, and one line in `TOLD` for each god |
-| Chips and systems | `chips/data.js`: `CHIPS` or `SYS` | what runs on what: one system on one chip in `RUNS`, a rule for a whole family in `FAM`. A pair in `RUNS` wins, and the first rule that fits wins. Start with the family rules, then check each answer in “Will it run?” |
+| Chips and systems | `chips/data.js`: `CHIPS` or `SYS` | what runs on what: one system on one chip in `RUNS`, a rule for a whole family in `FAM`. A pair in `RUNS` wins, and the first rule that fits wins. Start with the family rules, then check each answer in “Will it run?” A system also needs its major releases in `VERS`, oldest first, with what each brought (`CAN`). A chip needs its area in `AREA` and its speed in `SPEED` where a source gives them: leave them out rather than guess, and never mix the four kinds of speed |
 | Thinking machines | `minds/data.js`, `MODELS`, in date order | its place is worked out from its date and tape. Training figures and scores come only from Epoch AI's files, and stay empty if it has none. A price needs a row in `PRICE`, from the maker's own list |
 | London | `london/data.js` | latitude first, then longitude |
 | Links between topics | `data/bridges.txt` | ids on both sides, and a sentence people will want to read |
