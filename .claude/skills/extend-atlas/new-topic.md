@@ -39,7 +39,7 @@ Show it, then add the rest of the data in batches, each with sources.
 - `tools/status.js`: a section for anything in it that can go out of date, and a check for positions
 - `.claude/skills/update-atlas/SKILL.md` and `extend-atlas/SKILL.md`: a row in their tables
 
-Then correct the count and the list of names. Find them with `grep -rniE "ten (topics|worlds)" README.md site app`, and look at `README.md`, `site/index.html`, `site/manifest.webmanifest` and `app/desktop/package.json`. Check that the front page still works with one more panel, at 360px and wide: `hub.css` was drawn for eight and holds ten. The icon is a globe with one patch of colour for each topic: add a colour to `COLOURS` in `tools/icon.py` and run it.
+Then correct the count and the list of names. Find them with `grep -rniE "ten (topics|worlds)" README.md site app`, and look at `README.md`, `site/index.html`, `site/manifest.webmanifest` and `app/desktop/package.json`. Check that the front page still works with one more panel, at 360px and wide: on a phone the tiles scroll, so they can grow, but on a wide screen ten panels side by side are close to the limit. The icon is a globe with one patch of colour for each topic: add a colour to `COLOURS` in `tools/icon.py` and run it.
 
 ## 4. Before calling it finished
 
