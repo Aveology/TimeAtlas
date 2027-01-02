@@ -10,7 +10,7 @@ Static site in `site/`. No framework, no build step, no outside requests. Classi
 - `data/`: the shared data. See `site/data/README.md`.
 - `sw.js`, `files.js`: the offline copy for the installed web app. `files.js` is written by the exporter.
 
-Outside `site/`: `app/android` (Capacitor) and `app/desktop` (Electron) wrap the same pages, and `.github/workflows` builds them and the Docker image. See `docs/BUILD.md`.
+Outside `site/`: `app/android` (Capacitor) and `app/desktop` (Electron) wrap the same pages, and `.github/workflows` builds them and the Docker image. A release gives the installers fixed names; the README, `docs/BUILD.md` and `.github/release-notes.md` link to them, so change all of them together. See `docs/BUILD.md`.
 
 `api/`: the read-only API in the Docker image, run by nginx (njs). Test with `node tools/test-api.js`. See `docs/API.md`.
 

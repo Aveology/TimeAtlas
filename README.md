@@ -12,6 +12,25 @@ What did Bach do for Amy Winehouse? Are you related to a mushroom? How do you ge
 
 Time Atlas is an interactive way to explore big subjects through time. Each topic has its own look and its own way of moving. Underneath, they all share the same data: **3,043 things and 5,263 links between them**. So a question can start in one topic and finish in another.
 
+## Download
+
+| Your device | Download | First time you open it |
+|:--|:--|:--|
+| **Windows** | [TimeAtlas-Windows.exe](https://github.com/Aveology/TimeAtlas/releases/latest/download/TimeAtlas-Windows.exe) | **More info → Run anyway** |
+| **Mac**, Apple chip (M1 or later) | [TimeAtlas-Mac-Apple-chip.dmg](https://github.com/Aveology/TimeAtlas/releases/latest/download/TimeAtlas-Mac-Apple-chip.dmg) | **System Settings → Privacy & Security → Open Anyway** |
+| **Mac**, Intel | [TimeAtlas-Mac-Intel.dmg](https://github.com/Aveology/TimeAtlas/releases/latest/download/TimeAtlas-Mac-Intel.dmg) | The same |
+| **Linux**, Intel or AMD | [TimeAtlas-Linux.AppImage](https://github.com/Aveology/TimeAtlas/releases/latest/download/TimeAtlas-Linux.AppImage) | Run `chmod +x` on the file |
+| **Android** 8 or later | [TimeAtlas-Android.apk](https://github.com/Aveology/TimeAtlas/releases/latest/download/TimeAtlas-Android.apk) | Allow installs from your browser |
+| **Your own server** | [Docker image](docs/BUILD.md#docker), for Intel, AMD and ARM | See below |
+
+The apps hold the whole atlas and work offline. They are not signed with a paid certificate, which is why your device asks the first time. [Older versions](https://github.com/Aveology/TimeAtlas/releases) · [Help with installing](docs/BUILD.md)
+
+With Docker, run this and open `http://YOUR-SERVER-IP:8789`:
+
+```bash
+docker run -d --name time-atlas --restart unless-stopped -p 8789:80 ghcr.io/aveology/timeatlas:latest
+```
+
 ## Press play
 
 Every place on the London map has a date, so you can watch the city grow from one Roman bridge.
@@ -38,17 +57,9 @@ Every place on the London map has a date, so you can watch the city grow from on
 
 There is also **the Lab**, where you can browse and copy the data, see findings worked out from it, and pick up a data science or AI project.
 
-## Get it
+## Run it from the source
 
-| | |
-|:--|:--|
-| **Docker** | `docker run -d --name time-atlas -p 8789:80 ghcr.io/aveology/timeatlas:latest`, then open `http://YOUR-SERVER-IP:8789` |
-| **Android** | Install the APK from [Releases](https://github.com/Aveology/TimeAtlas/releases). It works offline. |
-| **Windows, Mac, Linux** | Desktop apps, also in [Releases](https://github.com/Aveology/TimeAtlas/releases) |
-
-**[Install and build instructions](docs/BUILD.md)** cover all of these, Unraid, signing the APK and making a release.
-
-To run it straight from the source, there is no build step and no account:
+There is no build step and no account:
 
 ```bash
 git clone https://github.com/Aveology/TimeAtlas.git
