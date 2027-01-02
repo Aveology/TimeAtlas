@@ -76,10 +76,19 @@ jobs:
     permissions:
       contents: write
     steps:
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { path: files, merge-multiple: true }
+      - name: Give each file a name that stays the same, because the README links to it
+        run: |
+          cd files
+          mv -v time-atlas-*-win-x64.exe TimeAtlas-Windows.exe
+          mv -v time-atlas-*-mac-arm64.dmg TimeAtlas-Mac-Apple-chip.dmg
+          mv -v time-atlas-*-mac-x64.dmg TimeAtlas-Mac-Intel.dmg
+          mv -v time-atlas-*-linux-x86_64.AppImage TimeAtlas-Linux.AppImage
+          mv -v time-atlas-*.apk TimeAtlas-Android.apk
       - name: Put them on the Releases page
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-        run: gh release create "$GITHUB_REF_NAME" files/* --verify-tag --generate-notes --title "Time Atlas ${GITHUB_REF_NAME#v}"
+        run: gh release create "$GITHUB_REF_NAME" files/* --verify-tag --notes-file .github/release-notes.md --generate-notes --title "Time Atlas ${GITHUB_REF_NAME#v}"

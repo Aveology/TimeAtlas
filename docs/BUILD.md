@@ -26,8 +26,6 @@ docker rm -f time-atlas
 
 and run the first command again. Nothing is stored in the container, so nothing is lost.
 
-If the download is refused, the package is still private. The owner can change that once, on GitHub: **Packages → timeatlas → Package settings → Change visibility**.
-
 **Build it yourself instead:**
 
 ```bash
@@ -47,7 +45,7 @@ For another port, put `PORT=9090` in front of the last command.
 
 The whole atlas is inside the app, so it works with no connection. It needs Android 8 or later.
 
-**Install:** download the `.apk` from [Releases](https://github.com/Aveology/TimeAtlas/releases) on the phone and open it. Android asks once whether to allow installs from your browser. Builds between releases are under **Actions → Apps → a run → Artifacts**; those need a GitHub login and arrive as a zip.
+**Install:** download [TimeAtlas-Android.apk](https://github.com/Aveology/TimeAtlas/releases/latest/download/TimeAtlas-Android.apk) on the phone and open it. Android asks once whether to allow installs from your browser. Builds between releases are under **Actions → Apps → a run → Artifacts**; those need a GitHub login and arrive as a zip.
 
 **Build it yourself:** you need Node 24, Java 21 and the Android SDK (Android Studio includes the SDK), with `ANDROID_HOME` set. On Windows, use WSL or Git Bash.
 
@@ -77,7 +75,14 @@ Delete `key.txt`. Keep `time-atlas.p12` and the password somewhere safe, and nev
 
 ## Desktop app
 
-Download from [Releases](https://github.com/Aveology/TimeAtlas/releases): `.exe` for Windows, `.dmg` for a Mac (`arm64` for Apple chips, `x64` for Intel) or `.AppImage` for Linux.
+| System | Download |
+|:--|:--|
+| Windows | [TimeAtlas-Windows.exe](https://github.com/Aveology/TimeAtlas/releases/latest/download/TimeAtlas-Windows.exe) |
+| Mac with an Apple chip (M1 or later) | [TimeAtlas-Mac-Apple-chip.dmg](https://github.com/Aveology/TimeAtlas/releases/latest/download/TimeAtlas-Mac-Apple-chip.dmg) |
+| Mac with an Intel chip | [TimeAtlas-Mac-Intel.dmg](https://github.com/Aveology/TimeAtlas/releases/latest/download/TimeAtlas-Mac-Intel.dmg) |
+| Linux on Intel or AMD | [TimeAtlas-Linux.AppImage](https://github.com/Aveology/TimeAtlas/releases/latest/download/TimeAtlas-Linux.AppImage) |
+
+Not sure which Mac you have? Look under **Apple menu → About This Mac**. Older versions are on the [Releases](https://github.com/Aveology/TimeAtlas/releases) page.
 
 The apps are not signed with a paid certificate, so the first time:
 
@@ -107,7 +112,9 @@ git tag v1.0.0
 git push origin v1.0.0
 ```
 
-GitHub then builds everything, puts the apps on the Releases page and stores the image as `ghcr.io/aveology/timeatlas:1.0.0`.
+GitHub then builds everything, puts the apps on the Releases page and stores the image as `ghcr.io/aveology/timeatlas:1.0.0`. The files have the same names in every release, so the download links in the README always give the newest one. The text above the list of changes comes from [`.github/release-notes.md`](../.github/release-notes.md).
+
+Set up the [signing key](#signing-so-that-updates-install) before the first release, or people will have to uninstall the Android app to update it.
 
 ## Change it
 
